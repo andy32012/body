@@ -183,7 +183,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "Lisa is washing ___ hands.",
+    "q": "Lisa is washing ___ hands.（洗她自己的手）",
     "options": [
      "his",
      "her",
@@ -550,14 +550,14 @@
    },
    {
     "k": "choose",
-    "q": "Each of the patients ___ a call button.",
+    "q": "Each of the patients ___ a call button.（正式書面英文）",
     "options": [
      "have",
      "has",
      "are"
     ],
     "answer": 1,
-    "why": "each of＋複數名詞，動詞用單數 has。"
+    "why": "each of＋複數名詞，正式書面英文動詞用單數 has（口語偶爾聽到 have，但考試和寫作用單數）。"
    },
    {
     "k": "fix",
@@ -610,14 +610,14 @@
   "drills": [
    {
     "k": "choose",
-    "q": "___ of my brothers live in Taipei.（我有兩個哥哥）",
+    "q": "___ of my brothers live in Taipei.（我有兩個哥哥，兩個都住台北）",
     "options": [
      "All",
      "Both",
      "Every"
     ],
     "answer": 1,
-    "why": "兩個都用 both。"
+    "why": "說兩個人「兩個都」最直接的就是 both；all 用在三個以上。"
    },
    {
     "k": "choose",
@@ -1039,7 +1039,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "正確的順序是 ___。",
+    "q": "「所有學生」這個名詞片語的正確順序是 ___。",
     "options": [
      "the all students",
      "all the students",

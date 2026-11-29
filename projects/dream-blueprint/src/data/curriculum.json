@@ -13069,8 +13069,7 @@
             "good 的比較級是 better。"
           ],
           "reference": [
-            "Is today better than yesterday?",
-            "Do you feel better today than yesterday?"
+            "Is today better than yesterday?"
           ],
           "why": "短的形容詞加 -er 和 -est（taller、the tallest）；長的形容詞用 more 和 the most。比較兩個用 than。不規則：good→better→best，bad→worse→worst。",
           "newWords": [
@@ -13122,8 +13121,7 @@
                 "good 的比較級是 better。"
               ],
               "reference": [
-                "Is today better than yesterday?",
-                "Do you feel better today than yesterday?"
+                "Is today better than yesterday?"
               ],
               "why": "短的形容詞加 -er 和 -est（taller、the tallest）；長的形容詞用 more 和 the most。比較兩個用 than。不規則：good→better→best，bad→worse→worst。",
               "newWords": []
@@ -13246,7 +13244,9 @@
             "It is hotter today than yesterday, so you should drink more water than yesterday.",
             "It's hotter today than yesterday, so you should drink more water than yesterday.",
             "It is hotter today, so you should drink more water than yesterday.",
-            "It's hotter today, so you should drink more water than yesterday."
+            "It's hotter today, so you should drink more water than yesterday.",
+            "It is hotter today than yesterday, so you should drink a little more water than yesterday.",
+            "It's hotter today, so you should drink a little more water than yesterday."
           ],
           "why": "短的形容詞加 -er 和 -est（taller、the tallest）；長的形容詞用 more 和 the most。比較兩個用 than。不規則：good→better→best，bad→worse→worst。",
           "newWords": [
@@ -13301,7 +13301,9 @@
                 "It is hotter today than yesterday, so you should drink more water than yesterday.",
                 "It's hotter today than yesterday, so you should drink more water than yesterday.",
                 "It is hotter today, so you should drink more water than yesterday.",
-                "It's hotter today, so you should drink more water than yesterday."
+                "It's hotter today, so you should drink more water than yesterday.",
+                "It is hotter today than yesterday, so you should drink a little more water than yesterday.",
+                "It's hotter today, so you should drink a little more water than yesterday."
               ],
               "why": "短的形容詞加 -er 和 -est（taller、the tallest）；長的形容詞用 more 和 the most。比較兩個用 than。不規則：good→better→best，bad→worse→worst。",
               "newWords": []
@@ -23573,14 +23575,13 @@
               ],
               "hints": [
                 "用什麼工具：with；用什麼方式：by。",
-                "with my phone 或 by phone。"
+                "with my phone（用手機這個工具）。"
               ],
               "reference": [
                 "I usually pay with my phone.",
-                "I usually pay by phone.",
                 "I usually use my phone to pay."
               ],
-              "why": "with＋工具（with my phone，要有 my），by＋方式（by phone、by card，不加 my）。",
+              "why": "with＋工具，工具前面可以有 my、a（with my phone、with a card）。by phone 是「透過打電話」，不是用手機付錢。",
               "newWords": []
             },
             {
@@ -23650,14 +23651,13 @@
           ],
           "hints": [
             "用什麼工具：with；用什麼方式：by。",
-            "with my phone 或 by phone。"
+            "with my phone（用手機這個工具）。"
           ],
           "reference": [
             "I usually pay with my phone.",
-            "I usually pay by phone.",
             "I usually use my phone to pay."
           ],
-          "why": "with＋工具（with my phone，要有 my），by＋方式（by phone、by card，不加 my）。",
+          "why": "with＋工具，工具前面可以有 my、a（with my phone、with a card）。by phone 是「透過打電話」，不是用手機付錢。",
           "newWords": []
         },
         {
@@ -25546,7 +25546,8 @@
           ],
           "reference": [
             "This is the book that I bought yesterday.",
-            "This is the book I bought yesterday."
+            "This is the book I bought yesterday.",
+            "This is the book which I bought yesterday."
           ],
           "why": "用 who（人）、which（事物）、that（人或事物都可以）接一個句子來補充說明前面的名詞。關係子句緊跟在它說明的名詞後面。",
           "newWords": [
@@ -25599,7 +25600,8 @@
               ],
               "reference": [
                 "This is the book that I bought yesterday.",
-                "This is the book I bought yesterday."
+                "This is the book I bought yesterday.",
+                "This is the book which I bought yesterday."
               ],
               "why": "用 who（人）、which（事物）、that（人或事物都可以）接一個句子來補充說明前面的名詞。關係子句緊跟在它說明的名詞後面。",
               "newWords": []
@@ -25935,7 +25937,8 @@
               ],
               "reference": [
                 "That is the room that I want.",
-                "That is the room I want."
+                "That is the room I want.",
+                "That is the room which I want."
               ],
               "why": "用 who（人）、which（事物）、that（人或事物都可以）接一個句子來補充說明前面的名詞。關係子句緊跟在它說明的名詞後面。",
               "newWords": []
@@ -26008,7 +26011,8 @@
           ],
           "reference": [
             "That is the room that I want.",
-            "That is the room I want."
+            "That is the room I want.",
+            "That is the room which I want."
           ],
           "why": "用 who（人）、which（事物）、that（人或事物都可以）接一個句子來補充說明前面的名詞。關係子句緊跟在它說明的名詞後面。",
           "newWords": []
@@ -27102,7 +27106,7 @@
           ],
           "hints": [
             "先找出是誰說的，再找出他說的內容。",
-            "tell 後面先接 me；過去轉述用 lived。"
+            "tell 後面先接 me；過去轉述可以用 lived；如果她現在還住台中，也可以說 lives。"
           ],
           "reference": [
             "She told me that she lived in Taichung.",
@@ -27155,7 +27159,7 @@
               ],
               "hints": [
                 "先找出是誰說的，再找出他說的內容。",
-                "tell 後面先接 me；過去轉述用 lived。"
+                "tell 後面先接 me；過去轉述可以用 lived；如果她現在還住台中，也可以說 lives。"
               ],
               "reference": [
                 "She told me that she lived in Taichung.",
@@ -30523,6 +30527,8 @@
             "先吃藥，用 had taken。"
           ],
           "reference": [
+            "He had taken his medicine before he came.",
+            "He had already taken his medicine before he came.",
             "He had taken the pill before he came.",
             "He had already taken the pill before he came."
           ],
@@ -30576,6 +30582,8 @@
                 "先吃藥，用 had taken。"
               ],
               "reference": [
+                "He had taken his medicine before he came.",
+                "He had already taken his medicine before he came.",
                 "He had taken the pill before he came.",
                 "He had already taken the pill before he came."
               ],
@@ -31828,11 +31836,12 @@
           ],
           "hints": [
             "although 和 but 可以同時用嗎？",
-            "Although 接一個句子，後面直接接 we still went out，不要再加 but。"
+            "Although 接一個句子，後面直接接 we still went，不要再加 but。"
           ],
           "reference": [
-            "Although it was raining, we still went out.",
-            "Although it was raining, we went anyway."
+            "Although it was raining, we still went.",
+            "Although it was raining, we went anyway.",
+            "Although it was raining, we went."
           ],
           "why": "Although 已經表示「雖然」，後面不要再加 but；「還是」可以用 still 或 anyway。",
           "newWords": [
@@ -31884,8 +31893,10 @@
                 "Although 接句子，後面不要再用 but。"
               ],
               "reference": [
-                "Although it was raining, we went.",
-                "Although it rained, we still went."
+                "Although it was raining, we still went.",
+                "Although it was raining, we went anyway.",
+                "Although it rained, we still went.",
+                "Although it was raining, we went."
               ],
               "why": "although、even though（雖然）後面接句子；despite、in spite of（儘管）後面接名詞或動詞 ing。while、whereas 用來對比兩件事。however（然而）放在第二句開頭，後面加逗號。although 和 but 不能同時用。",
               "newWords": []
@@ -32451,8 +32462,8 @@
             "although 後面接句子，despite 後面接名詞；用了 although 就不要再用 but。"
           ],
           "reference": [
-            "She feels better. However, she still needs to rest.",
-            "She is better. However, she still needs rest."
+            "She feels much better. However, she still needs to rest.",
+            "She is much better. However, she still needs rest."
           ],
           "why": "although、even though（雖然）後面接句子；despite、in spite of（儘管）後面接名詞或動詞 ing。while、whereas 用來對比兩件事。however（然而）放在第二句開頭，後面加逗號。although 和 but 不能同時用。",
           "newWords": []
@@ -32543,8 +32554,8 @@
             "although 後面接句子，despite 後面接名詞；用了 although 就不要再用 but。"
           ],
           "reference": [
-            "She feels better. However, she still needs to rest.",
-            "She is better. However, she still needs rest."
+            "She feels much better. However, she still needs to rest.",
+            "She is much better. However, she still needs rest."
           ],
           "why": "although、even though（雖然）後面接句子；despite、in spite of（儘管）後面接名詞或動詞 ing。while、whereas 用來對比兩件事。however（然而）放在第二句開頭，後面加逗號。although 和 but 不能同時用。",
           "newWords": []
@@ -33898,7 +33909,7 @@
             {
               "id": "u41-c3",
               "day": 6,
-              "zh": "報告必須在星期五前完成。",
+              "zh": "報告最晚星期五要完成。",
               "grammar": [
                 "助動詞的被動"
               ],
@@ -33971,7 +33982,7 @@
         {
           "id": "u41-c3",
           "day": 6,
-          "zh": "報告必須在星期五前完成。",
+          "zh": "報告最晚星期五要完成。",
           "grammar": [
             "助動詞的被動"
           ],
@@ -34071,7 +34082,8 @@
           ],
           "reference": [
             "The tests will be graded by the teacher tomorrow.",
-            "The test papers will be checked by the teacher tomorrow."
+            "The test papers will be marked by the teacher tomorrow.",
+            "The test papers will be graded by the teacher tomorrow."
           ],
           "why": "助動詞加 be 加過去分詞：can be done、should be given、must be checked、will be discharged。醫囑和衛教常用這種說法，因為重點是事情要怎麼做。",
           "newWords": []
@@ -34161,7 +34173,8 @@
           ],
           "reference": [
             "The tests will be graded by the teacher tomorrow.",
-            "The test papers will be checked by the teacher tomorrow."
+            "The test papers will be marked by the teacher tomorrow.",
+            "The test papers will be graded by the teacher tomorrow."
           ],
           "why": "助動詞加 be 加過去分詞：can be done、should be given、must be checked、will be discharged。醫囑和衛教常用這種說法，因為重點是事情要怎麼做。",
           "newWords": []
@@ -38274,7 +38287,9 @@
           ],
           "reference": [
             "Who is looking after your children?",
-            "Who is taking care of your children?"
+            "Who is taking care of your children?",
+            "Who is looking after your child?",
+            "Who is taking care of your child?"
           ],
           "why": "有些字習慣一起用，要整組記：take medicine、take a history、make an appointment、have surgery、do an exam、give an injection。片語動詞是動詞加小字，意思要整組記：pass out（昏倒）、throw up（嘔吐）、come down with（染上）、look after（照顧）、get over（康復）、put on（穿上）、take off（脫下）。",
           "newWords": [
@@ -38327,7 +38342,9 @@
               ],
               "reference": [
                 "Who is looking after your children?",
-                "Who is taking care of your children?"
+                "Who is taking care of your children?",
+                "Who is looking after your child?",
+                "Who is taking care of your child?"
               ],
               "why": "有些字習慣一起用，要整組記：take medicine、take a history、make an appointment、have surgery、do an exam、give an injection。片語動詞是動詞加小字，意思要整組記：pass out（昏倒）、throw up（嘔吐）、come down with（染上）、look after（照顧）、get over（康復）、put on（穿上）、take off（脫下）。",
               "newWords": []
@@ -42541,7 +42558,7 @@
         {
           "id": "u52-c2",
           "day": 6,
-          "zh": "他真希望他當時有戴手套。",
+          "zh": "他現在真希望當時有戴手套。",
           "grammar": [
             "wish 和 should have"
           ],
@@ -42551,8 +42568,7 @@
           ],
           "reference": [
             "He wishes he had worn gloves.",
-            "He wishes he had been wearing gloves.",
-            "He wished he had worn gloves."
+            "He wishes he had been wearing gloves."
           ],
           "why": "對現在的願望（但事實不是這樣）：wish／if only + 過去式（I wish I had more time.）。對過去的遺憾：wish／if only + 過去完成式（I wish I had studied harder.）。檢討當初應該或不該做：should have／shouldn't have + 過去分詞。",
           "newWords": []
@@ -42978,8 +42994,8 @@
             "Mrs. Chen, whose son is a doctor, …"
           ],
           "reference": [
-            "Mrs. Chen, whose son is a doctor, is going home today.",
             "Mrs. Chen, whose son is a doctor, is being discharged today.",
+            "Mrs. Chen, whose son is a doctor, is going home today.",
             "Mrs. Chen, whose son is a doctor, leaves the hospital today.",
             "Mrs. Chen, whose son is a doctor, is leaving the hospital today."
           ],
@@ -43033,8 +43049,8 @@
                 "Mrs. Chen, whose son is a doctor, …"
               ],
               "reference": [
-                "Mrs. Chen, whose son is a doctor, is going home today.",
                 "Mrs. Chen, whose son is a doctor, is being discharged today.",
+                "Mrs. Chen, whose son is a doctor, is going home today.",
                 "Mrs. Chen, whose son is a doctor, leaves the hospital today.",
                 "Mrs. Chen, whose son is a doctor, is leaving the hospital today."
               ],
@@ -43345,7 +43361,8 @@
           "reference": [
             "The patient didn't sleep well at night, which made him tired during the day.",
             "The patient didn't sleep well at night, which made him tired in the daytime.",
-            "The patient did not sleep well at night, which made him tired during the day."
+            "The patient did not sleep well at night, which made him tired during the day.",
+            "The patient doesn't sleep well at night, which makes him tired during the day."
           ],
           "why": "非限定關係子句是「補充說明」，前後要加逗號，拿掉之後句子意思還是完整：My sister, who is a nurse, lives in Taipei. 人用 who，事物用 which，所有格用 whose，地點用 where；這種子句不能用 that。which 也可以指前面整件事：He was late, which made the doctor angry.",
           "newWords": []

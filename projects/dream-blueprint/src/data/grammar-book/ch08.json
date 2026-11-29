@@ -490,7 +490,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "She ___ late for class.",
+    "q": "She ___ late for class.（沒有特別強調時最常見的語序）",
     "options": [
      "is never",
      "never is",
@@ -659,7 +659,7 @@
    },
    {
     "k": "choose",
-    "q": "___ the teacher couldn't answer the question.",
+    "q": "___ the teacher couldn't answer the question.（連老師都答不出來）",
     "options": [
      "Even",
      "Ever",
@@ -1120,7 +1120,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "I haven't finished my report ___.",
+    "q": "I haven't finished my report ___.（還沒寫完）",
     "options": [
      "yet",
      "already",
@@ -1144,10 +1144,10 @@
     "k": "fix",
     "q": "The patient has yet left.",
     "accept": [
-     "The patient has already left.",
-     "The patient has just left."
+     "The patient has already left."
     ],
-    "why": "肯定句的「已經」用 already（或「剛剛」just），yet 用在否定句和問句。"
+    "why": "肯定句的「已經」用 already；yet 用在否定句和問句（still 是「還在」）。",
+    "instruction": "意思是「病人已經離開了」。改掉用錯的那個字。"
    }
   ]
  },
@@ -1367,10 +1367,10 @@
     "accept": [
      "Almost all students passed the test.",
      "Almost all the students passed the test.",
-     "Almost all of the students passed the test.",
-     "Most students passed the test."
+     "Almost all of the students passed the test."
     ],
-    "why": "almost 不能直接接名詞，要說 almost all students（或 most students）。"
+    "why": "almost 不能直接接名詞，要說 almost all students（幾乎全部）；most students 是「大部分」，比例比 almost all 低。",
+    "instruction": "意思是「幾乎所有學生都通過了」，保留 almost。"
    }
   ]
  },

@@ -6,7 +6,7 @@ import { Check, Pause, Play, Volume2 } from 'lucide-react'
 import CorrectBox, { correctionBlocked, useCorrectionBlocked, useCorrectionPending } from './CorrectBox'
 import { mergeCorrectionFollowUps, requireCorrectionSave, type CorrectionSubmission } from '../lib/correctionHistory'
 import TutorChat from './TutorChat'
-import { answered, clauseCommaNote, questionMarkNote, sameEnglish } from '../lib/evidence'
+import { adverbBreakNote, answered, clauseCommaNote, questionMarkNote, sameEnglish } from '../lib/evidence'
 import StuckButton from './StuckButton'
 import { useTaskContext } from '../lib/taskContext'
 import { tutorKey } from '../lib/tutor'
@@ -237,7 +237,7 @@ export function LessonVariation({ item, count, tutorId, pattern, rule, peekedBef
   const ready = () => Date.now() - mountedAt.current > 450
   const hasAnswer = answered(answer)
   const sentence = { id: tutorId ?? 'variation', zh: item.zh, reference: [item.en, ...(item.alt ?? [])], grammar: pattern ? [pattern] : [], hints: [], why: rule ?? '', newWords: [] }
-  const punctuationNote = shown ? questionMarkNote(answer, sentence.reference) || clauseCommaNote(answer, sentence.reference) : null
+  const punctuationNote = shown ? questionMarkNote(answer, sentence.reference) || clauseCommaNote(answer, sentence.reference) || adverbBreakNote(answer, sentence.reference) : null
   const acceptedByClaude = latest?.v === 'good' && sameEnglish(latest.text, answer) && !punctuationNote
   const done = async (m: 'good' | 'small' | 'again') => {
     if ((m !== 'again' && !hasAnswer) || (m === 'good' && punctuationNote) || Date.now() - shownAt.current <= 450 || submitting.current) return

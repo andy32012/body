@@ -316,6 +316,16 @@ export function clauseCommaNote(answer: string, refs: readonly string[]): string
   return '字都對，但少了' + where + '：補充說明（非限定關係子句）要用逗號隔開，拿掉逗號意思就變了（例如 my sister who is a nurse 聽起來像你有好幾個姊姊）。'
 }
 
+/** Said when the words match a reference but a sentence break before however／therefore… became a comma, so he knows
+ *  why it is not counted as right. */
+export function adverbBreakNote(answer: string, refs: readonly string[]): string | null {
+  if (!answer.trim()) return null
+  const form = englishForm(answer)
+  const matching = matchingReferences(form, refs).filter(ref => ref.question === form.question)
+  if (!matching.length || matching.some(ref => !splicedAdverb(ref, form))) return null
+  return '字都對，但 however、therefore 這類字是副詞，不是連接詞：前面要用句號或分號把兩句分開，不能只用逗號接起來。'
+}
+
 /** Word-by-word comparison with the closest reference, shown only after the reference itself is open:
  *  `extra` words are not in that reference, `missing` are reference words the answer does not have.
  *  A different wording can still be right — this only points at where to look. */

@@ -533,7 +533,8 @@
     "accept": [
      "My car is not as fast as yours."
     ],
-    "why": "as ... as 中間用原級 fast。"
+    "why": "as ... as 中間用原級 fast。",
+    "instruction": "保留 not as … as，只改比較的那個字。"
    }
   ]
  },

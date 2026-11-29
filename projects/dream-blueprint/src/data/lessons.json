@@ -140,7 +140,7 @@
    },
    {
     "en": "Write two things you are not, and two things you are.",
-    "zh": "寫兩句「我不是…」，再寫兩句「我是…」（am not 和 am）。",
+    "zh": "用 I am not 寫兩句、用 I am 寫兩句：可以寫身分（a student），也可以寫狀態（tired、ready）。",
     "sample": "I am not a doctor. I am not sleepy. I am a nursing student. I am ready for class."
    }
   ]
@@ -679,7 +679,7 @@
    },
    {
     "en": "Write three Does he…? or Does she…? questions about a classmate's habits.",
-    "zh": "寫三個 Does he／she…? 的問題，問一位同學的習慣。",
+    "zh": "寫三個關於某位同學生活習慣的問題，用 Does he…? 或 Does she…? 開頭。",
     "sample": "Does she live near school? Does she play sports? Does she like English?"
    },
    {
@@ -1348,9 +1348,9 @@
    },
    {
     "zh": "醫生今天早上有來看他嗎？",
-    "en": "Did the doctor see him this morning?",
+    "en": "Did the doctor come to see him this morning?",
     "alt": [
-     "Did the doctor come to see him this morning?",
+     "Did the doctor see him this morning?",
      "Did the doctor visit him this morning?"
     ]
    },
@@ -3164,7 +3164,7 @@
     "sample": "I eat dinner after I get home. I do my homework before I watch TV. I take a shower before I go to bed."
    },
    {
-    "en": "Write three if sentences about tomorrow.",
+    "en": "Write three if sentences about tomorrow. Use the present simple after if and will in the main clause.",
     "zh": "寫三句「如果明天…」的句子（if 後面用現在式，主要句用 will）。",
     "sample": "If it is sunny tomorrow, I will go to the beach. If I have time, I will visit my grandma. If I am tired, I will sleep early."
    },
@@ -3720,10 +3720,11 @@
     ]
    },
    {
-    "zh": "如果你的體溫超過三十八度，你應該去看醫生。",
-    "en": "If your temperature is over 38 degrees, you should see a doctor.",
+    "zh": "如果你的體溫超過攝氏三十八度，你應該去看醫生。",
+    "en": "If your temperature is over 38°C, you should see a doctor.",
     "alt": [
-     "If your fever is over 38 degrees, you should see a doctor.",
+     "If your temperature is over 38 degrees, you should see a doctor.",
+     "If your temperature goes over 38°C, you should see a doctor.",
      "If your temperature goes over 38 degrees, you should see a doctor."
     ]
    },
@@ -3889,13 +3890,13 @@
   "scene": "實習生休息室聊天",
   "prompts": [
    {
-    "en": "Write three things that are true for you. Then agree with each one, using So am I, So do I, or So did I.",
-    "zh": "寫三件你的事，再用 So am I、So do I 或 So did I 附和。",
+    "en": "Write three short exchanges: A says something true about himself or herself, and B agrees using So am I, So do I, or So did I.",
+    "zh": "寫三組兩個人的對話：A 說一件自己的事，B 用 So am I、So do I 或 So did I 附和。",
     "sample": "I'm hungry. — So am I. I like music. — So do I. I studied last night. — So did I."
    },
    {
     "en": "Write three negative sentences about yourself — a habit, something you can't do, or something that happened. Then agree, using Neither or either.",
-    "zh": "寫三個關於自己的否定句（可以是習慣、不會做的事，或已經發生的事），再用 Neither 或 either 附和。",
+    "zh": "寫三組兩個人的對話：A 說一句關於自己的否定句（習慣、不會做的事，或已經發生的事），B 用 Neither 或 either 附和。",
     "sample": "I don't smoke. — Neither do I. I can't drive. — I can't either. I didn't eat breakfast. — Neither did I."
    },
    {
@@ -4344,11 +4345,11 @@
    {
     "en": "Write three passive sentences about your school or a hospital: something done every day and something done yesterday.",
     "zh": "用被動寫三句學校或醫院的事：每天被做的事、昨天被做的事。",
-    "sample": "The classroom is cleaned every day. The test was given yesterday. Our homework was checked by the teacher."
+    "sample": "The classroom is cleaned every day. The test was given yesterday. Our homework was checked by the teacher yesterday."
    },
    {
     "en": "Write three passive sentences about things in your home: who made them or when they were bought.",
-    "zh": "用被動寫三句家裡的東西：是誰做的、什麼時候買的。",
+    "zh": "用被動寫三句家裡的東西：每句可以寫是誰做的，或什麼時候買的。",
     "sample": "This table was made by my grandfather. My phone was bought last year. These cookies were baked by my mom."
    },
    {
@@ -4497,7 +4498,7 @@
   "prompts": [
    {
     "en": "Describe two people or things in your life with who, which, or that.",
-    "zh": "用 who／which／that 描述你生活中的兩個人或兩樣東西。",
+    "zh": "從你生活中的人或東西選兩個（可以一個人、一樣東西），用 who、which 或 that 描述。",
     "sample": "I have a friend who studies medicine. My favorite song is the one that my mom often sings."
    },
    {
@@ -4754,7 +4755,7 @@
     ]
    },
    {
-    "zh": "她告訴我們她會晚一點到。",
+    "zh": "她告訴我們她會稍微遲到。",
     "en": "She told us that she would be late.",
     "alt": [
      "She told us she would be late.",
@@ -5591,7 +5592,7 @@
     "sample": "What would you do if a patient refused his medicine? What would you do if you made a mistake? What would you do if a family member shouted at you?"
    },
    {
-    "en": "Give advice to a friend who has a problem. Start with If I were you, I would…",
+    "en": "Give three pieces of advice to a friend who has a problem. Start with If I were you, I would…",
     "zh": "朋友遇到問題，用 If I were you, I would… 給三個建議。",
     "sample": "If I were you, I would talk to your teacher. I would not quit the class. I would ask a classmate to study with me."
    },
@@ -5870,7 +5871,7 @@
     ]
    },
    {
-    "zh": "吃太多鹽會導致高血壓，因此你應該少吃加工食品。",
+    "zh": "吃太多鹽會增加高血壓的風險，因此你應該少吃加工食品。",
     "en": "Eating too much salt can lead to high blood pressure. Therefore, you should eat less processed food.",
     "alt": [
      "Too much salt can lead to high blood pressure. Therefore, you should eat less processed food."
@@ -6147,7 +6148,7 @@
     "alt": [
      "I hope that I can pass the nursing exam.",
      "I hope I will pass the nursing exam.",
-     "I hope I can pass the licensing exam."
+     "I hope I can pass the nursing licensure exam."
     ]
    },
    {
@@ -6882,7 +6883,8 @@
     "zh": "窗邊的那張床是空的，而且它是這間病房最舒服的床。",
     "en": "The bed by the window is empty, and it is the most comfortable bed in this room.",
     "alt": [
-     "The bed next to the window is empty, and it is the most comfortable bed in this room."
+     "The bed next to the window is empty, and it is the most comfortable bed in this room.",
+     "The bed by the window is empty, and it is the most comfortable bed in this hospital room."
     ]
    },
    {
@@ -7381,7 +7383,7 @@
   "prompts": [
    {
     "en": "Write four sentences about next week: one arrangement you have made (present continuous), what you will be doing at a certain time (will be + -ing), and two things you will have finished by the end of the week (will have + past participle).",
-    "zh": "寫四句，說你下週的計畫：一個已經約好的安排（現在進行式）、某個時間你會正在做什麼（will be + -ing），還有兩件週末前會完成的事（will have + 過去分詞）。",
+    "zh": "寫四句，說你下週的計畫：一個已經約好的安排（現在進行式）、某個時間你會正在做什麼（will be + -ing），還有兩件到下週結束時會完成的事（will have + 過去分詞）。",
     "sample": "I'm meeting my study group on Monday evening. At nine on Wednesday morning, I'll be taking a pharmacology quiz. By Friday, I'll have finished my care plan. I'll also have learned sixty new words by the end of the week."
    },
    {
@@ -7517,7 +7519,7 @@
     ]
    },
    {
-    "zh": "他的血糖很低，他可能沒吃午餐（要問過才知道）。",
+    "zh": "他的血糖很低，他可能沒吃午餐。",
     "en": "His blood sugar is low. He might have skipped lunch.",
     "alt": [
      "His blood sugar is low. He may have skipped lunch.",
@@ -7537,7 +7539,9 @@
     "en": "She might have gone home already. Her bag is gone.",
     "alt": [
      "She may have gone home already. Her bag is gone.",
-     "She might have left already. Her bag is gone."
+     "She might have left already. Her bag is gone.",
+     "She might have left work already. Her bag is gone.",
+     "She may have left work already. Her bag is gone."
     ]
    }
   ],
@@ -7982,7 +7986,9 @@
     "zh": "李太太的腳受傷了，她需要輪椅。",
     "en": "Mrs. Li, whose leg is injured, needs a wheelchair.",
     "alt": [
-     "Mrs. Li, whose leg was injured, needs a wheelchair."
+     "Mrs. Li, whose leg was injured, needs a wheelchair.",
+     "Mrs. Li, whose foot is injured, needs a wheelchair.",
+     "Mrs. Li, whose foot was injured, needs a wheelchair."
     ]
    },
    {

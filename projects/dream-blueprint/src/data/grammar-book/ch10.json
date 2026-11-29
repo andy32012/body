@@ -774,9 +774,10 @@
    },
    {
     "k": "fix",
-    "q": "Everyone came besides Lisa. She was sick.",
+    "q": "Everyone came besides Lisa. She stayed home because she was sick.",
     "accept": [
-     "Everyone came except Lisa. She was sick."
+     "Everyone came except Lisa. She stayed home because she was sick.",
+     "Everyone came except for Lisa. She stayed home because she was sick."
     ],
     "why": "麗莎沒來，不包括在內，要用 except。"
    }
@@ -1533,7 +1534,7 @@
     "q": "The train arrived ___ time, exactly at 9:00.",
     "options": [
      "on",
-     "in",
+     "with",
      "at"
     ],
     "answer": 0,
@@ -1641,7 +1642,8 @@
     "accept": [
      "I'm thinking about what I should say."
     ],
-    "why": "介系詞後面的子句用直述句語序：what I should say。"
+    "why": "介系詞後面的子句用直述句語序：what I should say。",
+    "instruction": "保留 should，只調整語序。"
    }
   ]
  }

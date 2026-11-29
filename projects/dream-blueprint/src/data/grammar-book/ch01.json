@@ -191,7 +191,7 @@
    },
    {
     "k": "choose",
-    "q": "a、the、this、my 都屬於 ___。",
+    "q": "「a cat、the room、this patient、my phone」每個片語的第一個字都是 ___。",
     "options": [
      "限定詞",
      "副詞",
@@ -417,7 +417,8 @@
      "Please put the medicine here.",
      "Please put the medicine there."
     ],
-    "why": "put 後面要接放的東西，還要說放在哪裡。"
+    "why": "put 後面要接放的東西，還要說放在哪裡。",
+    "instruction": "補上放的地方：放在桌上（on the table）。"
    }
   ]
  },

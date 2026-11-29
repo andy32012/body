@@ -8,7 +8,7 @@ import { AskWord } from "./AIChat";
 import { updateStore } from "../lib/store";
 import { addWeak, easeWeak, normalizeLabel } from "../lib/weakPoints";
 import { dayKey } from "../lib/progress";
-import { answered, clauseCommaNote, matchesReference, questionMarkNote, sameEnglish, type Verdict } from "../lib/evidence";
+import { adverbBreakNote, answered, clauseCommaNote, matchesReference, questionMarkNote, sameEnglish, type Verdict } from "../lib/evidence";
 import StuckButton from "./StuckButton";
 import { useTaskContext } from "../lib/taskContext";
 import { raiseHelp, sentenceFrame, type HintUse } from "../lib/lesson";
@@ -81,7 +81,7 @@ export function Translation({
     onHint?.(next);
   }
   const verdictStale = !!firstVerdict && checkedText !== undefined && !sameEnglish(checkedText, answer);
-  const punctuationNote = hint >= 1 ? questionMarkNote(answer, sentence.reference) || clauseCommaNote(answer, sentence.reference) : null;
+  const punctuationNote = hint >= 1 ? questionMarkNote(answer, sentence.reference) || clauseCommaNote(answer, sentence.reference) || adverbBreakNote(answer, sentence.reference) : null;
   const acceptedByClaude = latest?.v === "good" && sameEnglish(latest.text, answer) && !punctuationNote;
   useTaskContext({
     label: (checkpoint ? "小關卡" : "中翻英") + "：" + sentence.zh,

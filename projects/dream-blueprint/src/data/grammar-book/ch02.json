@@ -352,7 +352,9 @@
      "The medicine made me sleepy.",
      "The medicine made him sleepy.",
      "The medicine made her sleepy.",
-     "The medicine made them sleepy."
+     "The medicine made them sleepy.",
+     "The medicine made us sleepy.",
+     "The medicine made you sleepy."
     ],
     "why": "make＋受詞＋補語，少了受詞（讓誰想睡）。"
    }
@@ -780,12 +782,13 @@
     "k": "fix",
     "q": "Please put the bag.",
     "accept": [
+     "Please put the bag on the floor.",
      "Please put the bag here.",
      "Please put the bag there.",
-     "Please put the bag on the table.",
-     "Please put the bag on the floor."
+     "Please put the bag on the table."
     ],
-    "why": "put 後面要說放在哪裡。"
+    "why": "put 後面要說放在哪裡。",
+    "instruction": "補上放的地方：放在地上（on the floor）。"
    }
   ]
  },
@@ -912,7 +915,7 @@
    },
    {
     "k": "choose",
-    "q": "___ is very hot today.",
+    "q": "___ is very hot today.（說今天的天氣）",
     "options": [
      "It",
      "There",

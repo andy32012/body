@@ -160,3 +160,12 @@ test('Claude 判對以後把非限定子句的逗號刪掉：改過的這一版�
   assert.equal(sameEnglish("I'm fine.", 'I am fine'), true)
   assert.equal(sameEnglish('Are you OK?', 'Are you OK'), false, '問號拿掉變成直述句，要再確認')
 })
+
+test('中翻英：字都對但 however 前面只用逗號，不算一樣，畫面說明要用句號或分號', async () => {
+  const { adverbBreakNote, matchesReference: same } = await import('../src/lib/evidence.ts')
+  const refs = ['It was late. However, we kept working.']
+  assert.equal(same('It was late, however we kept working.', refs), false)
+  assert.match(adverbBreakNote('It was late, however we kept working.', refs) ?? '', /句號或分號/)
+  assert.equal(adverbBreakNote('It was late; however, we kept working.', refs), null, '分號是對的')
+  assert.equal(adverbBreakNote('It was late. However, we worked.', refs), null, '字不一樣就不提這個')
+})

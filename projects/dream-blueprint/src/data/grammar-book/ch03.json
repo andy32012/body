@@ -279,7 +279,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "There is ___ in my soup!",
+    "q": "There is ___ in my soup!（看到一根頭髮）",
     "options": [
      "a hair",
      "hair",
@@ -305,7 +305,8 @@
     "accept": [
      "My grandmother has white hair."
     ],
-    "why": "整頭頭髮用不可數的 hair。"
+    "why": "整頭頭髮用不可數的 hair。",
+    "instruction": "說的是奶奶整頭頭髮的顏色。"
    }
   ]
  },
@@ -460,11 +461,11 @@
   "drills": [
    {
     "k": "fill",
-    "q": "There are five ___ (person) in the elevator.",
+    "q": "There are five ___ (person) in the elevator.（日常說法）",
     "accept": [
      "people"
     ],
-    "why": "person 的複數通常用 people。"
+    "why": "person 的複數日常都說 people；persons 只用在很正式的告示或規定。"
    },
    {
     "k": "choose",
@@ -655,7 +656,7 @@
      },
      {
       "en": "Both of my sisters-in-law are teachers.",
-      "zh": "我的兩位嫂嫂都是老師。"
+      "zh": "我的兩個姻親姊妹（例如嫂嫂、弟媳）都是老師。"
      }
     ]
    }
@@ -1217,7 +1218,7 @@
      },
      {
       "en": "He is a cousin of Amy's.",
-      "zh": "他是艾美的一位表哥。"
+      "zh": "他是艾美的一位堂表親。"
      }
     ]
    }

@@ -3774,7 +3774,7 @@
    },
    {
     "k": "fill",
-    "q": "I will tell him when he ___ (come) back.",
+    "q": "I will tell him the news when he ___ (come) back.",
     "accept": [
      "comes"
     ],
@@ -4812,7 +4812,7 @@
    },
    {
     "k": "choose",
-    "q": "Don't talk ___ the test.",
+    "q": "Don't talk ___ the test.（考試期間不要講話）",
     "options": [
      "during",
      "for",
@@ -7994,7 +7994,7 @@
    },
    {
     "k": "choose",
-    "q": "When we arrived, the meeting ___ already ___.",
+    "q": "When we arrived, the meeting ___ already ___.（我們到之前就已經開始了）",
     "options": [
      "has / started",
      "had / started",

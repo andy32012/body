@@ -17,7 +17,7 @@
    },
    {
     "t": "不可數和複數不能用 a／an",
-    "p": "a water、a homework、a books 都錯。不可數用 some 或單位，複數直接用或加 some。",
+    "p": "泛指液體或東西時，a water、a homework、a books 都錯（點餐說 a water 指「一杯水」是口語例外）。不可數用 some 或單位，複數直接用或加 some。",
     "ex": [
      {
       "en": "I need some water.",
@@ -51,7 +51,7 @@
    },
    {
     "k": "choose",
-    "q": "Can I have ___ milk?",
+    "q": "I need ___ milk for the cake.",
     "options": [
      "a",
      "some",
@@ -115,7 +115,7 @@
     "options": [
      "a",
      "an",
-     "the"
+     "（不加）"
     ],
     "answer": 1,
     "why": "honest 的 h 不發音，用 an。"
@@ -182,7 +182,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "Can you turn off ___ light, please?",
+    "q": "Can you turn off ___ light, please?（就是房間裡這一盞）",
     "options": [
      "a",
      "the",
@@ -193,7 +193,7 @@
    },
    {
     "k": "choose",
-    "q": "___ medicine on the table is for Mr. Lee.",
+    "q": "___ medicine on the table is for Mr. Lee.（指桌上那一份藥）",
     "options": [
      "A",
      "The",
@@ -280,7 +280,8 @@
     "accept": [
      "Dogs are loyal animals."
     ],
-    "why": "泛指一般的狗，用複數不加 the。"
+    "why": "泛指一般的狗，用複數不加 the。",
+    "instruction": "意思是「一般的狗都是忠心的動物」。"
    }
   ]
  },
@@ -351,7 +352,8 @@
     "accept": [
      "We met a nurse and a doctor. The nurse was very friendly."
     ],
-    "why": "第二次提到那位護理師，用 The。"
+    "why": "第二次提到那位護理師，用 The。",
+    "instruction": "第二句說的還是前一句遇到的那位護理師，只改冠詞。"
    }
   ]
  },
@@ -407,7 +409,7 @@
    },
    {
     "k": "choose",
-    "q": "___ flowers in your garden are beautiful.",
+    "q": "___ flowers in your garden are beautiful.（指你花園裡那些花）",
     "options": [
      "The",
      "A",
@@ -567,7 +569,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "My mother is ___ teacher.",
+    "q": "My mother is ___ teacher.（只是介紹媽媽的職業）",
     "options": [
      "a",
      "the",
@@ -924,7 +926,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "She is still ___ bed. She feels sick.",
+    "q": "She is still ___ bed. She feels sick.（還沒起床）",
     "options": [
      "in",
      "in the",
@@ -951,7 +953,8 @@
      "I usually stay at home on Sundays.",
      "I usually stay home on Sundays."
     ],
-    "why": "at home 不加 the。"
+    "why": "at home 不加 the。",
+    "instruction": "意思是「我星期天通常待在自己家」。"
    }
   ]
  }

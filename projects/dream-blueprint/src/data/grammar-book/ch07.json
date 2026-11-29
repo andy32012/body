@@ -253,11 +253,11 @@
   "drills": [
    {
     "k": "choose",
-    "q": "The long walk made us ___.",
+    "q": "The long walk made us ___.（描寫我們的狀態）",
     "options": [
      "hungry",
      "hungrily",
-     "hunger"
+     "hungriness"
     ],
     "answer": 0,
     "why": "描述受詞 us，用形容詞。"
@@ -599,11 +599,11 @@
    },
    {
     "k": "choose",
-    "q": "She works in a ___ hospital.",
+    "q": "She works in a ___ hospital.（一家大型的公立醫院）",
     "options": [
      "large public",
      "public large",
-     "largely public"
+     "publicly large"
     ],
     "answer": 0,
     "why": "分類形容詞 public 靠近名詞，性質形容詞 large 放前面。"

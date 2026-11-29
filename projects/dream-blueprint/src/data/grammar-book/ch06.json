@@ -419,7 +419,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "The two sisters call ___ every day.",
+    "q": "The two sisters call ___ every day.（姊妹倆每天打電話給對方）",
     "options": [
      "themselves",
      "each other",
@@ -803,7 +803,8 @@
     "accept": [
      "I don't like this shirt. I prefer the blue one."
     ],
-    "why": "the blue 後面要加 one。"
+    "why": "這裡要說「藍色那件（襯衫）」：用 one 代替前面說過的 shirt，寫成 the blue one。",
+    "instruction": "有兩件襯衫，你比較喜歡藍色那件：用 one 代替 shirt。"
    }
   ]
  },
@@ -1074,7 +1075,7 @@
    },
    {
     "k": "choose",
-    "q": "My parents sold ___ old car.",
+    "q": "My parents sold ___ old car.（爸媽賣的是他們自己的車）",
     "options": [
      "his",
      "their",
@@ -1089,7 +1090,8 @@
     "accept": [
      "The children washed their hands."
     ],
-    "why": "children 是複數，用 their。"
+    "why": "children 是複數，用 their。",
+    "instruction": "意思是「孩子們各自洗了自己的手」。"
    }
   ]
  },

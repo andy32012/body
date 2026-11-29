@@ -346,7 +346,8 @@
     "accept": [
      "Not only is she smart, but she is also kind."
     ],
-    "why": "Not only 放句首要倒裝：is she。"
+    "why": "Not only 放句首要倒裝：is she。",
+    "instruction": "保留句首的 Not only，只調整語序。"
    }
   ]
  },
@@ -669,10 +670,10 @@
    },
    {
     "k": "choose",
-    "q": "I left early ___ I could catch the first bus.",
+    "q": "I left early ___ I could catch the first bus.（目的：為了趕上首班車）",
     "options": [
      "so that",
-     "because",
+     "unless",
      "although"
     ],
     "answer": 0,
@@ -754,11 +755,11 @@
    },
    {
     "k": "choose",
-    "q": "Wait here ___ I come back.",
+    "q": "Wait here ___ I come back.（在這裡等到我回來）",
     "options": [
      "until",
      "since",
-     "after"
+     "during"
     ],
     "answer": 0,
     "why": "「等到我回來」用 until。"
@@ -1057,7 +1058,8 @@
      "Despite the bad weather, we went hiking.",
      "In spite of the bad weather, we went hiking."
     ],
-    "why": "後面是名詞，用 despite 或 in spite of。"
+    "why": "後面是名詞，用 despite 或 in spite of。",
+    "instruction": "保留 the bad weather，只改開頭的連接詞。"
    }
   ]
  },
