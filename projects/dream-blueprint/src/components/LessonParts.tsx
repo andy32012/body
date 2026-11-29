@@ -14,7 +14,7 @@ import { captureDraftCleanup, readDraft, writeDraft } from '../lib/drafts'
 import { chartBounds, isTimeSeries } from '../lib/chart'
 import { isLayoutChart, isProcessChart, isTableChart, layoutColumns, layoutRows, type WriteChart } from '../lib/writing'
 import type { SayCard } from '../lib/sayCards'
-import { issuesFixed, lessonSteps, mergeExpress, sentenceFrame, type CorrectionResult, type ExpressRecord, type HeardRecord, type Lesson, type LessonLine, type LessonPrompt, type LessonStep, type VariationCheck } from '../lib/lesson'
+import { frameSentence, issuesFixed, lessonSteps, mergeExpress, sentenceFrame, type CorrectionResult, type ExpressRecord, type HeardRecord, type Lesson, type LessonLine, type LessonPrompt, type LessonStep, type VariationCheck } from '../lib/lesson'
 import './lesson.css'
 
 /** `pick` lists the earlier steps that can be looked at again; pressing one calls onPick. `review` is the one being looked at. */
@@ -284,7 +284,8 @@ export function LessonVariation({ item, count, tutorId, pattern, rule, peekedBef
     {!shown ? <>
       {(!keyed || claudeDown) && <div className="pr-actions"><button type="button" className={keyed ? undefined : 'pr-main'} onClick={() => { if (ready()) reveal() }}>跟答案對照</button></div>}
       {/* A way on from the very first screen: a blank answer cannot be sent to Claude, and he may not know where to start. */}
-      {keyed && !claudeDown && <div className="pr-actions ls-skip"><span className="ls-help">{check.firstVerdict ? '照 Claude 的提示改好再批一次；真的不會，按「再給我一個提示」，或' : hasAnswer ? '寫好就請 Claude 批改；想不出來也可以' : '連第一個字都想不到？可以'}</span><button type="button" className="pr-link" onClick={() => done('again')}>{check.firstVerdict ? '先跳過這題（加入複習）→' : '不會，先跳過（加入複習）→'}</button></div>}
+      {/* Not on a sentence that is already recorded (looked at again with 「回上一句」): nothing would be skipped or added there. */}
+      {keyed && !claudeDown && !alreadyMarked && <div className="pr-actions ls-skip"><span className="ls-help">{check.firstVerdict ? '照 Claude 的提示改好再批一次；真的不會，按「再給我一個提示」，或' : hasAnswer ? '寫好就請 Claude 批改；想不出來也可以' : '連第一個字都想不到？可以'}</span><button type="button" className="pr-link" onClick={() => done('again')}>{check.firstVerdict ? '先跳過這題（加入複習）→' : '不會，先跳過（加入複習）→'}</button></div>}
     </> : <>
       {acceptedByClaude
         ? <section className="pr-reference"><small>你的答案（Claude 確認過）</small><p lang="en">{answer}</p></section>
@@ -377,7 +378,7 @@ export function LessonExpress({ lessonId, lesson, prompt, draftKey, legacyDraftK
   const keyed = !!tutorKey()
   const p = prompt
   const corrected = rec.corrections > 0
-  const firstSentence = p.sample.match(/^[^.?!]+[.?!]/)?.[0] ?? p.sample
+  const firstSentence = frameSentence(p.sample)
   useTaskContext({
     label: '表達：' + p.en,
     detail: ['開放寫作題：' + p.en + '（' + p.zh + '）', '這課的句型：' + pattern + (lesson.cando ? '。目標：' + lesson.cando : ''),

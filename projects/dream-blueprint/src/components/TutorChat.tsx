@@ -109,6 +109,9 @@ export default function TutorChat({ sentence, answer, onReveal, onVerdict, onErr
   const verdict = lastJudged?.verdict ?? null
   const sentText = lastIndex < 1 ? '' : submissionText(turns[lastIndex - 1].content)
   const edited = !!verdict && !!sentText && !sameEnglish(sentText, answer)
+  // Claude said this very text is right: nothing is left to fix, and sending it again would only be one more paid
+  // check. The button comes back as soon as the answer is changed.
+  const settled = verdict === 'good' && !edited
 
   return <section className="tu-box" aria-live="polite">
     <strong>Claude 老師</strong>
@@ -120,12 +123,12 @@ export default function TutorChat({ sentence, answer, onReveal, onVerdict, onErr
     {verdict && <p className="tu-verdict">判定：<b>{verdictNames[verdict]}</b>{edited && <small>（這是你改之前那一版的判定；改過的答案還沒批改）</small>}</p>}
     {verdict && lastJudged?.score !== null && lastJudged?.score !== undefined && <RubricScore id="gept-sentence" score={lastJudged.score} />}
     {noted.length > 0 && <p className="tu-weak">記進「我的弱點」：{noted.join('、')}<small>（Emma 和之後的批改都會特別注意）</small></p>}
-    <div className="pr-actions">
+    {!settled && <div className="pr-actions">
       {attempts === 0
         ? <button type="button" className="pr-main" disabled={busy || !answered(answer)} onClick={() => send('我的翻譯：' + answer.trim(), true)}>請 Claude 批改</button>
         : <button type="button" className="pr-main" disabled={busy || !answered(answer)} onClick={() => send('我改成：' + answer.trim(), true)}>改好了，請 Claude 再批一次</button>}
       {attempts > 0 && verdict !== 'good' && <button className="pr-link" disabled={busy} onClick={() => { onReveal?.(); void send('我還是不會，再給我一個更清楚的提示（不要給整句答案）。') }}>再給我一個提示</button>}
-    </div>
+    </div>}
     {attempts > 0 && <form className="tu-ask" onSubmit={e => {
       e.preventDefault()
       void send(question.trim())

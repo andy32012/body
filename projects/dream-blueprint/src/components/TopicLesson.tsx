@@ -11,7 +11,7 @@ import { correctionKey, correctionOrder, readCorrection, storeCorrection, type C
 import StuckButton from './StuckButton'
 import { Transcript, useDialogueVoice } from './LessonParts'
 import { answered, judgeExpress, judgeWritten, levelNames, type Level, type Verdict } from '../lib/evidence'
-import { readHints, sentenceFrame, writeHint } from '../lib/lesson'
+import { frameSentence, readHints, sentenceFrame, writeHint } from '../lib/lesson'
 import { captureDraftCleanup, readDraft, transcriptLanding, writeDraft } from '../lib/drafts'
 import { tutorKey } from '../lib/tutor'
 import { openaiKey } from '../lib/voice'
@@ -688,7 +688,8 @@ function SpeakStep({ topic, rec, save, onNext, notes, date, part, task, saving }
         : done.firstVerdict ? 'Claude 看過文字稿' : '沒有人確認，先記成自評'}</b></li>
       <li data-level="none"><span>發音</span><b>未評估（只看文字稿，沒有聽你的聲音）</b></li>
     </ul>
-    <div className="tl-goals"><strong>下次的目標</strong><ol>{done.goals.map(g => <li key={g}>{g}</li>)}</ol></div>
+    <div className="tl-goals"><strong>下次的目標</strong><ol>{/* Records saved earlier can hold the same goal twice. */
+      [...new Set(done.goals)].map(g => <li key={g}>{g}</li>)}</ol></div>
     <div className="pr-actions"><button type="button" className="pr-main" disabled={saving} onClick={() => void onNext()}>{part === 'C' ? '完成第 3 次' : '下一步：寫訊息'}</button></div>
   </section>
   return <section className="tl-speak">
@@ -763,7 +764,7 @@ function WriteStep({ topic, rec, save, onNext, date, notes, saving }: StepProps)
     setText(value)
     if (value.trim() !== text.trim()) setMet(W.conditions.map(() => false))
   }
-  const firstSentence = W.sample.match(/^[^.?!]+[.?!]/)?.[0] ?? W.sample
+  const firstSentence = frameSentence(W.sample)
   useTaskContext({
     label: '寫訊息：' + W.task,
     detail: ['寫一則 3–5 句的訊息：' + W.task, '要寫到：' + W.conditions.join('；'), '這個主題的句型：' + topic.grammar.title, '參考寫法（不要直接給他）：' + W.sample, '他要寫自己的內容；幫他想內容或句型就好，不要替他寫整段。'].join('\n'),
@@ -848,7 +849,7 @@ function TopicDone({ topic, part, rec, navigate }: { topic: Topic; part: TopicPa
       <summary>看我交出的訊息</summary>
       <p className="tu-corrected" lang="en">{rec.write.answer}</p>
     </details>}
-    {goals?.length ? <div className="tl-goals"><strong>下次說的時候</strong><ol>{goals.map(g => <li key={g}>{g}</li>)}</ol></div> : null}
+    {goals?.length ? <div className="tl-goals"><strong>下次說的時候</strong><ol>{[...new Set(goals)].map(g => <li key={g}>{g}</li>)}</ol></div> : null}
     <p className={'ls-goal' + (stable ? ' tl-stable' : '')}><small>接下來</small>{nextLine}</p>
     <div className="pr-actions">
       <button type="button" className="pr-main" onClick={() => navigate('today')}>回今天</button>

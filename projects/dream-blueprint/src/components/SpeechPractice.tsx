@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import ReadAloudCheck from './ReadAloudCheck'
+import { speakGuarded } from '../lib/tts'
 
 interface Props {
   english: string
@@ -24,15 +25,14 @@ function SentenceAudio({ english, chinese, rate = 0.85, onSpoken }: Props) {
   const url = useRef('')
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const generation = useRef(0)
-  const speech = useRef<SpeechSynthesisUtterance | null>(null)
+  /** Stops the sentence being read, if one is. */
+  const speech = useRef<(() => void) | null>(null)
   const player = useRef<HTMLAudioElement | null>(null)
 
   function stopSpeech() {
-    if (!speech.current) return
-    speech.current.onend = null
-    speech.current.onerror = null
+    const stop = speech.current
     speech.current = null
-    window.speechSynthesis?.cancel()
+    stop?.()
   }
 
   function releaseMic() {
@@ -65,18 +65,15 @@ function SentenceAudio({ english, chinese, rate = 0.85, onSpoken }: Props) {
   function speak() {
     stopSpeech()
     player.current?.pause()
-    try {
-      const phrase = new SpeechSynthesisUtterance(english)
-      phrase.lang = 'en-US'
-      phrase.rate = Number.isFinite(rate) ? Math.max(0.1, Math.min(10, rate)) : 0.85
-      phrase.onend = () => { setSpeaking(false); speech.current = null }
-      phrase.onerror = readInstead
-      speech.current = phrase
-      setSpeaking(true)
-      window.speechSynthesis.speak(phrase)
-    } catch {
-      readInstead()
-    }
+    setSpeaking(true)
+    // The button waits for the sentence to end. A phone that never reports the end (or anything at all) would leave it
+    // on 「朗讀中…」 for good: speakGuarded gives up after the longest the sentence could take, and the button comes back.
+    // Starting a sentence stops the one before it without a report, so a report is always about this sentence.
+    speech.current = speakGuarded(english, rate, result => {
+      speech.current = null
+      if (result === 'failed') readInstead()
+      else setSpeaking(false)
+    })
   }
 
   function skipRecording(message = '已略過錄音，可以完成今天的練習。') {

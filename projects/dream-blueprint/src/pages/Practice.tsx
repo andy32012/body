@@ -37,12 +37,12 @@ import WordSkills from "../components/WordSkills";
 import {
   addEvidence,
   answered,
+  dayRecords,
   judgeCheckpoint,
   judgeExpress,
   judgeVariation,
   judgeWritten,
   levelNames,
-  readEvidence,
   sourceNames,
   type Level,
   type Verdict,
@@ -700,7 +700,19 @@ function PracticeRun({ state, update, navigate, selection }: PageProps & { selec
           const already = (lessonRecord?.varied ?? 0) > at;
           return (<>
             {at > 0 && <button type="button" className="pr-link ls-back" onClick={() => { changedAt.current = Date.now(); setVaried(at - 1); }}>← 回上一句（換個說法 {at}，你寫的還在）</button>}
-            {already && <p className="ls-help">這句之前已經記過了：可以再改、再請 Claude 看，紀錄照第一次的算。</p>}
+            {/* Looking back at a sentence that is already recorded: the way forward is said plainly. Before, the only
+                button onward read 「先跳過這題（加入複習）」, though nothing is skipped or added here. */}
+            {already && <div className="ls-review-note" role="status">
+              <p>這句之前已經記過了：可以再改、再請 Claude 看，紀錄照第一次的算。</p>
+              <button type="button" className="pr-main" onClick={() => {
+                if (!settled()) return;
+                // The last one recorded already (finished on another device): the lesson is at the next step.
+                if (at + 1 >= todays.length) { go("express"); return; }
+                changedAt.current = Date.now();
+                setVaried(at + 1);
+                requestAnimationFrame(() => pane.current?.scrollIntoView({ block: "start" }));
+              }}>{at + 1 < todays.length ? "回到換個說法 " + (at + 2) + " →" : "下一步：表達 →"}</button>
+            </div>}
             <LessonVariation
               key={at}
               item={v}
@@ -994,12 +1006,12 @@ function PracticeRun({ state, update, navigate, selection }: PageProps & { selec
               </>;
             })()}
             {(live || current.checkpoint) && (() => {
-              const today = readEvidence(state.notes, current.unit).filter((e) => e.day === date && !e.wrong && (e.source !== "checkpoint" || !e.item));
+              const today = dayRecords(state.notes, current.unit, date);
               return today.length > 0 && (
                 <div className="ls-evidence">
                   <strong>今天留下的能力紀錄</strong>
-                  <ul>{today.map((e) => (
-                    <li key={e.source + (e.item ?? "")} data-level={e.level}><span>{sourceNames[e.source]}</span><b>{e.skill === "listen" ? (e.level === "assisted" ? "要看字才懂" : "只聽也懂") : levelNames[e.level]}</b></li>
+                  <ul>{today.map(({ key, record: e }) => (
+                    <li key={key} data-level={e.level}><span>{sourceNames[e.source]}</span><b>{e.skill === "listen" ? (e.level === "assisted" ? "要看字才懂" : "只聽也懂") : levelNames[e.level]}</b></li>
                   ))}</ul>
                   <small>「完成」和「學會」分開記。要算「延後換題仍能完成」，要等之後的小關卡或隔幾個單元的回想；「自評完成・待確認」可以到「紀錄」請 Claude 看；沒寫答案的不算作答。</small>
                 </div>

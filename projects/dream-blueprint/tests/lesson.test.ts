@@ -143,6 +143,45 @@ test('上到一半的課：關掉再開、隔天回來都接得回原本的步�
   assert.equal(sentenceFrame('I am a nursing student.'), 'I a_ a n______ s______.')
 })
 
+test('「句架」提示給的是第一個真的句子：Mr.、a.m. 不算句子結束，開頭的招呼語跳過', async () => {
+  const { frameSentence, sentenceFrame } = await import('../src/lib/lesson.ts')
+  // A title or a time is not the end of the sentence (the hint used to show only 「M_.」).
+  assert.equal(frameSentence('Mr. Lin was in pain last night. He was awake at two.'), 'Mr. Lin was in pain last night.')
+  assert.equal(sentenceFrame(frameSentence('Mr. Lin was in pain last night. He was awake at two.')), 'M_. L__ w__ i_ p___ l___ n____.')
+  assert.equal(frameSentence('At 3 a.m., Mrs. Chen fell in the bathroom due to dizziness. The fall caused a small cut.'),
+    'At 3 a.m., Mrs. Chen fell in the bathroom due to dizziness.')
+  assert.equal(frameSentence('I get up at 7 a.m. Then I go to school.'), 'I get up at 7 a.m.', 'a time at the end of a sentence still ends it')
+  assert.equal(frameSentence("At 6 a.m., Mr. Lin's temperature was 38.9 degrees. It dropped to 37.4 degrees."),
+    "At 6 a.m., Mr. Lin's temperature was 38.9 degrees.", 'the point inside a number is not a full stop')
+  // A greeting or a two-word opener says nothing about how to write the message (the hint used to show only 「H_!」).
+  assert.equal(frameSentence("Hi! I usually get up at six thirty on weekdays, and I go to bed at eleven. Thank you!"),
+    'I usually get up at six thirty on weekdays, and I go to bed at eleven.')
+  assert.equal(frameSentence("Hi everyone! I'm Xuanye. I'm from Taichung, and I'm a second-year nursing student."),
+    "I'm from Taichung, and I'm a second-year nursing student.")
+  assert.equal(frameSentence('Hi, Ms. Chen. I came down with a cold, so I need to take a day off today.'),
+    'I came down with a cold, so I need to take a day off today.')
+  // Short sentences that are the answer itself stay.
+  assert.equal(frameSentence('Are you cold? Are you hungry? Is your room quiet?'), 'Are you cold?')
+  assert.equal(frameSentence('Hello, I\'m looking for a quiet room with a desk and a closet. I want to move in next month.'),
+    "Hello, I'm looking for a quiet room with a desk and a closet.")
+  // Nothing longer to show: the first sentence, or the whole text when it has no full stop.
+  assert.equal(frameSentence('Hi! Thanks!'), 'Hi!')
+  assert.equal(frameSentence('  a cup of tea  '), 'a cup of tea')
+  assert.equal(frameSentence(''), '')
+})
+
+test('每一題「句架」提示都有東西可看：課文和生活主題的範例都給得出三個字以上的句子', async () => {
+  const { frameSentence } = await import('../src/lib/lesson.ts')
+  const topics = JSON.parse(readFileSync(new URL('../src/data/topics.json', import.meta.url), 'utf8')) as { id: string; write: { sample: string } }[]
+  const samples = [
+    ...lessons.flatMap(l => l.prompts.map(p => ['單元 ' + l.unit, p.sample] as const)),
+    ...topics.map(t => ['生活主題 ' + t.id, t.write.sample] as const),
+  ]
+  assert.ok(samples.length > 250)
+  const thin = samples.filter(([, sample]) => (frameSentence(sample).match(/[A-Za-z][A-Za-z']*/g) ?? []).length < 3)
+  assert.deepEqual(thin, [], '這些範例的句架只剩一兩個字')
+})
+
 test('學對記對：多堂沒做完都找得到、提示不會忘、重送不等於改好', async () => {
   const { updateLesson, pendingLessons, resumeTarget, moveLesson, readHints, writeHint, issuesFixed, lessonKey } = await import('../src/lib/lesson.ts')
   // Two earlier lessons with 表達 left; a third lesson started today moves the active pointer.

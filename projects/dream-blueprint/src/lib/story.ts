@@ -344,7 +344,14 @@ export function meaningQuestions(passage: Passage, all: readonly Passage[], look
   const ownMeanings = new Set(own.map(w => w.zh))
   const others = all.filter(p => p.level === passage.level && p.id !== passage.id).flatMap(p => p.words ?? []).filter(w => !ownMeanings.has(w.zh))
   if (others.length < 2) return []
-  const picked = [...free].sort((a, b) => hash(passage.id + a.en) - hash(passage.id + b.en)).slice(0, count)
+  // One question for each word as it stands in the text: "people" can carry two notes (people 人們, person 的複數).
+  const asked = new Set<string>()
+  const picked = [...free].sort((a, b) => hash(passage.id + a.en) - hash(passage.id + b.en)).filter(w => {
+    const form = (w.form ?? w.en).toLowerCase()
+    if (asked.has(form)) return false
+    asked.add(form)
+    return true
+  }).slice(0, count)
   return picked.map(w => {
     const seed = hash(passage.id + '/' + w.en)
     const wrong: string[] = []

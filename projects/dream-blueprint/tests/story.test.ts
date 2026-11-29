@@ -85,6 +85,21 @@ test('讀完考字義：只考沒查過的字，選項三個、答案在裡面�
   assert.ok(meaningQuestions(p, all, new Set([one]), 20).every(q => q.form.toLowerCase() !== one), '查過的字不會被考')
 })
 
+test('讀完考字義：文章裡的同一個字只考一次（people 有「人們」和 person 的複數兩個單字註解）', () => {
+  // L1-P04 notes "people" twice (people 人們 / person 的複數). Looking up another word used to bring both into the quiz.
+  const party = all.find(p => p.id === 'L1-P04')!
+  assert.equal(party.words!.filter(w => (w.form ?? w.en) === 'people').length, 2, '這段的 people 有兩個註解')
+  for (const looked of [[], ['parents'], ['party'], ['park']]) {
+    const forms = meaningQuestions(party, all, new Set(looked)).map(q => q.form)
+    assert.equal(new Set(forms).size, forms.length, '查過 ' + (looked.join('、') || '（沒有）') + ' 以後考的字：' + forms.join('、'))
+  }
+  // However many are asked and whatever was looked up, no passage asks about the same word twice.
+  for (const p of all) {
+    const forms = meaningQuestions(p, all, new Set(), 20).map(q => q.form.toLowerCase())
+    assert.equal(new Set(forms).size, forms.length, p.id + ' 同一個字考了兩次：' + forms.join('、'))
+  }
+})
+
 test('聽寫對答案：大小寫、標點、縮寫不算錯；少寫和多寫的字分開標出來', () => {
   const s = "I don't have a fever, but I'm tired."
   assert.deepEqual(dictationScore('i do not have a fever but i am tired', s).right, dictationScore(s, s).total)

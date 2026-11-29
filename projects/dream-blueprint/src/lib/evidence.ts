@@ -94,6 +94,14 @@ export function addEvidence(notes: Record<string, string>, unit: number, ev: Evi
   const list = mergeEvidenceRecords(existing, [entry])
   return { ...notes, [evidenceKey(unit)]: JSON.stringify(list) }
 }
+/** What the lesson's last screen lists as that day's records of the unit: no answers Claude marked wrong, and a
+ *  checkpoint as its overall result (not sentence by sentence). Two records of one kind can share a day — yesterday's
+ *  表達 finished today, then today's own — so every row carries a key of its own. */
+export function dayRecords(notes: Record<string, string>, unit: number, day: string): { key: string; record: Evidence }[] {
+  return readEvidence(notes, unit)
+    .filter(e => e.day === day && !e.wrong && (e.source !== 'checkpoint' || !e.item))
+    .map((record, i) => ({ key: record.attemptId ? 'id:' + record.attemptId : 'row:' + i, record }))
+}
 export function setEvidenceLevel(notes: Record<string, string>, unit: number, index: number, level: Level) {
   const list = readEvidence(notes, unit)
   if (!list[index]) return notes

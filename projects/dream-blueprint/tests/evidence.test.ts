@@ -50,6 +50,30 @@ test('紀錄：同一天同一來源只留一筆；確認後清掉答案；寫�
   assert.equal(bestLevel(readEvidence(notes, 1), 'listen'), 'assisted')
 })
 
+test('今天留下的能力紀錄：同一天補完昨天的表達、又上完今天的，兩筆「用自己的話」各有自己的一列', async () => {
+  const { dayRecords } = await import('../src/lib/evidence.ts')
+  const day = '2026-12-06'
+  // Yesterday's lesson was left before 表達; it is finished today (with a hint), then today's own lesson (alone).
+  let notes = addEvidence({}, 2, { day, level: 'assisted', source: 'express', skill: 'write' })
+  notes = addEvidence(notes, 2, { day, level: 'independent', source: 'pattern', skill: 'write', item: 'u2-d4' })
+  notes = addEvidence(notes, 2, { day, level: 'independent', source: 'express', skill: 'write' })
+  // Left out of the list: another day, an answer Claude marked wrong, and a checkpoint's single sentences.
+  notes = addEvidence(notes, 2, { day: '2026-12-05', level: 'independent', source: 'pattern', skill: 'write', item: 'u2-d3' })
+  notes = addEvidence(notes, 2, { day, level: 'pending', source: 'vary', skill: 'write', item: 'u2-v7', answer: 'This are masks.', wrong: 'this 要用 these' })
+  notes = addEvidence(notes, 2, { day, level: 'independent', source: 'checkpoint', skill: 'write', item: 'u2-c1' })
+  notes = addEvidence(notes, 2, { day, level: 'independent', source: 'checkpoint', skill: 'write' })
+  const rows = dayRecords(notes, 2, day)
+  assert.deepEqual(rows.map(r => r.record.source + ':' + (r.record.item ?? '') + ':' + r.record.level),
+    ['express::assisted', 'pattern:u2-d4:independent', 'express::independent', 'checkpoint::independent'])
+  assert.equal(new Set(rows.map(r => r.key)).size, rows.length, 'every row has a key of its own: ' + rows.map(r => r.key).join(' '))
+  // Records saved before submissions had IDs still get different keys.
+  const old = { 'evidence.3': JSON.stringify([
+    { day, level: 'assisted', source: 'express', skill: 'write' }, { day, level: 'independent', source: 'listen', skill: 'listen' },
+  ]) }
+  assert.equal(new Set(dayRecords(old, 3, day).map(r => r.key)).size, 2)
+  assert.deepEqual(dayRecords({}, 2, day), [])
+})
+
 test('中翻英回饋：意思變了是第四種判定；跟參考句比對只標出不一樣的地方', async () => {
   const { verdictOf } = await import('../src/lib/tutor.ts')
   const { compareWithReference } = await import('../src/lib/evidence.ts')

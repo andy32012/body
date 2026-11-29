@@ -160,14 +160,16 @@ export default function MemoryPanel() {
         這台裝置也把對話逐字稿（問問 Claude、英文口說）存進試算表的「對話紀錄」（預設關）</label>
       {logsError && <p className="set-warn" role="alert">{logsError}</p>}
       {logs && <p>逐字稿未送達時會在這個分頁保留待補傳。關閉這項設定或換雲端帳戶會清除待傳內容。</p>}
-      <SyncQr key={cloudScope(drive)} />
+      {/* The QR code and the history list are neighbours: each needs a key of its own. With the same key React kept the
+          old QR block and added another one every time this panel was drawn again. */}
+      <SyncQr key={'qr:' + cloudScope(drive)} />
       <p>掃了沒反應，或是用加到主畫面的 App 開的？就改用同步碼：按下面的按鈕複製，用 LINE 傳給自己，貼到那台的「貼上同步碼」。</p>
       <div className="set-actions">
         <button type="button" onClick={copyCode}>複製同步碼（給手機用）</button>
         <button type="button" disabled={busy} onClick={() => { void disconnectDrive(drive).then(() => { setDrive(driveConfig()); setStatus('這台裝置已中斷雲端硬碟。') }, (e: unknown) => setStatus(String(e))) }}>這台裝置中斷連線</button>
       </div>
       <textarea readOnly rows={2} value={syncCode()} aria-label="同步碼" onFocus={e => e.target.select()} />
-      <CloudHistory key={drive.generation ?? drive.url} scope={drive.generation ?? drive.url} onStatus={setStatus} />
+      <CloudHistory key={'history:' + (drive.generation ?? drive.url)} scope={drive.generation ?? drive.url} onStatus={setStatus} />
       <details className="set-details">
         <summary>{cloudScriptVersion() >= appsScriptVersion ? `雲端小程式 v${appsScriptVersion}` : `更新雲端小程式到 v${appsScriptVersion}（同步、對話與封存）`}</summary>
         <ol>

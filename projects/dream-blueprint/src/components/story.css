@@ -17,10 +17,14 @@
 /* The meaning of a tapped word sits under its sentence, in the flow of the text: nothing floats over what is being read. */
 .st-lookup { grid-column: 1 / -1; margin: 0 0 .25rem; display: grid; gap: 2px; padding: .55rem .8rem; border-radius: 12px;
   background: var(--practice-inset); border: 1px solid var(--practice-accent); line-height: 1.55; }
-.st-lookup b { font-size: 1.08rem; }
+/* It is a box now, not a paragraph (so a sentence's underline while it is read aloud no longer runs through it); the
+   sizes it had as a paragraph stay: the practice page's line height, and under a sentence of 短文讀聽 that text's size. */
+.pr-pane .st-lookup { line-height: 1.7; }
+.st-lines .st-lookup { margin: 0; font-size: 1.08rem; overflow-wrap: anywhere; }
 /* The tapped word and a speaker to hear it, like the speakers in front of each sentence. */
 .st-lookup-word { display: flex; align-items: center; gap: .45rem; min-width: 0; }
-.st-lookup-word b { overflow-wrap: anywhere; }
+/* Only the tapped word is larger: the 一字多義 label in the note below keeps its own small size. */
+.st-lookup-word b { font-size: 1.08rem; overflow-wrap: anywhere; }
 .st-lookup .st-lookup-ask { justify-self: start; margin-top: .35rem; min-height: 36px; font-size: .84rem; }
 .practice-page button.st-lookup-say { width: 32px; height: 32px; min-height: 32px; padding: 0; border-radius: 50%; display: grid; place-items: center; flex: none; }
 .st-lookup small { color: var(--practice-secondary); font-size: .8rem; }

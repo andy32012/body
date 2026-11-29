@@ -100,10 +100,18 @@ async function post(body: object, d = read(), signal?: AbortSignal) {
       if ([401, 403, 404, 410].includes(res.status)) {
         throw new CloudConnectionError('無法存取這個雲端部署。請確認部署網址，以及「誰可以存取」是否選為「所有人」。')
       }
-      return res.json()
+      // When the script itself could not run (Google busy, a limit reached) Google answers with a web page, not the
+      // script's JSON. Say so plainly instead of showing the browser's parse error; trying again later is the way on.
+      return res.json().catch((error: unknown) => {
+        if (error instanceof SyntaxError) throw new Error('雲端硬碟這次沒有正常回應，請稍後再試。')
+        throw error
+      })
     }).catch((error: unknown) => {
       if (signal?.aborted) throw signal.reason ?? error
       if (controller.signal.aborted) throw new Error('雲端硬碟等候逾時，請稍後再試。')
+      // Nothing came back at all. The browser only says "Failed to fetch" or "Load failed": usually the network, and on
+      // a first connection a deployment that is not open to 「所有人」 looks the same from here.
+      if (error instanceof TypeError) throw new Error('連不上雲端硬碟。請檢查網路；網路正常的話，確認雲端小程式部署的存取權是「所有人」。')
       throw error
     }).finally(() => {
       clearTimeout(timeout)

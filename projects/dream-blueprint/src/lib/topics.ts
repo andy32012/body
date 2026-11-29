@@ -216,9 +216,10 @@ export function judgeSpeak(r: { said: boolean; transcript: string; help: readonl
 /** C counts as 「延後換題仍能完成」 only with two of the new sentences written alone and checked. */
 export const judgeReview = (items: readonly (Level | null)[]) => judgeCheckpoint(items)
 
-/** One or two things to work on: Claude's fixes first, then conditions the answer left out. */
+/** One or two things to work on: Claude's fixes first, then conditions the answer left out.
+ *  Two mistakes of one kind come back with the same reason: that is one goal, and the second place goes to something else. */
 export function speakGoals(fixes: readonly { why?: string }[], unmet: readonly string[]): string[] {
-  const goals = [...fixes.map(f => f.why?.trim() ?? '').filter(Boolean), ...unmet.map(c => '下次記得：' + c)]
+  const goals = [...new Set([...fixes.map(f => f.why?.trim() ?? '').filter(Boolean), ...unmet.map(c => '下次記得：' + c)])]
   if (!goals.length) goals.push('下次不看條件清單，直接說完', '說完再多加一句細節（時間、地點或原因）')
   return goals.slice(0, 2)
 }

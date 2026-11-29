@@ -196,7 +196,9 @@ export function Translation({
       )}
       {hint >= 1 && <TutorChat sentence={sentence} answer={answer} autoSend={sendNow} onError={() => setClaudeDown(true)} onReveal={() => setSeenHint(true)} trackWeak={!alreadyMarked}
         onVerdict={(v, attempt, text) => { setLatest({ v, text }); if (attempt === 1 && !firstVerdict) { setFirstVerdict(v); setCheckedText(text); record(hint, seenHint, v, askedHelp, text); } }} />}
-      {hint >= 1 && (
+      {/* Once Claude has said the answer in the box is right there is nothing left to check: the hints fold away, so a
+          tap on them afterwards cannot turn an answer written alone into 有提示完成. Changing the answer brings them back. */}
+      {hint >= 1 && !acceptedByClaude && (
         <section className="pr-hint">
           <strong>自己檢查看看</strong>
           <p>{sentence.hints[0]}</p>

@@ -71,6 +71,53 @@ function pause(ms: number, signal: AbortSignal): Promise<void> {
   })
 }
 
+/** The longest one sentence can take to be spoken, with room to spare. Past this without any event, the device is not
+ *  going to report the end. */
+const stallLimit = (text: string, rate: number) => 2500 + text.length * 120 / rate
+
+/** `stalled`: the device reported nothing (no end, no error) for longer than the sentence could take. */
+export type GuardedResult = 'played' | 'failed' | 'stopped' | 'stalled'
+
+/** One sentence in the device's own English voice, for a button that waits until it has been said. `done` is called
+ *  once. Some phones never report the end of a sentence (or anything at all when a voice is blocked): the button would
+ *  wait forever, so after the longest the sentence could take `done('stalled')` is called and the stuck speech is
+ *  cancelled, which lets the next press play. Returns a function that stops the speech without calling `done`. */
+export function speakGuarded(text: string, rate: number, done: (result: GuardedResult) => void): () => void {
+  let finished = false
+  let limit: ReturnType<typeof setTimeout> | undefined
+  let utterance: SpeechSynthesisUtterance | undefined
+  function finish(result?: GuardedResult) {
+    if (finished) return
+    finished = true
+    clearTimeout(limit)
+    if (utterance) utterance.onend = utterance.onerror = null
+    // Stopped by the caller, or never reported: clear the device's queue. A sentence that ended or failed is already out of it.
+    if (result === undefined || result === 'stalled') {
+      try { window.speechSynthesis?.cancel() } catch { /* nothing to stop */ }
+    }
+    if (result) done(result)
+  }
+  // A device without a voice (or one that refuses the sentence) is reported after the setup, outside the try:
+  // whatever `done` does is the caller's business and must not be mistaken for a failed voice.
+  let unable = false
+  try {
+    const synth = window.speechSynthesis
+    if (!synth) unable = true
+    else {
+      const u = utterance = new SpeechSynthesisUtterance(text)
+      u.lang = 'en-US'
+      u.rate = Number.isFinite(rate) ? Math.max(0.1, Math.min(10, rate)) : 0.85
+      u.onend = () => finish('played')
+      // Another sentence was started elsewhere on the page: this one was stopped, the voice still works.
+      u.onerror = e => finish(e.error === 'canceled' || e.error === 'interrupted' ? 'stopped' : 'failed')
+      limit = setTimeout(() => finish('stalled'), stallLimit(text, u.rate))
+      synth.speak(u)
+    }
+  } catch { unable = true }
+  if (unable) finish('failed')
+  return () => finish()
+}
+
 function speakOnce(text: string, rate: number, signal: AbortSignal): Promise<PlaybackResult> {
   return new Promise(resolve => {
     let limit: ReturnType<typeof setTimeout> | undefined
@@ -94,7 +141,7 @@ function speakOnce(text: string, rate: number, signal: AbortSignal): Promise<Pla
       limit = setTimeout(() => {
         finish('failed')
         try { synth.cancel() } catch { /* nothing to stop */ }
-      }, 2500 + text.length * 120 / rate)
+      }, stallLimit(text, rate))
       signal.addEventListener('abort', abort, { once: true })
       u.onend = () => finish('played')
       u.onerror = e => finish(e.error === 'canceled' || e.error === 'interrupted' ? 'aborted' : 'failed')

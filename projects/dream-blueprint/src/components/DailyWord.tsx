@@ -126,7 +126,8 @@ export default function DailyWord({ state, update, today, onClose }: Props) {
           <strong className="daily-word-term" lang="en">{word.en}</strong>
           {visibleForms
             ? grouped
-              ? <ul className="daily-word-forms">{groups.map(f => <li key={f.forms.join('/')}>
+              ? <ul className="daily-word-forms">{/* Two meanings can share a spelling (measure: 尺度／一項措施), so the place in the list is part of the key. */
+                groups.map((f, n) => <li key={n + ':' + f.forms.join('/')}>
                 {f.forms.map((form, i) => <span key={form} className="daily-word-form">
                   {i > 0 && ' / '}<b lang="en">{form}</b> {listen(form, '', 'daily-word-form-listen')}
                 </span>)} {f.sensePos ? meaningLine(f) : <><small>{f.pos}</small> {f.zh}</>}

@@ -83,3 +83,28 @@ test('中翻英的批改要有判定、0–2 分和說明才算數：只回判�
   assert.equal(sentenceJudgement('請再讀一次題目。'), null, '純聊天不是批改')
   assert.deepEqual(sentenceJudgement('意思大致對，但 is 和 are 混用。\n得分：2\n判定：小錯'), { verdict: 'small', score: 1 }, '分數和判定不一致時照比較嚴的')
 })
+
+test('連不上 Claude（斷線、被擋）時說白話，不丟瀏覽器的英文錯誤；自己取消的請求照樣算取消', async () => {
+  const { askTutor } = await import('../src/lib/tutor.ts')
+  const storage = new Map<string, string>([['dream-blueprint.claude-key', 'sk-ant-test']])
+  Object.assign(globalThis, { localStorage: { getItem: (k: string) => storage.get(k) ?? null, setItem: (k: string, v: string) => storage.set(k, v), removeItem: (k: string) => storage.delete(k) } })
+  const realFetch = globalThis.fetch
+  try {
+    // What a browser throws when nothing came back: Chrome says "Failed to fetch", Safari "Load failed".
+    for (const browserText of ['Failed to fetch', 'Load failed']) {
+      globalThis.fetch = (async () => { throw new TypeError(browserText) }) as unknown as typeof fetch
+      await assert.rejects(askTutor('批改', [{ role: 'user', content: '我的翻譯：I am a student.' }]),
+        (e: Error) => /連不上 Claude/.test(e.message) && !e.message.includes(browserText) && e.name !== 'ClaudeIncomplete')
+    }
+    // Leaving the sentence cancels the check: that stays a cancellation, not "no network".
+    const controller = new AbortController()
+    const cancelled = new DOMException('The operation was aborted.', 'AbortError')
+    globalThis.fetch = (async () => { controller.abort(); throw cancelled }) as unknown as typeof fetch
+    await assert.rejects(askTutor('批改', [{ role: 'user', content: '我的翻譯：I am a student.' }], controller.signal), (e: unknown) => e === cancelled)
+    // A cancelled request can also surface as a TypeError on some browsers: still not reported as a network problem.
+    const second = new AbortController()
+    const odd = new TypeError('cancelled')
+    globalThis.fetch = (async () => { second.abort(); throw odd }) as unknown as typeof fetch
+    await assert.rejects(askTutor('批改', [{ role: 'user', content: '我的翻譯：I am a student.' }], second.signal), (e: unknown) => e === odd)
+  } finally { globalThis.fetch = realFetch }
+})

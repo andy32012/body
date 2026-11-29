@@ -470,9 +470,10 @@ function App() {
     {wordOpen&&<DailyWord state={state} update={update} today={today} onClose={closeWord}/>}
     {/* The level test stays out of sight until it is due; then it pops up here, after 今日單字. */}
     {page==='today'&&!syncing&&!pairing&&!wordOpen&&!!state.notes[seenKey(today)]&&showTestPrompt(state.notes,today)&&<TestPrompt state={state} update={update} today={today}/>}
-    {page!=='speaking'&&<AIAssistant key={pairing===null?'k':'p'} progress={handoffText(state,today,'assistant')}/>}
-    {pairing&&<PairReceive key={pairing} payload={pairing} onDone={()=>{clearPairing();setPairing(null)}}/>}
-    {syncing&&<SyncReceive key={syncing.id} code={syncing.code} signal={syncing.controller.signal} onDone={()=>{
+    {/* These three are neighbours: each key starts with its own word, so no two can ever be the same. */}
+    {page!=='speaking'&&<AIAssistant key={pairing===null?'assistant':'assistant-paired'} progress={handoffText(state,today,'assistant')}/>}
+    {pairing&&<PairReceive key={'pair:'+pairing} payload={pairing} onDone={()=>{clearPairing();setPairing(null)}}/>}
+    {syncing&&<SyncReceive key={'sync:'+syncing.id} code={syncing.code} signal={syncing.controller.signal} onDone={()=>{
       if (syncRequest.current!==syncing) return
       syncing.controller.abort()
       syncRequest.current=null

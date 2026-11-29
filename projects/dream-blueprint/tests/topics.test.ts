@@ -117,6 +117,13 @@ test('speaking: only a checked transcript is 獨立, saying it alone is 待確�
   assert.equal(speakGoals([], []).length, 2)
 })
 
+test('下次的目標：Claude 兩個錯給同一句理由時只列一次，第二個位置留給另一件事', () => {
+  const same = '少了 be 動詞：主詞後面要有 am／is／are。'
+  assert.deepEqual(speakGoals([{ why: same }, { why: ' ' + same + ' ' }], []), [same], 'the same reason is one goal')
+  assert.deepEqual(speakGoals([{ why: same }, { why: same }, { why: '複數名詞要加 s' }], []), [same, '複數名詞要加 s'])
+  assert.deepEqual(speakGoals([{ why: same }, { why: same }], ['問對方兩個問題']), [same, '下次記得：問對方兩個問題'])
+})
+
 test('changed-context review: two sentences written alone and checked make it 延後換題仍能完成', () => {
   assert.equal(judgeReview(['independent', 'independent', 'assisted']), 'delayed')
   assert.equal(judgeReview(['independent', 'pending', 'assisted']), 'pending')

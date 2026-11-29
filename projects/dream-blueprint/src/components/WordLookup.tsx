@@ -37,14 +37,15 @@ export function useLookup(passage: Pick<Passage, 'words'>, opts: { rate?: number
     setSeen(list => list.some(l => sameLookup(l, found)) ? list : [...list, found])
   }
   const canSay = typeof window !== 'undefined' && 'speechSynthesis' in window
-  const box = picked && <p className="st-lookup" role="status">
+  // A box, not a paragraph: the note for a word with two meanings (HomographNote) is a box of its own inside it.
+  const box = picked && <div className="st-lookup" role="status">
     <span className="st-lookup-word"><b lang="en">{picked.form}</b>
       {canSay && <button type="button" className="st-lookup-say" aria-label="聽發音" title="聽發音"
         onClick={() => { opts.onSay?.(); void speakEnglish(picked.form, opts.rate) }}><Volume2 size={15} /></button>}</span>
     {'miss' in picked ? <span>字表裡沒有這個字（可能是名字、數字或字表以外的字），可以按「問問 Claude」。</span>
       : <><span>{picked.zh}</span><HomographNote en={picked.en} side="everyday" /><small>{picked.from === 'passage' ? '這段裡的意思' : picked.from === 'extra' ? '常用字的說明（不在 7000 單字表裡）' : '字表的意思' + (picked.form.toLowerCase() !== headword(picked.en) ? '（原形 ' + headword(picked.en) + '）' : '')}</small></>}
     {opts.askTeacher && <button type="button" className="ask-word st-lookup-ask" onClick={() => askClaude(wordQuestion(picked.form))}><PetIcon size={16} />問 Claude 老師</button>}
-  </p>
+  </div>
   return { tap, box, line: location?.line, index: location?.index, segment: location?.segment, seen }
 }
 

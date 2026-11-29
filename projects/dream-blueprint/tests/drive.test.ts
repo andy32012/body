@@ -156,3 +156,26 @@ test('手機和電腦時鐘不一樣：時鐘慢的那台存上去的版本也�
   } finally { fake.restore() }
   assert.equal(syncDecision(1500, 2000, 1800), 'pull', '舊版留下比較小的雲端時間，也算雲端變了')
 })
+
+test('雲端硬碟連不上、或 Google 回的不是資料：講白話，不丟瀏覽器的英文錯誤；暫時的問題之後還會再試', async () => {
+  const { loadDriveState, CloudConnectionError } = await import('../src/lib/drive')
+  const drive = { url, token }
+  store.set('dream-blueprint.drive', JSON.stringify(drive))
+  Object.assign(globalThis, { window: { dispatchEvent() {} } })
+  const realFetch = globalThis.fetch
+  try {
+    // Nothing came back (Chrome: "Failed to fetch", Safari: "Load failed").
+    for (const browserText of ['Failed to fetch', 'Load failed']) {
+      globalThis.fetch = (async () => { throw new TypeError(browserText) }) as unknown as typeof fetch
+      await assert.rejects(loadDriveState(drive), (e: Error) => /連不上雲端硬碟/.test(e.message) && !e.message.includes(browserText)
+        && !(e instanceof CloudConnectionError), '不是連線設定壞掉：自動同步之後還會再試')
+    }
+    // The script could not run and Google answered with a web page: reading it as JSON fails.
+    globalThis.fetch = (async () => ({ status: 200, json: async () => JSON.parse('<!DOCTYPE html><html>') })) as unknown as typeof fetch
+    await assert.rejects(loadDriveState(drive), (e: Error) => /沒有正常回應/.test(e.message) && !/JSON|token|DOCTYPE/i.test(e.message)
+      && !(e instanceof CloudConnectionError))
+    // A deployment that really is closed or gone is still reported as a connection to fix.
+    globalThis.fetch = (async () => ({ status: 403, json: async () => ({}) })) as unknown as typeof fetch
+    await assert.rejects(loadDriveState(drive), (e: Error) => e instanceof CloudConnectionError)
+  } finally { globalThis.fetch = realFetch; store.clear() }
+})

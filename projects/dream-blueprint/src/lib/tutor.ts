@@ -107,6 +107,11 @@ async function callClaude(system: string, turns: { role: 'user' | 'assistant'; c
       'anthropic-dangerous-direct-browser-access': 'true',
     },
     body: JSON.stringify({ model: tutorModel(), max_tokens: replyLimit, system, messages: turns }),
+  }).catch((error: unknown) => {
+    // No answer at all (offline, a blocked request): the browser only says "Failed to fetch" or "Load failed". A request
+    // that was cancelled stays a cancellation, so the caller can tell it apart.
+    if (signal?.aborted || !(error instanceof TypeError)) throw error
+    throw new Error('連不上 Claude：檢查網路後再試一次。')
   })
   const data = await res.json().catch(() => null)
   if (!res.ok) {

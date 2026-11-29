@@ -617,6 +617,23 @@ export function variationsFor(lesson: Lesson, day: number) {
 /** Days 1–5 each have their own open task (表達). */
 export const promptFor = (lesson: Lesson, day: number) => lesson.prompts[(lessonDay(day) - 1) % lesson.prompts.length]
 
+const wordCount = (text: string) => (text.match(/[A-Za-z][A-Za-z']*/g) ?? []).length
+/** The sentence of a model answer that the 句架 hint is made from: its first real sentence.
+ *  "Mr.", "a.m." and "38.9" do not end a sentence, and a greeting or a one- or two-word opener ("Hi everyone!",
+ *  "I'm Xuanye.") is passed over when a fuller sentence follows — a frame of 「H_!」 costs a hint and shows nothing. */
+export function frameSentence(sample: string): string {
+  // Dots that are part of a title, a time or a number are set aside while the text is cut into sentences.
+  const dot = '\u0001'
+  const guarded = sample
+    .replace(/(\d)\.(?=\d)/g, '$1' + dot)
+    .replace(/\b(Mr|Mrs|Ms|Dr)\./g, '$1' + dot)
+    .replace(/\b([ap])\.m\.(?!\s+[A-Z]|\s*$)/g, '$1' + dot + 'm' + dot)
+    .replace(/\b([ap])\.m\./g, '$1' + dot + 'm.')
+  const sentences = (guarded.match(/[^.?!]+[.?!]*/g) ?? []).map(s => s.split(dot).join('.').trim()).filter(Boolean)
+  const greeting = (s: string) => /^\W*(hi|hello|hey|dear|good (morning|afternoon|evening))\b/i.test(s) && wordCount(s) <= 3
+  return sentences.find(s => wordCount(s) >= 3 && !greeting(s)) ?? sentences[0] ?? sample.trim()
+}
+
 /** A partial frame of the model sentence: word order and first letters, the rest left to you. "I a_ a n______ s______." */
 export function sentenceFrame(en: string) {
   return en.replace(/[A-Za-z][A-Za-z']*/g, w => w.length < 2 ? w : w[0] + '_'.repeat(w.length - 1))

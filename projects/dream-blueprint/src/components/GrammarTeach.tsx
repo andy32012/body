@@ -246,8 +246,8 @@ export function GrammarBook({ state, onActivity, date, initialUnit }: Pick<PageP
     <p className="qz-meta"><span>小練習 {sum.done} / {sum.total} 題做過</span><span>第一次就對 {sum.first} 題</span>{sum.open > 0 && <span>還沒改對 {sum.open} 題</span>}</p>
     <h3>{info.title}</h3>
     <p className="gm-rule">{info.rule}</p>
-    <GrammarExplain key={unit} unit={unit} rate={state.settings.speechRate} />
-    <GrammarDrills key={unit + '.' + round} unit={unit} indices={g.drills.map((_, i) => i)} onSave={onSave} date={date}
+    <GrammarExplain key={'explain:' + unit} unit={unit} rate={state.settings.speechRate} />
+    <GrammarDrills key={'drills:' + unit + '.' + round} unit={unit} indices={g.drills.map((_, i) => i)} onSave={onSave} date={date}
       after={<div className="pr-actions">
         {next ? <button type="button" className="pr-main" onClick={() => open(next.unit)}>下一個單元：{next.unit}．{next.title} →</button>
           : <small>{unit < grammarUnits.length ? '下一個單元等每天的課上到才打開。' : '這是最後一個單元。'}可以在最上面選其他單元複習。</small>}
