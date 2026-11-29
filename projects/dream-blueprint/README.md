@@ -113,6 +113,10 @@
 
 **範文的結尾不會一直是同一句**：⑦ 一段和 ⑧ 說出意見的結論句，改成用不同的說法重講「這一題自己的立場」（以前 96 篇都用 For these reasons, this choice fits my current learning needs.）；⑨ email 的請求句、道謝和署名輪流用幾種自然的寫法，小文章的結論也重講自己的看法；⑫、⑬ 的結論開頭在 In conclusion、To sum up、On balance、Overall 等之間輪換，⑬ 問題與解決的 24 篇各自寫了扣住題目的結論。題目、ID 和最低字數都沒變，舊作答照樣對應原題。
 
+**中文要求會寫出題目指定的立場**：⑦ 一段和 ⑧ 說出意見的題目指定了立場時（英文題目的 Take this position／Practise this position），中文要求在主題後面寫「指定立場：「…」」（例如「指定立場：「課很多的日子，我比較喜歡一大早複習。」」）；同一個立場在 ⑦ 和 ⑧ 用同一句中文。⑫ 兩面意見和 ⑬ Task 2 照題型寫出英文題目給的看法：兩邊各喜歡什麼、哪一個被當成「所有人的標準做法」、誰「應該完全取代」誰、提案偏向哪一邊、機構推行的是什麼。先看中文就知道這題要站在哪裡；Claude 批改時收到的也是同一份中文。
+
+**範文照題目的要求示範**（範文是 Claude 連不上、或還沒連接時才看得到的備用）：⑫「全部統一規定／保留個人選擇」的 48 篇，結尾先直接回答要不要統一規定，再說自己的做法；⑬ 問題與解決的 24 篇各補上一個具體例子（中文要求寫了「提出解釋與具體例子」）；⑩ 中文要求「先看整體變化，再照時間順序」的 24 篇，Overall 那一句移到數字前面，不再插在三月和四月中間；⑦ 的範文句首已經有 In addition 時，句中不再疊一個 also；推測題 br45a 的範文補上 must have；② l37 的範文用到小字典解釋的 dormitory。這些都有測試看著（`tests/writing.test.ts`）。
+
 **每一階的題目上方都有「這一階要用的文法」**：白話重點、中英例句和常見錯誤，例句旁的喇叭可以聽，速度照設定。這一階沒做過時先展開，做過後先收起，點標題隨時能重看。批改時 Claude 也會收到該階教過的文法，不因沒用尚未教的更難句型另扣分；分數仍只照官方評分表，不降低雅思的要求。
 
 新增的護理情境已查核官方來源：宿舍洗手依 [CDC 一般洗手五步驟](https://www.cdc.gov/clean-hands/about/)（搓洗至少 20 秒，不把它寫成全程只需 20 秒）；醫療洗手的區別可對照 [WHO 洗手海報](https://www.who.int/docs/default-source/patient-safety/how-to-handwash-poster.pdf)（全程 40–60 秒）。血壓練習依 [美國心臟協會的量測說明](https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home)，保留安靜休息、正確姿勢、壓脈帶與手臂位置等重點。這些是英文寫作情境，臨床操作仍依學校與實習單位的完整流程。

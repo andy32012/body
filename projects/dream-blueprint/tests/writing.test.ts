@@ -514,3 +514,83 @@ test('下一題先去還沒練過的題型：⑤ 過了 and／but／because，�
   const after = nextWritingTask(yesterday, y.id, notesFor([y.id], 4), 1)!
   assert.notEqual(taskKind(after), taskKind(y))
 })
+
+// The English task gives the position to practise ("Take this position: …", "… should completely replace …"); the Chinese
+// requirement only named the topic and the kind of task. He reads the Chinese first, and Claude grades with both, so the
+// position itself has to be there too.
+test('寫作 ⑦⑧⑫⑬：英文題目指定的立場和兩邊的看法，中文要求裡也寫出來', () => {
+  const missing: string[] = []
+  const need = (id: string, zh: string, ...parts: (string | RegExp)[]) => {
+    for (const part of parts) if (typeof part === 'string' ? !zh.includes(part) : !part.test(zh)) missing.push(id + ' 少了「' + String(part) + '」：' + zh.slice(0, 60))
+  }
+  // ⑦ ⑧: one sentence to argue for.
+  const said = new Map<string, Set<string>>()
+  let positions = 0
+  for (const stage of [by('paragraph'), by('opinion')]) for (const t of stage.tasks) {
+    const position = t.prompt.match(/(?:Take|Practise) this position: "([^"]+)"/)?.[1]
+    if (!position) continue
+    positions++
+    const zh = t.zh.match(/指定立場：「([^」]+)」/)?.[1]
+    if (!zh) { missing.push(t.id + ' 沒有「指定立場：「…」」：' + t.zh.slice(0, 60)); continue }
+    said.set(position, (said.get(position) ?? new Set()).add(zh))
+  }
+  assert.equal(positions, 192, '⑦ ⑧ 各 96 題有指定立場')
+  // The same English position reads the same in Chinese wherever it is used (⑦ and ⑧ share most of them).
+  for (const [position, zh] of said) assert.equal(zh.size, 1, position + ' 有兩種中文：' + [...zh].join('／'))
+  // ⑫ ⑬: the two views, or the proposal, as the English states them.
+  let views = 0
+  for (const stage of [by('twosides'), by('task2')]) for (const t of stage.tasks) {
+    if (!t.zh.startsWith('主題：')) continue
+    views++
+    const p = t.prompt
+    if (/should be the standard approach for everyone/.test(p)) need(t.id, t.zh, /有人認為「[^」]+」應該是所有人的標準做法/, /在「[^」]+」和「[^」]+」之間自己選/)
+    else if (/^Some people prefer .+\. Others prefer /.test(p)) need(t.id, t.zh, /有人比較喜歡「[^」]+」，也有人比較喜歡「[^」]+」/)
+    else if (/^Some people (?:support|favour) .+, while others favour /.test(p)) need(t.id, t.zh, /有人支持「[^」]+」，也有人比較贊成「[^」]+」/)
+    else if (/should completely replace/.test(p)) need(t.id, t.zh, /有人主張「[^」]+」應該完全取代「[^」]+」/)
+    else if (/^Some people argue that /.test(p)) need(t.id, t.zh, /有人主張「[^」]+」/)
+    else if (/^Consider a proposal favouring /.test(p)) need(t.id, t.zh, /有一個提案偏向「[^」]+」，而不是「[^」]+」/)
+    else if (/^Institutions promote /.test(p)) need(t.id, t.zh, /機構推行「[^」]+」/)
+    else missing.push(t.id + ' 的英文題型沒有對應的檢查：' + p.slice(0, 60))
+  }
+  assert.equal(views, 194, '⑫ ⑬ 各 97 題是照題型出的')
+  assert.deepEqual(missing, [], missing.join('\n'))
+})
+
+// The sample answers are what he sees when Claude cannot be reached. Each one should do what its own task asks, in the
+// order the Chinese requirement gives, and show the linking words without doubling them.
+test('範文照題目的要求示範：結尾回答「要不要統一規定」、問題與解決題有具體例子、數字題先講整體變化、連接詞不疊用', () => {
+  const sentences = (text: string) => text.trim().split(/(?<=[.?!])\s+|\n+/).filter(s => s.trim())
+  // ⑫ 「全部統一規定」和「保留個人選擇」: the last paragraph says whether one rule should apply to everyone.
+  let rules = 0
+  for (const t of by('twosides').tasks) {
+    if (!/should be the standard approach for everyone/.test(t.prompt)) continue
+    rules++
+    const last = t.sample.trim().split(/\n+/).at(-1)!
+    assert.match(last, /should be the standard approach for everyone/, t.id + ' 的結尾沒有回答要不要統一規定：' + last)
+  }
+  assert.equal(rules, 48)
+  // ⑬ 「提出解釋與具體例子」: every sample of a task that asks for an example has one.
+  for (const t of by('task2').tasks) if (t.zh.includes('具體例子')) assert.match(t.sample, /\bFor (?:example|instance)\b/, t.id + ' 的範文沒有具體例子')
+  // ⑩ 「先看整體變化，再照時間順序」: the overall sentence comes before the figures, not between two months.
+  let ordered = 0
+  for (const t of by('numbers').tasks) {
+    if (!t.zh.includes('先看整體變化')) continue
+    ordered++
+    const all = sentences(t.sample)
+    const overall = all.findIndex(s => s.startsWith('Overall'))
+    assert.ok(overall >= 0, t.id + ' 的範文沒有 Overall 那一句')
+    assert.deepEqual(all.slice(0, overall).filter(s => /\d/.test(s)), [], t.id + ' 的範文先講了數字才講整體變化')
+  }
+  assert.ok(ordered >= 24, '有「先看整體變化」這種要求的題目：' + ordered)
+  // Linking words are not doubled (In addition, … also …).
+  const doubled = stages.flatMap(s => s.tasks).flatMap(t => sentences(t.sample)
+    .filter(s => /^(?:In addition|Also|Moreover|Furthermore|Besides),/.test(s) && /\balso\b/.test(s)).map(s => t.id + '：' + s))
+  assert.deepEqual(doubled, [], '句首已經有 In addition／Also，句中不再加 also：\n' + doubled.slice(0, 5).join('\n'))
+  // 推測題: the sample shows all three, must have included.
+  assert.match(by('bridge').tasks.find(t => t.id === 'br45a')!.sample, /\bmust have\b/)
+  // A word the Chinese line explains (小字典) is used in the task or its sample.
+  const unused = stages.flatMap(s => s.tasks).flatMap(t => [...t.zh.matchAll(/([A-Za-z][A-Za-z' -]{1,30}?)\s*＝\s*[一-鿿]/g)]
+    .map(m => m[1].trim()).filter(word => !(t.prompt + ' ' + t.sample).toLowerCase().includes(word.toLowerCase().replace(/(?:es|s)$/, '')))
+    .map(word => t.id + '：' + word))
+  assert.deepEqual(unused, [], '小字典解釋了題目和範文都沒用到的字：' + unused.join('、'))
+})
