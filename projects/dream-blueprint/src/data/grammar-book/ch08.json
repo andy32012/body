@@ -31,7 +31,7 @@
    },
    {
     "t": "-ly 結尾不一定是副詞",
-    "p": "friendly、lovely、lonely、elderly、likely 是形容詞，不能拿來修飾動詞；要說 in a friendly way。",
+    "p": "friendly、lovely、lonely、elderly 是形容詞，不能拿來修飾動詞；要說 in a friendly way。",
     "ex": [
      {
       "en": "She is a friendly nurse.",
@@ -91,9 +91,9 @@
     "k": "choose",
     "q": "Please speak ___. The patient is sleeping.",
     "options": [
-     "quiet",
+     "quietness",
      "quietly",
-     "quieter"
+     "quieted"
     ],
     "answer": 1,
     "why": "修飾動詞 speak，用副詞 quietly。"
@@ -191,7 +191,7 @@
   "points": [
    {
     "t": "方式副詞說「怎麼做」",
-    "p": "slowly、carefully、loudly、well 通常放在動詞後面；有受詞時，放在受詞後面。",
+    "p": "slowly、carefully、loudly、well 常放在動詞後面；有受詞時，常放在受詞後面。carefully 這類方式副詞也可以放在一般動詞前面（Please carefully check the dose.），但不能夾在動詞和受詞中間。",
     "ex": [
      {
       "en": "She read the instructions carefully.",
@@ -222,7 +222,7 @@
    {
     "bad": "He opened carefully the door.",
     "good": "He opened the door carefully.",
-    "why": "副詞不放在動詞和受詞中間，放在受詞後面。"
+    "why": "副詞不放在動詞和受詞中間；常放在受詞後面（也可以說 He carefully opened the door.）。"
    }
   ],
   "drills": [
@@ -235,7 +235,7 @@
      "the clearly rules"
     ],
     "answer": 0,
-    "why": "方式副詞放在受詞 the rules 後面。"
+    "why": "方式副詞常放在受詞 the rules 後面，不能夾在動詞和受詞中間。"
    },
    {
     "k": "choose",
@@ -252,9 +252,10 @@
     "k": "fix",
     "q": "Please check carefully the dose.",
     "accept": [
-     "Please check the dose carefully."
+     "Please check the dose carefully.",
+     "Please carefully check the dose."
     ],
-    "why": "副詞放在受詞 the dose 後面。"
+    "why": "副詞不能夾在 check 和受詞 the dose 中間；常放在受詞後面，也可以放在 check 前面。"
    }
   ]
  },
@@ -408,9 +409,10 @@
     "k": "fix",
     "q": "We will next week have a test.",
     "accept": [
-     "We will have a test next week."
+     "We will have a test next week.",
+     "Next week, we will have a test."
     ],
-    "why": "時間副詞放句尾。"
+    "why": "時間副詞不夾在 will 和 have 中間；常放句尾，也可以放句首。"
    }
   ]
  },
@@ -583,9 +585,11 @@
     "k": "fix",
     "q": "I very enjoy the class.",
     "accept": [
-     "I really enjoy the class."
+     "I really enjoy the class.",
+     "I enjoy the class very much.",
+     "I very much enjoy the class."
     ],
-    "why": "very 不能修飾動詞，用 really。"
+    "why": "very 不能直接修飾動詞：用 really enjoy，或說 enjoy the class very much。"
    }
   ]
  },
@@ -813,7 +817,8 @@
     "accept": [
      "The room was small. However, it was very comfortable."
     ],
-    "why": "前後意思相反，要用 however，不是 therefore。"
+    "why": "前後意思相反，要用 however，不是 therefore。",
+    "instruction": "想說的是「房間雖然小，住起來卻很舒服」。改掉用錯的那個連接副詞。"
    }
   ]
  },
@@ -896,16 +901,17 @@
     "k": "fix",
     "q": "I read every day the newspaper.",
     "accept": [
-     "I read the newspaper every day."
+     "I read the newspaper every day.",
+     "Every day, I read the newspaper."
     ],
-    "why": "時間副詞放在受詞後面的句尾。"
+    "why": "every day 不夾在 read 和受詞中間；常放在受詞後面的句尾，也可以放句首。"
    }
   ]
  },
  "8-12": {
   "points": [
    {
-    "t": "句尾有好幾個：方式 → 地點 → 時間",
+    "t": "句尾有好幾個：常見順序是方式 → 地點 → 時間",
     "p": "She worked hard at the hospital yesterday. 方式 hard、地點 at the hospital、時間 yesterday。",
     "ex": [
      {
@@ -943,14 +949,14 @@
   "drills": [
    {
     "k": "choose",
-    "q": "She studied ___.",
+    "q": "She studied ___.（選最常見的順序）",
     "options": [
      "quietly in the library all afternoon",
      "all afternoon in the library quietly",
-     "in the library quietly all afternoon"
+     "in quietly the library all afternoon"
     ],
     "answer": 0,
-    "why": "方式 → 地點 → 時間。"
+    "why": "最常見的順序：方式 → 地點 → 時間。語境需要時可以調整，但這個順序最自然。"
    },
    {
     "k": "choose",
@@ -961,15 +967,16 @@
      "by bus every day to work"
     ],
     "answer": 0,
-    "why": "移動動詞先接地點，再接方式，最後時間。"
+    "why": "go、come 這類移動動詞，目的地通常緊跟在後面，再接方式、時間。"
    },
    {
     "k": "fix",
     "q": "He drove last night home.",
     "accept": [
-     "He drove home last night."
+     "He drove home last night.",
+     "Last night, he drove home."
     ],
-    "why": "移動動詞後面先放地點 home，時間放最後。"
+    "why": "移動動詞後面先放地點 home；時間常放最後，也可以移到句首。"
    }
   ]
  },
@@ -1028,7 +1035,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "This bag is ___ heavy for me to carry.",
+    "q": "This bag is ___ heavy for me to carry.（太重了，我拿不動）",
     "options": [
      "too",
      "very",
@@ -1283,11 +1290,11 @@
   "points": [
    {
     "t": "位置一換，意思就換",
-    "p": "副詞修飾旁邊的字：I failed almost every test.（幾乎每科都不及格）／I almost failed the test.（差一點不及格，其實過了）。",
+    "p": "副詞修飾旁邊的字：I failed almost every test.（幾乎每次考試都沒及格）／I almost failed the test.（差一點不及格，其實過了）。",
     "ex": [
      {
       "en": "I failed almost every test.",
-      "zh": "我幾乎每科都不及格。"
+      "zh": "我幾乎每次考試都沒及格。"
      },
      {
       "en": "I almost failed the test.",

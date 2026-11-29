@@ -430,8 +430,11 @@ export function LessonExpress({ lessonId, lesson, prompt, draftKey, legacyDraftK
     if (!submitted) throw new Error('找不到原作答的紀錄。')
     const isFirst = !submitted.firstResult && (submitted.first ?? sent).trim() === sent.trim()
     const fixed = submitted.corrections > 0 && issuesFixed(r, submitted.last)
+    const compared = submitted.corrections > 0 && submitted.last?.fixes.length ? submitted.last : undefined
+    const { lastCompared: _replaced, ...kept } = submitted
     const next: ExpressRecord = {
-      ...submitted, corrections: submitted.corrections + 1, lastAnswer: sent, last: r, lastGradeId: grade.id, fixed,
+      ...kept, corrections: submitted.corrections + 1, lastAnswer: sent, last: r, lastGradeId: grade.id, fixed,
+      ...(compared ? { lastCompared: compared } : {}),
       ...(isFirst ? { firstResult: r } : {}),
     }
     return requireCorrectionSave(applied => onRecord(current => {
@@ -491,7 +494,7 @@ export function LessonExpress({ lessonId, lesson, prompt, draftKey, legacyDraftK
     {pending && !checking && <p role="status" className="ls-help">Claude 正在批改這份作答，回覆會保存在這一堂。</p>}
     <CorrectBox key={run ? 'checking' : 'saved-' + (rec.lastGradeId ?? rec.corrections + '-' + (rec.lastAnswer ?? ''))} run={run} mode="open" rubric="gept-paragraph" zh={p.en + '（' + p.zh + '）'} reference={p.sample} words={[pattern]} answer={answer}
       restore={!run && rec.last && rec.lastAnswer ? { answer: rec.lastAnswer, result: rec.last, id: rec.lastGradeId } : undefined}
-      previous={previous} selfFix={!corrected || !rec.revealed}
+      previous={previous ?? (run ? undefined : rec.lastCompared)} selfFix={!corrected || !rec.revealed}
       onReveal={() => { if (!rec.revealed) onRecord(current => ({ ...current, revealed: true }), false) }}
       discussion={{ id: lessonId, saved: rec.discussion, save: turn => requireCorrectionSave(applied => onRecord(current => {
         applied()

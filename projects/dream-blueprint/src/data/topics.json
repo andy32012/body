@@ -1637,15 +1637,13 @@
      ],
      "hints": [
       "飯和茶要用容器來數。",
-      "I'd like a bowl of rice and a cup of hot tea."
+      "I'd like a bowl of white rice and a cup of hot tea."
      ],
      "reference": [
-      "I'd like a bowl of rice and a cup of hot tea.",
-      "Can I have a bowl of rice and a cup of hot tea?",
-      "I would like a bowl of rice and a cup of hot tea.",
-      "Could I get a bowl of rice and a cup of hot tea?",
       "I'd like a bowl of white rice and a cup of hot tea.",
-      "Can I have a bowl of white rice and a cup of hot tea?"
+      "Can I have a bowl of white rice and a cup of hot tea?",
+      "I would like a bowl of white rice and a cup of hot tea.",
+      "Could I get a bowl of white rice and a cup of hot tea?"
      ],
      "why": "rice 和 tea 不可數，用 a bowl of、a cup of 來數；點餐用 I'd like 或 Can I have。",
      "newWords": []
@@ -3857,8 +3855,7 @@
      "reference": [
       "She has her teeth cleaned every six months.",
       "She gets her teeth cleaned every six months.",
-      "Every six months, she has her teeth cleaned.",
-      "She has her teeth cleaned twice a year."
+      "Every six months, she has her teeth cleaned."
      ],
      "why": "習慣用現在式，主詞 she 用 has 或 gets；牙齒是牙醫幫你洗的，用 cleaned。",
      "newWords": []

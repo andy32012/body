@@ -5,7 +5,7 @@ import { Volume2 } from 'lucide-react'
 import curriculum from '../data/curriculum.json'
 import type { PageProps } from '../lib/store'
 import { useTaskContext } from '../lib/taskContext'
-import { checkDrill, drillAnswer, drillNames, drillSummary, drillsForDay, grammarFor, grammarUnits, saveDrill, type Drill, type GrammarMistake, type GrammarStep, type GrammarTable } from '../lib/grammar'
+import { checkDrill, drillAnswer, drillNames, drillSummary, drillsForDay, grammarFor, grammarUnits, optionOrder, saveDrill, type Drill, type GrammarMistake, type GrammarStep, type GrammarTable } from '../lib/grammar'
 import { addWeak, labelOfUnit } from '../lib/weakPoints'
 import './grammar.css'
 
@@ -104,9 +104,9 @@ export function DrillCard({ drill, onDone, onCorrected, onSkip }: {
     {instruction && <p className="gm-ask">{instruction}</p>}
     <p className={drill.k === 'fix' && !drill.instruction ? 'gm-q gm-wrong' : 'gm-q'} lang="en">{drill.q}</p>
     {drill.k === 'choose' && <div className="pr-options gm-options">
-      {drill.options.map((o, i) => <button key={o} type="button" lang="en" disabled={solved || missed.includes(i)}
+      {optionOrder(drill).map(i => <button key={drill.options[i]} type="button" lang="en" disabled={solved || missed.includes(i)}
         className={solved && i === drill.answer ? 'gm-right' : missed.includes(i) ? 'gm-miss' : undefined}
-        aria-pressed={missed.includes(i) || (solved && i === drill.answer)} onClick={() => check(i)}>{o}</button>)}
+        aria-pressed={missed.includes(i) || (solved && i === drill.answer)} onClick={() => check(i)}>{drill.options[i]}</button>)}
     </div>}
     {drill.k !== 'choose' && <form className="gm-type" onSubmit={e => { e.preventDefault(); if (!untouched) check(text) }}>
       <label className="pr-field">{drill.k === 'fill' ? '空格裡填' : '改好的句子'}

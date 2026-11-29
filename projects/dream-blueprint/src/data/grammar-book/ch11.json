@@ -102,10 +102,10 @@
    },
    {
     "k": "choose",
-    "q": "Do you want tea ___ coffee?",
+    "q": "Do you want tea ___ coffee?（二選一）",
     "options": [
      "or",
-     "and",
+     "but",
      "so"
     ],
     "answer": 0,
@@ -544,7 +544,7 @@
    },
    {
     "t": "讓步：雖然……還是",
-    "p": "although／though／even though＋句子；despite／in spite of＋名詞或 V-ing。",
+    "p": "although／though／even though＋句子；despite／in spite of＋名詞或 V-ing（想接句子可以說 despite the fact that ...）。",
     "ex": [
      {
       "en": "Although it was raining, we went out.",
@@ -595,9 +595,11 @@
      "Though he was sick, he went to work.",
      "Even though he was sick, he went to work.",
      "In spite of being sick, he went to work.",
-     "Despite being sick, he went to work."
+     "Despite being sick, he went to work.",
+     "In spite of the fact that he was sick, he went to work.",
+     "Despite the fact that he was sick, he went to work."
     ],
-    "why": "in spite of 後面不接句子；改用 although，或說 in spite of being sick。"
+    "why": "in spite of 後面接名詞或 V-ing，不直接接句子：改用 although，或說 in spite of being sick、in spite of the fact that he was sick。"
    }
   ]
  },
@@ -788,8 +790,8 @@
     ]
    },
    {
-    "t": "unless 已經有「不」的意思",
-    "p": "unless＝if ... not，後面不再加 not：Unless you hurry, you'll be late.",
+    "t": "unless＝除非（except if）",
+    "p": "unless 是「除非……，否則」：Unless you hurry, you'll be late. 它已經帶著「否則」，所以常見的錯是多加 not 把意思弄反。如果例外的條件本身是否定的，後面也可以有 not：You can go out unless you don't feel well.（除非你不舒服，不然可以出去）",
     "ex": [
      {
       "en": "Unless you hurry, you'll be late.",
@@ -820,7 +822,7 @@
    {
     "bad": "Unless you don't hurry, you'll be late.",
     "good": "Unless you hurry, you'll be late.",
-    "why": "unless 本身就有否定的意思，不再加 don't。"
+    "why": "這句想說「不快一點就會遲到」：unless 後面直接寫 you hurry；加了 don't 意思就反了。"
    }
   ],
   "drills": [
@@ -852,7 +854,8 @@
     "accept": [
      "You can't come in unless you have a ticket."
     ],
-    "why": "unless 後面不再加否定。"
+    "why": "「沒票不能進」＝除非有票才能進：unless you have a ticket；多了 don't 意思就反了。",
+    "instruction": "意思是「沒有票就不能進場」。刪掉讓意思變反的那個字。"
    }
   ]
  },
@@ -1200,7 +1203,7 @@
     "q": "I was tired, ___ I went to bed early.",
     "options": [
      "so",
-     "so that",
+     "in order to",
      "because of"
     ],
     "answer": 0,

@@ -653,8 +653,7 @@
     "en": "Do you sleep eight hours every day?",
     "alt": [
      "Do you sleep 8 hours every day?",
-     "Do you sleep for eight hours every day?",
-     "Do you sleep eight hours every night?"
+     "Do you sleep for eight hours every day?"
     ]
    },
    {
@@ -832,7 +831,7 @@
    {
     "en": "Imagine a busy ward. Write three sentences about what the nurses and patients are doing.",
     "zh": "想像一間很忙的病房，寫三句護理師和病人正在做什麼。",
-    "sample": "A nurse is checking a patient's pulse. Two patients are sleeping. The doctor is writing notes."
+    "sample": "A nurse is checking a patient's pulse. Two patients are sleeping. Another nurse is writing notes."
    },
    {
     "en": "Write two things you are doing now and two things you are not doing.",
@@ -973,7 +972,7 @@
    {
     "en": "You are giving a report at shift change. Write three sentences about a patient last night.",
     "zh": "假裝你在交班，寫三句病人昨晚的狀況（用 was／were）。",
-    "sample": "Mr. Lin was in pain last night. He was awake at two. His temperature was normal this morning."
+    "sample": "Mr. Lin was in pain last night. He was awake at two. His temperature was normal at midnight."
    },
    {
     "en": "Write about your first day at school or work. Use was, were, wasn't, or weren't.",
@@ -2130,7 +2129,7 @@
    {
     "en": "Write three questions to compare two places, like two cities or two night markets.",
     "zh": "寫三個比較兩個地方的問題（例如兩個城市、兩個夜市）。",
-    "sample": "Is Taipei bigger than Taichung? Is Tainan hotter than Taipei? Which night market is cheaper?"
+    "sample": "Is Taipei bigger than Taichung? Is Taichung hotter than Taipei? Which city is cheaper, Taipei or Taichung?"
    },
    {
     "en": "A patient feels different today. Write three sentences comparing today with yesterday.",
@@ -2676,8 +2675,7 @@
     "zh": "可以請你把手臂伸直嗎？",
     "en": "Could you straighten your arm?",
     "alt": [
-     "Can you straighten your arm for me?",
-     "Could you keep your arm straight?"
+     "Can you straighten your arm for me?"
     ]
    },
    {
@@ -3009,7 +3007,7 @@
    {
     "en": "Write about a problem you had this week and what you did. Use so.",
     "zh": "寫這週遇到的一個問題和你怎麼做，用 so。",
-    "sample": "My phone was broken, so I used my brother's phone. I had no money, so I walked to school."
+    "sample": "My phone was broken, so I used my brother's phone. I couldn't call my mom, so I sent her a message on his phone."
    },
    {
     "en": "Write three Why…? questions and answer them with because.",
@@ -3275,11 +3273,9 @@
     "en": "She needs to walk more."
    },
    {
-    "zh": "病人一直想下床。",
+    "zh": "病人一直試著下床。",
     "en": "The patient keeps trying to get out of bed.",
-    "alt": [
-     "The patient keeps trying to get up."
-    ]
+    "alt": []
    },
    {
     "zh": "你應該避免熬夜，因為你需要睡眠。",
@@ -3317,7 +3313,7 @@
    {
     "en": "A patient wants to go home early. Write three sentences about what he needs to do first. Use need to, try to, or avoid + -ing.",
     "zh": "病人想早點出院，寫三句他出院前要做的事，用 need to、try to 或 avoid -ing。",
-    "sample": "You need to walk without help first. Try to eat a little more. Avoid lifting heavy things for two weeks."
+    "sample": "You need to walk without help first. Try to eat a little more. Avoid getting out of bed alone before you go home."
    },
    {
     "en": "Write about a habit you want to change: what you want to stop doing and what you plan to start doing.",
@@ -3428,17 +3424,17 @@
    },
    {
     "zh": "她在下樓梯的時候滑倒了，所以撞到頭。",
-    "en": "She slipped while she was going down the stairs, so she hit her head.",
+    "en": "She slipped and fell while she was going down the stairs, so she hit her head.",
     "alt": [
-     "She slipped while she was walking down the stairs, so she hit her head."
+     "She slipped and fell while she was walking down the stairs, so she hit her head."
     ]
    },
    {
     "zh": "我在騎腳踏車的時候下起雨來，所以我全身都濕了。",
-    "en": "It started to rain while I was riding my bike, so I got wet.",
+    "en": "It started to rain while I was riding my bike, so I got wet all over.",
     "alt": [
-     "It began to rain while I was riding my bike, so I got wet.",
-     "It started raining while I was riding my bike, so I got wet."
+     "It began to rain while I was riding my bike, so I got wet all over.",
+     "It started raining while I was riding my bike, so I got wet all over."
     ]
    }
   ],
@@ -3566,10 +3562,10 @@
    },
    {
     "zh": "她的腳從昨天就很痛。",
-    "en": "Her foot has hurt since yesterday.",
+    "en": "Her foot has hurt a lot since yesterday.",
     "alt": [
-     "Her foot has been sore since yesterday.",
-     "Her foot has been hurting since yesterday."
+     "Her foot has been very sore since yesterday.",
+     "Her foot has been hurting a lot since yesterday."
     ]
    },
    {
@@ -3594,8 +3590,8 @@
    },
    {
     "en": "Write three sentences with for or since: how long you have lived in your home, known your best friend, and had your phone.",
-    "zh": "用 for 或 since 寫三句：你住在現在的家多久、認識最好的朋友多久、用現在的手機多久。",
-    "sample": "I have lived in Taichung since 2015. I have known my best friend for ten years. I have had this phone for two years."
+    "zh": "用 for 或 since 寫三句：你住在現在的家多久、認識最好的朋友多久、擁有現在這支手機多久。",
+    "sample": "I have lived in this apartment since 2015. I have known my best friend for ten years. I have had this phone for two years."
    },
    {
     "en": "Write three Have you ever…? questions for a classmate. Then answer one of them for yourself.",
@@ -3898,8 +3894,8 @@
     "sample": "I'm hungry. — So am I. I like music. — So do I. I studied last night. — So did I."
    },
    {
-    "en": "Write three things you don't do. Then agree, using Neither or either.",
-    "zh": "寫三件你不做的事，再用 Neither 或 either 附和。",
+    "en": "Write three negative sentences about yourself — a habit, something you can't do, or something that happened. Then agree, using Neither or either.",
+    "zh": "寫三個關於自己的否定句（可以是習慣、不會做的事，或已經發生的事），再用 Neither 或 either 附和。",
     "sample": "I don't smoke. — Neither do I. I can't drive. — I can't either. I didn't eat breakfast. — Neither did I."
    },
    {
@@ -3915,7 +3911,7 @@
    {
     "en": "Write about how long things take in your day. Use It takes….",
     "zh": "寫你一天中做事要花多久，用 It takes…。",
-    "sample": "It takes me twenty minutes to get to school. It takes ten minutes to eat breakfast. It took me an hour to do my homework."
+    "sample": "It takes me twenty minutes to get to school. It takes ten minutes to eat breakfast. It takes me an hour to do my homework."
    }
   ]
  },
@@ -4060,8 +4056,8 @@
     "sample": "Go out of the classroom. Walk through the hall and go down the stairs. The bathroom is across from the elevator."
    },
    {
-    "en": "Write about how you do things. Use by, with, and about.",
-    "zh": "寫你怎麼做事，用 by、with 和 about。",
+    "en": "Write three sentences: use by and with to tell how you do two things, and about to tell what a book or movie is about.",
+    "zh": "寫三句：用 by 和 with 各說一種做事的方法，再用 about 說一本書或一部電影在講什麼。",
     "sample": "I go home by train. I write notes with a blue pen. My favorite book is about a young nurse."
    },
    {
@@ -4474,9 +4470,11 @@
    },
    {
     "zh": "對花生過敏的那個小孩今天出院。",
-    "en": "The child who is allergic to peanuts goes home today.",
+    "en": "The child who is allergic to peanuts is being discharged today.",
     "alt": [
-     "The child who is allergic to peanuts is going home today."
+     "The child who is allergic to peanuts is discharged today.",
+     "The child who is allergic to peanuts goes home from the hospital today.",
+     "The child who is allergic to peanuts is going home from the hospital today."
     ]
    },
    {
@@ -4819,7 +4817,7 @@
    {
     "en": "Think of something a friend or teacher told you this week. Report it in three sentences with say or tell.",
     "zh": "想一件這週朋友或老師跟你說的事，用 say／tell 轉述成三句。",
-    "sample": "My teacher said the test was next Friday. She told us to review Chapter 5. My friend says she is nervous."
+    "sample": "My teacher said the test was next Friday. She told us to review Chapter 5. She said we should bring a pencil."
    },
    {
     "en": "Write three sentences about what your parents told you when you were a child. Use told me to… or told me (that)…",
@@ -4970,9 +4968,9 @@
   "scene": "復健室",
   "prompts": [
    {
-    "en": "Compare two people you know. Use as…as.",
-    "zh": "比較你認識的兩個人，用 as…as 寫三句。",
-    "sample": "My sister is as tall as my mom. She is as busy as me. My dad is as funny as my uncle."
+    "en": "Compare the same two people you know in three sentences. Use as…as.",
+    "zh": "選你認識的兩個人，用 as…as 寫三句比較他們（三句都比較這兩個人）。",
+    "sample": "My sister is as tall as my mom. She is as busy as my mom. She isn't as talkative as my mom."
    },
    {
     "en": "Compare today with last week. Use not as…as.",
@@ -5091,10 +5089,9 @@
    },
    {
     "zh": "我老闆叫我加班。",
-    "en": "My boss made me work overtime.",
+    "en": "My boss told me to work overtime.",
     "alt": [
-     "My boss told me to work overtime.",
-     "My boss made me work late."
+     "My boss asked me to work overtime."
     ]
    },
    {
@@ -5151,7 +5148,7 @@
    {
     "en": "Write about things you must remember or not forget. Use remember to, forget to, or stop.",
     "zh": "寫你要記得或別忘的事，用 remember to、forget to 或 stop。",
-    "sample": "I must remember to call my grandma. I often forget to drink water. I stopped eating fried food last month."
+    "sample": "I must remember to call my grandma. I often forget to drink water. I must remember to stop and rest when I'm tired."
    },
    {
     "en": "Write about how your life is different now. Use used to and didn't use to.",
@@ -5264,7 +5261,7 @@
     "zh": "她這個月一直在加班，所以很累。",
     "en": "She has been working overtime this month, so she is very tired.",
     "alt": [
-     "She has been working late this month, so she is very tired."
+     "She has been working extra hours this month, so she is very tired."
     ]
    }
   ],
@@ -5403,7 +5400,7 @@
     "zh": "她入院前已經發燒三天了。",
     "en": "She had had a fever for three days before she was admitted.",
     "alt": [
-     "She had had a fever for three days before she came to the hospital."
+     "She had had a fever for three days before she was admitted to the hospital."
     ]
    },
    {
@@ -5439,7 +5436,7 @@
    {
     "en": "Write three Had you ever…before…? questions for a classmate about life before nursing school.",
     "zh": "寫三個 Had you ever…before…? 問同學讀護理系之前的經驗。",
-    "sample": "Had you ever worked in a hospital before you started nursing school? Had you met a nurse before? Had you ever given an injection before last year?"
+    "sample": "Had you ever worked in a hospital before you started nursing school? Had you ever met a nurse before you started nursing school? Had you ever given an injection before you started nursing school?"
    },
    {
     "en": "Describe what had happened to a patient before he came to the hospital. Write three sentences.",
@@ -5694,9 +5691,10 @@
    },
    {
     "zh": "雖然他很痛，他還是不吃止痛藥嗎？",
-    "en": "Does he still refuse the painkiller even though he is in pain?",
+    "en": "Is he still not taking the painkiller even though he is in pain?",
     "alt": [
-     "Does he still refuse the pain medicine even though he is in pain?",
+     "Is he still not taking the pain medicine even though he is in pain?",
+     "Does he still refuse the painkiller even though he is in pain?",
      "Is he still refusing the painkiller even though he is in pain?"
     ]
    },
@@ -6015,11 +6013,11 @@
    },
    {
     "zh": "這位病人的胰島素應該在飯前打（照他的醫囑）。",
-    "en": "This patient's insulin should be given before meals.",
+    "en": "This patient's insulin should be given before meals as prescribed.",
     "alt": [
-     "The patient's insulin should be given before meals.",
-     "Insulin should be given before meals.",
-     "The insulin should be given before meals."
+     "The patient's insulin should be given before meals as prescribed.",
+     "This patient's insulin should be given before meals as ordered.",
+     "As prescribed, this patient's insulin should be given before meals."
     ]
    },
    {
@@ -6038,7 +6036,7 @@
     "en": "Needles must be put in the yellow box after use and must not be recapped.",
     "alt": [
      "Needles must be put in the yellow bin after use and must not be recapped.",
-     "Needles must be put in the sharps box after use and must not be recapped."
+     "Needles must be put in the yellow sharps box after use and must not be recapped."
     ]
    }
   ],
@@ -6360,7 +6358,7 @@
    {
     "en": "Write three sentences about things in your home: where they were made or who gave them to you. Use past participle phrases.",
     "zh": "用過去分詞片語寫三句家裡的東西：在哪裡做的、誰送的。",
-    "sample": "I have a cup made in Japan. The bag given by my aunt is my favorite. The pictures painted by my sister are on the wall."
+    "sample": "I have a cup made in Japan. The bag given by my aunt is my favorite. The pictures given to me by my sister are on the wall."
    },
    {
     "en": "Write three questions about people in a picture or a room, like Who is the man wearing…?",
@@ -6578,7 +6576,7 @@
    {
     "en": "Describe Mr. Lin's temperature during the day in four sentences. Use from…to… and by.",
     "zh": "用四句描述林先生一天的體溫變化，用 from…to… 和 by。",
-    "sample": "At 6 a.m., Mr. Lin's temperature was 38.9 degrees. It dropped to 37.4 degrees by 2 p.m. It remained the same at 6 p.m. Then it rose by 0.4 degrees to 37.8 at 10 p.m.",
+    "sample": "At 6 a.m., Mr. Lin's temperature was 38.9 degrees. It dropped from 38.9 degrees to 37.4 degrees by 2 p.m. It remained the same at 6 p.m. Then it rose by 0.4 degrees to 37.8 at 10 p.m.",
     "chart": {
      "title": "Mr. Lin's temperature (°C)",
      "points": [
@@ -6774,7 +6772,7 @@
    {
     "en": "Question: What is the best way to learn English? Give your opinion, two reasons, and a conclusion.",
     "zh": "題目：學英文最好的方法是什麼？寫你的意見、兩個理由和結論。",
-    "sample": "I believe the best way is to practice a little every day. First, you don't forget what you learned. Second, small steps are easy to keep. That is why I study English for ninety minutes every day."
+    "sample": "I believe the best way is to practice a little every day. First, you don't forget what you learned. Second, a short practice is easy to fit into your day. That is why I practice English for ten minutes every day."
    }
   ]
  },
@@ -6916,7 +6914,7 @@
    {
     "en": "A patient has two health problems. Write three sentences, using a / an or no article correctly with the diseases.",
     "zh": "病人有兩個健康問題，寫三句，病名前的冠詞要用對。",
-    "sample": "Mrs. Lin has diabetes. Today she also has a fever and a sore throat. She needs to check her blood sugar more often."
+    "sample": "Mrs. Lin has diabetes. Today she also has a fever. She needs to check her blood sugar more often."
    },
    {
     "en": "Describe your town. Use the + a superlative, and the for things there is only one of.",
@@ -7055,7 +7053,7 @@
   "prompts": [
    {
     "en": "Write a short message to your teacher: you are sick and need to take a day off. Use two phrases from this unit.",
-    "zh": "寫一則簡短訊息給老師：你生病了要請假，用到兩個這單元的片語。",
+    "zh": "寫一則簡短訊息給老師：你生病了，需要請一天假，用到兩個這單元的片語。",
     "sample": "Hi, Ms. Chen. I came down with a cold, so I need to take a day off today. I will make an appointment with a doctor. I will catch up on the homework tomorrow."
    },
    {
@@ -7239,7 +7237,7 @@
    {
     "en": "Compare your life five years ago and now. Use used to in two sentences and the past simple in one.",
     "zh": "比較你五年前和現在的生活：兩句用 used to、一句用過去式。",
-    "sample": "I used to stay up late every night. I used to drink a lot of soda. Two years ago, I started nursing school, and my life changed."
+    "sample": "I used to stay up late every night, but now I go to bed at eleven. I used to drink a lot of soda, but now I drink water. Two years ago, I started nursing school, and my life changed."
    }
   ]
  },
@@ -7549,7 +7547,7 @@
    {
     "en": "Look at the clues and write four guesses: a patient's bed is empty, his slippers are gone, and the bathroom light is on. Use must, might and can't — two guesses about now and two about the past (must/might/can't have + past participle).",
     "zh": "看線索寫四句推測：病人的床是空的、拖鞋不見了、廁所的燈亮著。用 must、might、can't：兩句推測現在，兩句推測過去（must／might／can't have + 過去分詞）。",
-    "sample": "He must be in the bathroom. He might need help getting back to bed. He must have woken up before breakfast. He can't have left the ward, because his shoes are still under the bed."
+    "sample": "He must be in the bathroom. He might need help getting back to bed. He must have walked to the bathroom in his slippers. He might have gone there a few minutes ago, because the light is still on."
    },
    {
     "en": "Your friend hasn't answered your messages all day. Write three guesses with might or could.",
@@ -7683,10 +7681,11 @@
    },
    {
     "zh": "如果當時有人扶著他，他就不會跌倒了。",
-    "en": "If someone had helped him, he wouldn't have fallen.",
+    "en": "If someone had held him steady, he wouldn't have fallen.",
     "alt": [
-     "He wouldn't have fallen if someone had helped him.",
-     "If someone had held him, he wouldn't have fallen."
+     "He wouldn't have fallen if someone had held him steady.",
+     "If someone had supported him, he wouldn't have fallen.",
+     "If someone had held on to him, he wouldn't have fallen."
     ]
    },
    {
@@ -7716,7 +7715,7 @@
    {
     "en": "Think of a good decision you made. Write three sentences with If I hadn't…, I wouldn't have…",
     "zh": "想一個你做對的決定，用 If I hadn't…, I wouldn't have… 寫三句。",
-    "sample": "If I hadn't chosen nursing, I wouldn't have met my best friends. If I hadn't studied English, I wouldn't have found this dream. If I hadn't moved to Taichung, I wouldn't have learned to live alone."
+    "sample": "If I hadn't chosen nursing, I wouldn't have met my best friends. If I hadn't chosen nursing, I wouldn't have learned how to take care of my grandma. If I hadn't chosen nursing, I wouldn't have found this dream."
    },
    {
     "en": "Write three questions with What would you have done if…? about difficult situations.",
@@ -8018,9 +8017,10 @@
    },
    {
     "zh": "那台血壓計上個月才換過，又壞了。",
-    "en": "That blood pressure monitor, which was replaced last month, is broken again.",
+    "en": "That blood pressure monitor, which was replaced only last month, is broken again.",
     "alt": [
-     "That blood pressure monitor, which we replaced last month, is broken again."
+     "That blood pressure monitor, which we replaced only last month, is broken again.",
+     "That blood pressure monitor, which was just replaced last month, is broken again."
     ]
    }
   ],
@@ -8034,7 +8034,7 @@
    },
    {
     "en": "Write three sentences about places you know with , where … ,",
-    "zh": "用「, where … ,」寫三句你知道的地方。",
+    "zh": "用「, where … ,」寫三個句子，描述你熟悉的地方。",
     "sample": "Taichung, where I study, is a very convenient city. The night market, where we eat every Friday, is near my school. Kenting, where I went last summer, has beautiful beaches."
    },
    {

@@ -64,6 +64,10 @@ export function sectionLabel(index: BookIndex, id: string): string {
 /** Whether a chapter's teaching is written. */
 export const chapterReady = (index: BookIndex, c: ChapterKey) => c === 'A' ? !!index.appendixReady : !!index.parts.flatMap(p => p.chapters).find(x => x.n === c)?.ready
 
+/** The course units a chapter's sections point to (where its grammar is taught in the lessons), in order. */
+export const chapterUnits = (index: BookIndex, n: number): number[] =>
+  [...new Set(index.parts.flatMap(p => p.chapters).find(c => c.n === n)?.sections.flatMap(s => s.units ?? []) ?? [])].sort((a, b) => a - b)
+
 export type BookRoute = { kind: 'catalog' } | { kind: 'units' } | { kind: 'unit'; unit: number } | { kind: 'section'; id: string }
 /** #library/grammar → the catalog; …/12 → course unit 12 (the old address, kept); …/14-2 or …/A-1 → that section;
  *  …/units → the course units. Anything else opens the catalog, and so does a skipped chapter's section (its number

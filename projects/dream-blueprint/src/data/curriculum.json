@@ -2088,7 +2088,7 @@
                 "名詞單複數、a／an"
               ],
               "hints": [
-                "檢查看到一顆藥時名詞前面要放什麼。",
+                "檢查 apple 前面要放 a 還是 an。",
                 "apple 的開頭是母音，前面放 an。"
               ],
               "reference": [
@@ -3095,7 +3095,7 @@
                 "the"
               ],
               "hints": [
-                "這裡說的是哪一位醫師、哪一間病房？",
+                "這裡說的是哪一位老師、哪一間教室？",
                 "雙方都知道是哪位老師、哪間教室，兩個都用 the。"
               ],
               "reference": [
@@ -7879,7 +7879,6 @@
                 "過去的事，規則動詞字尾加 -ed。"
               ],
               "reference": [
-                "The patient walked to the bathroom.",
                 "The patient walked to the bathroom just now.",
                 "The patient just walked to the bathroom."
               ],
@@ -7954,7 +7953,6 @@
             "過去的事，規則動詞字尾加 -ed。"
           ],
           "reference": [
-            "The patient walked to the bathroom.",
             "The patient walked to the bathroom just now.",
             "The patient just walked to the bathroom."
           ],
@@ -10390,8 +10388,8 @@
             "未來用 will 或 be going to，後面接原形動詞。"
           ],
           "reference": [
-            "I will not be busy tomorrow.",
-            "I won't be busy tomorrow."
+            "I will not be very busy tomorrow.",
+            "I won't be very busy tomorrow."
           ],
           "why": "未來的事用 will 加原形動詞，或用 be going to 加原形動詞。否定是 will not（won't）。問句把 Will 放最前面。",
           "newWords": []
@@ -10480,8 +10478,8 @@
             "未來用 will 或 be going to，後面接原形動詞。"
           ],
           "reference": [
-            "I will not be busy tomorrow.",
-            "I won't be busy tomorrow."
+            "I will not be very busy tomorrow.",
+            "I won't be very busy tomorrow."
           ],
           "why": "未來的事用 will 加原形動詞，或用 be going to 加原形動詞。否定是 will not（won't）。問句把 Will 放最前面。",
           "newWords": []
@@ -11396,9 +11394,9 @@
               ],
               "reference": [
                 "I get up at seven.",
-                "I wake up at seven."
+                "I get up at seven o'clock."
               ],
-              "why": "時間：幾點用 at，星期幾和日期用 on，月份、年份、早上下午用 in。地點：一個點用 at，在裡面用 in，在表面上用 on，去某地用 to。",
+              "why": "時刻前面用 at。「起床」是 get up；wake up 是「醒來」，醒來不一定起床，所以這題要用 get up。",
               "newWords": []
             }
           ],
@@ -13657,7 +13655,7 @@
       "unit": 16,
       "stage": "A",
       "title": "疑問詞問句",
-      "rule": "What（什麼）、Where（哪裡）、When（什麼時候）、Who（誰）、Why（為什麼）、How（如何）、How long（多久）、How often（多常）。疑問詞放最前面，後面照一般問句的順序（加 do、does、did 或把 be 動詞提前）。例外：問「是誰做的」時，Who／What 本身就是主詞，直接接動詞，不加 did：Who called you?（誰打給你？）；問「做的對象」才要加 did：Who did you call?（你打給誰？）",
+      "rule": "What（什麼）、Where（哪裡）、When（什麼時候）、Who（誰）、Why（為什麼）、How（如何）、How long（多久）、How often（多常）。疑問詞放最前面，後面照一般問句的順序（加 do、does、did，或把 be 動詞、can、will 這類助動詞提前）。例外：問「是誰做的」時，Who／What 本身就是主詞，直接接動詞，不加 do／does／did：Who called you?（誰打給你？）；問「做的對象」時跟一般問句一樣，現在式加 do／does、過去式加 did：Who do you call every day?（你每天打給誰？）、Who did you call?（你打給誰？）",
       "examples": [
         "Where is the pain?",
         "How often do you take this medicine?",
@@ -14115,8 +14113,7 @@
             "問原因用 Why；tired 是形容詞，所以用 are。"
           ],
           "reference": [
-            "Why are you so tired?",
-            "Why are you tired?"
+            "Why are you so tired?"
           ],
           "why": "Why 放最前面；tired 是形容詞，句子用 be 動詞，把 are 提前：Why are you so tired?",
           "newWords": [],
@@ -14134,8 +14131,7 @@
                 "問原因用 Why；tired 是形容詞，所以用 are。"
               ],
               "reference": [
-                "Why are you so tired?",
-                "Why are you tired?"
+                "Why are you so tired?"
               ],
               "why": "Why 放最前面；tired 是形容詞，句子用 be 動詞，把 are 提前：Why are you so tired?",
               "newWords": []
@@ -14205,8 +14201,7 @@
             "問原因用 Why；tired 是形容詞，所以用 are。"
           ],
           "reference": [
-            "Why are you so tired?",
-            "Why are you tired?"
+            "Why are you so tired?"
           ],
           "why": "Why 放最前面；tired 是形容詞，句子用 be 動詞，把 are 提前：Why are you so tired?",
           "newWords": []
@@ -14297,7 +14292,7 @@
             "What did you eat for breakfast?",
             "What did you have for breakfast?"
           ],
-          "why": "What 是「吃的東西」（做的對象），要加 did；did 後面的 eat 用原形。",
+          "why": "What 是「吃的東西」（做的對象），照一般問句加助動詞：過去的事用 did，後面的 eat 用原形。",
           "newWords": []
         },
         {
@@ -14387,7 +14382,7 @@
             "What did you eat for breakfast?",
             "What did you have for breakfast?"
           ],
-          "why": "What 是「吃的東西」（做的對象），要加 did；did 後面的 eat 用原形。",
+          "why": "What 是「吃的東西」（做的對象），照一般問句加助動詞：過去的事用 did，後面的 eat 用原形。",
           "newWords": []
         },
         {
@@ -16750,7 +16745,7 @@
       "unit": 20,
       "stage": "A",
       "title": "限定詞：every、all、both、one、something",
-      "rule": "every、each 後面接單數名詞，動詞也用單數（Every patient has a wristband.）。all（全部）、most（大部分）、none（一個都沒有）說一群裡有多少：most、none 後面接 the、my 或代名詞一定要加 of（most of the patients）；all 的 of 可加可不加（all the beds＝all of the beds），但接代名詞一定要 of（all of them）。兩個東西用 both（兩個都）、either（兩個裡任一個）、neither（兩個都不）。前面說過的可數名詞，不想再說一次就用 one（單數）或 ones（複數）。some-、any-、no-、every- 加上 -body／-one（人）、-thing（東西）、-where（地方）：somebody、anything、nothing、everywhere，當主詞時動詞用單數；問句和否定句多用 any- 開頭的字。",
+      "rule": "every、each 後面接單數名詞，動詞也用單數（Every patient has a wristband.）。all（全部）、most（大部分）、none（一個都沒有）說一群裡有多少：most、none 後面接 the、my 或代名詞一定要加 of（most of the patients）；all 的 of 可加可不加（all the beds＝all of the beds），但接代名詞一定要 of（all of them）。all、most 也能接不可數名詞（All the equipment is ready.／Most of the water is gone.），動詞跟著名詞用單數或複數。兩個東西用 both（兩個都）、either（兩個裡任一個）、neither（兩個都不）。前面說過的可數名詞，不想再說一次就用 one（單數）或 ones（複數）。some-、any-、no-、every- 加上 -body／-one（人）、-thing（東西）、-where（地方）：somebody、anything、nothing、everywhere，當主詞時動詞用單數；問句和否定句多用 any- 開頭的字。",
       "examples": [
         "Every patient has a wristband.",
         "Both nurses are busy."
@@ -16868,7 +16863,7 @@
             "All of the beds are full.",
             "All beds are full."
           ],
-          "why": "all（全部）後面接複數名詞，動詞用複數。All the beds 和 All of the beds 都可以；後面接代名詞時一定要有 of：all of them。",
+          "why": "all（全部）後面接可數名詞時用複數，動詞也用複數：beds、are。All the beds 和 All of the beds 都可以；後面接代名詞時一定要有 of：all of them。（all 也能接不可數名詞：All the water is gone.）",
           "newWords": [
             {
               "en": "full",
@@ -16922,7 +16917,7 @@
                 "All of the beds are full.",
                 "All beds are full."
               ],
-              "why": "all（全部）後面接複數名詞，動詞用複數。All the beds 和 All of the beds 都可以；後面接代名詞時一定要有 of：all of them。",
+              "why": "all（全部）後面接可數名詞時用複數，動詞也用複數：beds、are。All the beds 和 All of the beds 都可以；後面接代名詞時一定要有 of：all of them。（all 也能接不可數名詞：All the water is gone.）",
               "newWords": []
             }
           ],
@@ -17430,7 +17425,7 @@
             "Most of the students are very tired.",
             "Most students are very tired."
           ],
-          "why": "most（大部分）接複數名詞，動詞用複數。泛指一般的學生說 most students；說的是特定這一群學生，就說 most of the students。",
+          "why": "most（大部分）接可數名詞時用複數，動詞也用複數。泛指一般的學生說 most students；說的是特定這一群學生，就說 most of the students。（most 也能接不可數名詞：Most of the water is gone.）",
           "newWords": []
         },
         {
@@ -17531,7 +17526,7 @@
             "Most of the students are very tired.",
             "Most students are very tired."
           ],
-          "why": "most（大部分）接複數名詞，動詞用複數。泛指一般的學生說 most students；說的是特定這一群學生，就說 most of the students。",
+          "why": "most（大部分）接可數名詞時用複數，動詞也用複數。泛指一般的學生說 most students；說的是特定這一群學生，就說 most of the students。（most 也能接不可數名詞：Most of the water is gone.）",
           "newWords": []
         },
         {
@@ -19635,7 +19630,7 @@
                 "I finished doing my homework.",
                 "I have finished doing my homework."
               ],
-              "why": "finish 後面接動詞 ing，所以是 finished writing the report。",
+              "why": "finish 後面接動詞 ing，所以是 finished doing my homework。",
               "newWords": []
             },
             {
@@ -26829,7 +26824,7 @@
           ],
           "hints": [
             "先找出藏在句子裡的那個問題。",
-            "間接問句用「疑問詞加主詞加動詞」的順序，不倒裝。"
+            "「來不來」是是非問句：用 if 或 whether 加主詞和動詞，不倒裝。"
           ],
           "reference": [
             "I do not know if he will come.",
@@ -26918,7 +26913,7 @@
           ],
           "hints": [
             "先找出藏在句子裡的那個問題。",
-            "間接問句用「疑問詞加主詞加動詞」的順序，不倒裝。"
+            "「來不來」是是非問句：用 if 或 whether 加主詞和動詞，不倒裝。"
           ],
           "reference": [
             "I do not know if he will come.",
@@ -28945,7 +28940,7 @@
             "Don't forget to take your medication.",
             "Remember to take the medicine."
           ],
-          "why": "remember to do 是「記得要去做」（還沒做）；remember doing 是「記得做過」。forget to、stop to／stop doing 也是這樣分。",
+          "why": "remember to do 是「記得要去做」（還沒做）；remember doing 是「記得做過」。forget 也一樣：forget to do 是忘了去做，forget doing 是忘了做過。",
           "newWords": [
             {
               "en": "remember",
@@ -29002,7 +28997,7 @@
                 "Don't forget to take your medication.",
                 "Remember to take the medicine."
               ],
-              "why": "remember to do 是「記得要去做」（還沒做）；remember doing 是「記得做過」。forget to、stop to／stop doing 也是這樣分。",
+              "why": "remember to do 是「記得要去做」（還沒做）；remember doing 是「記得做過」。forget 也一樣：forget to do 是忘了去做，forget doing 是忘了做過。",
               "newWords": []
             }
           ],
@@ -30732,19 +30727,19 @@
             {
               "id": "u37-c2",
               "day": 6,
-              "zh": "她從來沒有見過他。",
+              "zh": "在那之前，她從來沒有見過他。",
               "grammar": [
                 "過去完成式"
               ],
               "hints": [
-                "找出兩件過去的事裡哪一件先發生。",
-                "先發生的用 had 加過去分詞，後發生的用過去式。"
+                "「在那之前」是指過去某個時間點之前，用哪個時態？",
+                "比過去更早的經驗用 had 加過去分詞：had never met。"
               ],
               "reference": [
-                "She had never met him before.",
-                "She had never seen him before."
+                "She had never met him before that.",
+                "Before that, she had never met him."
               ],
-              "why": "had 加過去分詞，表示在過去某個時間點或某件事「之前」就已經發生的事（When I arrived, the bus had left 我到的時候公車已經開走了）。要特別強調誰先誰後、或照時間順序講不清楚時，先發生的用過去完成式，後發生的用過去式。如果已經用 before、after 講清楚順序，或照發生順序一件一件說，兩件都用過去式也可以（I ate before I left）。",
+              "why": "有一個過去的時間點（那時），比它更早的經驗用過去完成式 had never met。",
               "newWords": []
             },
             {
@@ -33877,9 +33872,9 @@
               ],
               "reference": [
                 "This pill must not be crushed.",
-                "This pill should not be crushed."
+                "This pill mustn't be crushed."
               ],
-              "why": "助動詞加 be 加過去分詞：can be done、should be given、must be checked、will be discharged。醫囑和衛教常用這種說法，因為重點是事情要怎麼做。（這句講的是「這個藥」：飯前、飯後、跟食物一起吃、能不能壓碎，每種藥都不一樣，要看醫囑和藥袋上的說明。）",
+              "why": "「不可以」是禁止，用 must not be crushed（助動詞＋be＋過去分詞）。should not 是「不應該」，語氣比較弱，意思不一樣。（這句講的是「這個藥」：飯前、飯後、跟食物一起吃、能不能壓碎，每種藥都不一樣，要看醫囑和藥袋上的說明。）",
               "newWords": []
             },
             {
@@ -41903,7 +41898,7 @@
           "reference": [
             "If I had saved money, I could have bought that phone.",
             "If I had saved some money, I could have bought that phone.",
-            "If I had saved money, I would have bought that phone.",
+            "If I had saved money, I would have been able to buy that phone.",
             "If I'd saved money, I could have bought that phone."
           ],
           "why": "跟過去事實相反的假設：If + 過去完成式（had + 過去分詞），主要句子用 would／could／might have + 過去分詞。If I had left earlier, I wouldn't have been late.（事實是：沒有早點出門，所以遲到了。）",
@@ -42004,7 +41999,7 @@
           "reference": [
             "If I had saved money, I could have bought that phone.",
             "If I had saved some money, I could have bought that phone.",
-            "If I had saved money, I would have bought that phone.",
+            "If I had saved money, I would have been able to buy that phone.",
             "If I'd saved money, I could have bought that phone."
           ],
           "why": "跟過去事實相反的假設：If + 過去完成式（had + 過去分詞），主要句子用 would／could／might have + 過去分詞。If I had left earlier, I wouldn't have been late.（事實是：沒有早點出門，所以遲到了。）",
@@ -42592,13 +42587,13 @@
           ],
           "hints": [
             "當初不該。",
-            "shouldn't have moved the patient by yourself。"
+            "shouldn't have moved the patient by yourself just now。"
           ],
           "reference": [
-            "You shouldn't have moved the patient by yourself.",
-            "You shouldn't have moved the patient alone.",
-            "You shouldn't have moved the patient on your own.",
-            "You should not have moved the patient by yourself."
+            "You shouldn't have moved the patient by yourself just now.",
+            "You shouldn't have moved the patient alone just now.",
+            "You shouldn't have moved the patient on your own just now.",
+            "You should not have moved the patient by yourself just now."
           ],
           "why": "對現在的願望（但事實不是這樣）：wish／if only + 過去式（I wish I had more time.）。對過去的遺憾：wish／if only + 過去完成式（I wish I had studied harder.）。檢討當初應該或不該做：should have／shouldn't have + 過去分詞。",
           "newWords": []
@@ -42691,13 +42686,13 @@
           ],
           "hints": [
             "當初不該。",
-            "shouldn't have moved the patient by yourself。"
+            "shouldn't have moved the patient by yourself just now。"
           ],
           "reference": [
-            "You shouldn't have moved the patient by yourself.",
-            "You shouldn't have moved the patient alone.",
-            "You shouldn't have moved the patient on your own.",
-            "You should not have moved the patient by yourself."
+            "You shouldn't have moved the patient by yourself just now.",
+            "You shouldn't have moved the patient alone just now.",
+            "You shouldn't have moved the patient on your own just now.",
+            "You should not have moved the patient by yourself just now."
           ],
           "why": "對現在的願望（但事實不是這樣）：wish／if only + 過去式（I wish I had more time.）。對過去的遺憾：wish／if only + 過去完成式（I wish I had studied harder.）。檢討當初應該或不該做：should have／shouldn't have + 過去分詞。",
           "newWords": []
@@ -43162,7 +43157,7 @@
             "This machine, which we bought last year, is broken now.",
             "This machine, which we bought last year, is now broken.",
             "The machine, which we bought last year, is broken now.",
-            "This machine, which was bought last year, is broken now."
+            "This machine, which was bought by us last year, is broken now."
           ],
           "why": "事物用 which；非限定子句不能用 that。",
           "newWords": [
@@ -43217,7 +43212,7 @@
                 "This machine, which we bought last year, is broken now.",
                 "This machine, which we bought last year, is now broken.",
                 "The machine, which we bought last year, is broken now.",
-                "This machine, which was bought last year, is broken now."
+                "This machine, which was bought by us last year, is broken now."
               ],
               "why": "事物用 which；非限定子句不能用 that。",
               "newWords": []

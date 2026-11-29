@@ -365,7 +365,7 @@
    },
    {
     "t": "修飾語可以拿掉，補語通常不能少",
-    "p": "修飾語只是多加說明（tall、with glasses 拿掉句子還成立）。補語是中心語需要的成分：afraid of dogs 的 of dogs、put it on the table 的 on the table，拿掉意思就不完整。",
+    "p": "補語是中心語要的成分，交代它的對象或位置：afraid of dogs 的 of dogs 交代怕什麼（She is afraid. 還是完整句，只是沒說怕什麼）；put it on the table 的 on the table 不能少，Put it. 就不完整。",
     "ex": [
      {
       "en": "She is afraid of dogs.",
@@ -399,14 +399,14 @@
    },
    {
     "k": "choose",
-    "q": "「She is afraid of dogs.」裡的 of dogs 是 ___，拿掉意思就不完整。",
+    "q": "「She is afraid of dogs.」裡交代她怕什麼的 of dogs 是 ___。",
     "options": [
      "修飾語",
      "補語",
      "主詞"
     ],
     "answer": 1,
-    "why": "afraid 需要說怕什麼，of dogs 是它的補語。"
+    "why": "of dogs 交代 afraid 的對象，是 afraid 的補語；這個補語可以省略（She is afraid. 也成立，只是沒說怕什麼）。put 的地點補語就不能省：Put the cup. 不完整。"
    },
    {
     "k": "fix",
@@ -697,11 +697,11 @@
    },
    {
     "k": "fill",
-    "q": "The window ___ (break) last night.（被動）",
+    "q": "The window ___ (break) last night.（用 be 動詞的被動）",
     "accept": [
      "was broken"
     ],
-    "why": "過去的被動：was＋過去分詞 broken。"
+    "why": "過去的 be 被動：was＋過去分詞 broken。口語也說 got broken，但這題練的是 be 動詞的被動。"
    }
   ]
  },

@@ -44,6 +44,17 @@ export function parseCorrection(reply: string, rubric?: RubricId): Result | null
   } catch { return null }
 }
 
+/** How a re-check went for each issue of the round before, in order: 改好了, 還沒改好, or 待確認. Only real, distinct issue
+ *  numbers count; a number Claude put in both lists (or in neither) is 待確認, except that a 全對 verdict leaves nothing
+ *  unsure. The overall message and the list under it both come from this, so they never disagree. */
+export type FixState = 'fixed' | 'open' | 'unsure'
+export function fixProgress(r: Pick<Result, 'verdict' | 'resolved' | 'still'>, previous?: Pick<Result, 'fixes'>): FixState[] {
+  const n = previous?.fixes.length ?? 0
+  const valid = (list?: number[]) => new Set((Array.isArray(list) ? list : []).filter(i => Number.isInteger(i) && i >= 0 && i < n))
+  const ok = valid(r.resolved), still = valid(r.still)
+  return Array.from({ length: n }, (_, i): FixState => ok.has(i) && !still.has(i) ? 'fixed' : still.has(i) && !ok.has(i) ? 'open'
+    : r.verdict === 'good' && !still.has(i) ? 'fixed' : 'unsure')
+}
 /** Claude's instructions for a correction box: a translation or the learner's own short piece, graded by a table when given. */
 export function correctionPrompt(zh: string, reference?: string, words?: string[], mode: 'translate' | 'open' = 'translate', previous?: Result, rubric?: RubricId) {
   const tail = (previous?.fixes.length ? ',"resolved":[上次問題中這次已改好的編號],"still":[上次問題中這次還沒改好的編號]' : '')

@@ -433,3 +433,84 @@ test('the writing map names chapters the way the grammar page does', async () =>
   assert.equal(firstUndone({}, 2), '2-1')
   assert.deepEqual(stagesUsing(2).map(s => s.id), ['basic'])
 })
+
+// Report S02: a new learner who passed ① and ② and read every published chapter was stuck at ③, because ③'s chapter
+// (be、do、have 與助動詞結構) had no teaching yet. A chapter not published must not hold the ladder back.
+test('寫作階梯：還沒上架的文法章不會鎖住下一階；已上架的章照樣要先讀完', async () => {
+  const { bookBlocking, stageChapters } = await import('../src/lib/writing.ts')
+  const { saveBookDrill, chapterReady, chapterUnits } = await import('../src/lib/grammarBook.ts')
+  const catalog = (await import('../src/data/grammar-book/index.json', { with: { type: 'json' } })).default as unknown as import('../src/lib/grammarBook.ts').BookIndex
+  const learn = (notes: Record<string, string>, ch: number) => {
+    const n = (bookPlan.sections as Record<string, number>)[String(ch)]
+    for (let k = 1; k <= n; k++) for (let i = 0; i < 3; i++) notes = saveBookDrill(notes, ch + '-' + k, i, true, '2026-11-29')
+    return notes
+  }
+  // Every published chapter read, two passes in ① and ②.
+  let notes: Record<string, string> = { ...notesFor(['b1', 'b2', 'l1', 'l2'], 4) }
+  for (const p of catalog.parts) for (const c of p.chapters) if (c.ready && !c.skip) notes = learn(notes, c.n)
+  const open = stagesOpen(stages, notes, 1, { index: catalog })
+  const ladder = stages.filter(s => !s.pack)
+  for (const id of ['basic', 'longer']) assert.equal(open[id], true, id)
+  const negq = ladder.find(s => s.id === 'negq')!
+  assert.equal(open.negq, true, '③：前一階已過、已上架的文法都讀完，就打開' + (stageChapters('negq').every(ch => chapterReady(catalog, ch)) ? '' : '（它的章還沒上架，不能擋住）'))
+  assert.deepEqual(bookBlocking('negq', notes, catalog), [])
+  assert.equal(open.yesterday, false, '④ 還要 ③ 先過 2 題')
+  // A published chapter not read still locks: ⑤/⑥ use 第 10 章 (ch11).
+  const without = Object.fromEntries(Object.entries(notes).filter(([k]) => !k.startsWith('gbook.11-')))
+  const later = { ...without, ...notesFor(negq.tasks.slice(0, 2).map(t => t.id), 4), ...notesFor(['y1', 'y2'], 4) }
+  assert.equal(stagesOpen(stages, later, 1, { index: catalog }).sentence, false, '已上架的第 10 章還沒讀，⑤ 鎖著')
+  assert.deepEqual(bookBlocking('sentence', later, catalog).map(m => m.chapter), [11])
+  // While a chapter waits, the screen points to the course units that teach its grammar.
+  assert.deepEqual(chapterUnits(catalog, 13), [1, 5, 7, 10])
+})
+
+// Report S03: a bridge essay that clearly missed its set pattern (Claude: 未做到) was still saved as a pass.
+test('橋接段落：題目指定的句型沒做到（或批改沒回答），分數照留但不算過關', async () => {
+  const { countedBest, patternResult, patternCheck } = await import('../src/lib/writing.ts')
+  const bridge = by('bridge')
+  const task = bridge.tasks.find(t => t.id === 'br43a') ?? bridge.tasks[0]
+  const base = { criteria: [], rubric: 'gept-essay' as const, scores: [{ name: '整篇', score: 4, reason: '符合第 4 級' }], next: '', fixes: [] }
+  const missed = { ...base, checks: [{ name: patternCheck, ok: false, comment: '漏了過去完成式' }] }
+  const used = { ...base, checks: [{ name: patternCheck, ok: true, comment: '有用 had + p.p.' }] }
+  const silent = { ...base, checks: [], unchecked: [patternCheck] }
+  assert.equal(patternResult(bridge, missed), 'missed')
+  assert.equal(countedBest(missed, false, task.min, task, bridge), undefined, '句型沒做到不算過關')
+  assert.equal(countedBest(silent, false, task.min, task, bridge), undefined, '批改沒回答句型：待確認，不算過關')
+  assert.equal(countedBest(used, false, task.min, task, bridge), 4)
+  assert.equal(countedBest(used, false, task.min - 1, task, bridge), undefined, '字數不夠照樣不算')
+  // Other stages are judged as before.
+  assert.equal(patternResult(by('multi'), missed), null)
+  assert.equal(countedBest(base, false, 200, by('multi').tasks[0], by('multi')), 4)
+})
+
+// Report S07: without Claude, ② l1 (每句加一個形容詞) only listed 第 1 句、第 2 句、第 3 句, so three sentences with no
+// adjective and any length could be ticked and saved as 自評完成・待確認.
+test('自評清單：加上這題自己的中文要求；字數不夠不能記下來', async () => {
+  const { selfChecklist, selfWordsShort } = await import('../src/lib/writing.ts')
+  const longer = by('longer'), l1 = longer.tasks.find(t => t.id === 'l1')!
+  const list = selfChecklist(longer, l1)
+  assert.deepEqual(list.slice(0, 3), ['第 1 句', '第 2 句', '第 3 句'])
+  assert.ok(list.some(item => item.includes('每句加一個描述樣子的字')), '這題的要求（形容詞）在清單上：' + list.join('／'))
+  const short = 'I study at school before lunch. I read in the library after class.'
+  assert.equal(selfWordsShort(l1, wordCount(short)), l1.min - wordCount(short), '還差幾個字')
+  assert.equal(selfWordsShort(l1, 18), 0)
+  // Paragraph stages keep their requirements first, then the task's own.
+  const steps = by('steps')
+  assert.deepEqual(selfChecklist(steps, steps.tasks[0]).slice(0, steps.criteria.length), checksFor(steps, steps.tasks[0]))
+})
+
+// Report S08: two passes of the same kind (⑤ s1 + s6, both and／but／because) opened the next stage without practising
+// the stage's other connectors. The next task now goes to a kind not passed yet.
+test('下一題先去還沒練過的題型：⑤ 過了 and／but／because，下一題換別組連接詞', async () => {
+  const { nextWritingTask, taskKind } = await import('../src/lib/writing.ts')
+  const sentence = by('sentence')
+  assert.equal(taskKind(sentence.tasks.find(t => t.id === 's1')!), taskKind(sentence.tasks.find(t => t.id === 's6')!))
+  const notes = notesFor(['s1'], 4)
+  const next = nextWritingTask(sentence, 's1', notes, 1)!
+  assert.notEqual(taskKind(next), taskKind(sentence.tasks.find(t => t.id === 's1')!), '下一題是另一組：' + next.prompt)
+  // ④: after a 「Describe three things…」 pass, the next one is another kind of past-tense task.
+  const yesterday = by('yesterday')
+  const y = yesterday.tasks.find(t => /Describe three things/.test(t.prompt))!
+  const after = nextWritingTask(yesterday, y.id, notesFor([y.id], 4), 1)!
+  assert.notEqual(taskKind(after), taskKind(y))
+})

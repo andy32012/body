@@ -266,7 +266,7 @@
    },
    {
     "k": "choose",
-    "q": "___ glasses are these?",
+    "q": "___ glasses are these?（這是誰的眼鏡？）",
     "options": [
      "Who",
      "Whose",
@@ -326,7 +326,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "Are there ___ messages for me?",
+    "q": "Are there ___ messages for me?（不知道有沒有，一般地問）",
     "options": [
      "some",
      "any",
@@ -337,7 +337,7 @@
    },
    {
     "k": "choose",
-    "q": "Could I have ___ more coffee, please?",
+    "q": "Could I have ___ more coffee, please?（客氣地請對方再給一點）",
     "options": [
      "some",
      "any",

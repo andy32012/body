@@ -111,7 +111,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "He is my ___ brother.",
+    "q": "He is my ___ brother.（他是我哥哥）",
     "options": [
      "elder",
      "elderly",
@@ -799,11 +799,11 @@
   "drills": [
    {
     "k": "choose",
-    "q": "My son is afraid ___ the dark.",
+    "q": "My son is afraid ___ the dark.（我兒子怕黑）",
     "options": [
      "of",
      "at",
-     "in"
+     "on"
     ],
     "answer": 0,
     "why": "afraid of。"

@@ -196,9 +196,20 @@ export function scoreOf(f: WriteFeedback, ielts: boolean) {
   if (ielts && typeof f.band === 'number') return f.band
   return f.criteria.length ? f.criteria.reduce((a, c) => a + c.score, 0) / f.criteria.length : 0
 }
-/** Only a valid result that meets the word target counts toward 過關. */
-export function countedBest(f: WriteFeedback, ielts: boolean, words: number, task: WriteTask): number | undefined {
-  return words >= task.min ? scoreOf(f, ielts) : undefined
+/** A bridge task's first requirement is the pattern its question names. */
+export const patternCheck = '用對本題指定的句型'
+/** Whether a bridge check says the set pattern was used: ok, missed, or not answered by Claude. Other stages: null. */
+export function patternResult(stage: Pick<WriteStage, 'pack'>, f: WriteFeedback): 'ok' | 'missed' | 'unchecked' | null {
+  if (!stage.pack) return null
+  const line = f.checks?.find(c => c.name === patternCheck)
+  return line ? line.ok ? 'ok' : 'missed' : 'unchecked'
+}
+/** Only a valid result that meets the word target counts toward 過關. In a bridge task the set pattern must be used too:
+ *  the score from the published table stays in the feedback, but a missed (or unanswered) pattern does not pass. */
+export function countedBest(f: WriteFeedback, ielts: boolean, words: number, task: WriteTask, stage?: Pick<WriteStage, 'pack'>): number | undefined {
+  if (words < task.min) return undefined
+  const pattern = stage ? patternResult(stage, f) : null
+  return pattern === null || pattern === 'ok' ? scoreOf(f, ielts) : undefined
 }
 /** A task counts as done when checked feedback reached 3.5 / 5 (or IELTS 5.5): 全民英檢 4 級分, or seven tenths of the
  *  單句寫作 points. Ticking every point yourself is 自評完成, not done. */
@@ -268,6 +279,17 @@ export function scoredParts(stage: WriteStage, task: WriteTask): string[] {
 /** The stage's own requirements, checked done / not done beside the score. Single-sentence stages score each sentence and the
  *  IELTS stages score the four criteria, so they have none. */
 export const checksFor = (stage: WriteStage, task: WriteTask): string[] => stage.ielts || rubricFor(stage).id === 'gept-sentence' ? [] : criteriaFor(stage, task)
+
+/** What he ticks himself without Claude: the stage's requirements (or each required sentence / IELTS criterion), then
+ *  this task's own Chinese requirement, so a rule of this one task (每句加一個形容詞) is not left out. The word count is
+ *  not ticked: the page checks it (selfWordsShort). */
+export function selfChecklist(stage: WriteStage, task: WriteTask): string[] {
+  const checks = checksFor(stage, task)
+  const base = checks.length ? checks : scoredParts(stage, task)
+  return task.zh.trim() ? [...base, '這題的中文要求都做到：' + task.zh.trim()] : base
+}
+/** How many words are still missing before a self-check can be saved (0: enough). */
+export const selfWordsShort = (task: Pick<WriteTask, 'min'>, words: number) => Math.max(0, task.min - words)
 
 /** Claude's instructions for one writing check: the task, the published table and the JSON to answer with. */
 export function gradePrompt(stage: WriteStage, task: WriteTask, prompt: string) {
@@ -417,10 +439,17 @@ export function bookMissing(stageId: string, notes: Record<string, string>, inde
   return stageChapters(stageId).map(chapter => ({ chapter, left: chapterLeft(notes, chapter) }))
     .filter(c => c.left > 0 || (index && !chapterReady(index, c.chapter)))
 }
+/** The chapters that keep a stage locked: published chapters with drills still to do. A chapter whose teaching is not
+ *  published yet does not hold the ladder back (he could never finish it); the screen lists it as waiting, and once it is
+ *  published it counts like the others for stages he has not started. Without the index every chapter counts. */
+export function bookBlocking(stageId: string, notes: Record<string, string>, index?: BookIndex): { chapter: number; left: number }[] {
+  return bookMissing(stageId, notes, index).filter(c => c.left > 0 && (!index || chapterReady(index, c.chapter)))
+}
 /** He has written at least one task of the stage. */
 export const stageStarted = (stage: WriteStage, notes: Record<string, string>) => stage.tasks.some(t => readWrite(notes, t.id) !== null)
-/** Which stages are open. A ladder stage: the one before passed (step by step) and the grammar it uses learned in 完整文法
- *  first — up to the furthest stage he already wrote in, nothing is locked again. A unit pack's stage: with the unit packs. */
+/** Which stages are open. A ladder stage: the one before passed (step by step) and the published grammar it uses learned
+ *  in 完整文法 first — up to the furthest stage he already wrote in, nothing is locked again. A chapter not published yet
+ *  never locks a stage. A unit pack's stage: with the unit packs. */
 export function stagesOpen(stages: readonly WriteStage[], notes: Record<string, string>, unit: number,
   { index, draftedStages }: { index?: BookIndex; draftedStages?: ReadonlySet<string> } = {}): Record<string, boolean> {
   const ladder = stages.filter(s => !s.pack)
@@ -430,19 +459,31 @@ export function stagesOpen(stages: readonly WriteStage[], notes: Record<string, 
   // Keep old unlocks and drafts usable without waiving grammar for newly inserted stages.
   const furthest = ladder.reduce((far, s, i) => stageStarted(s, notes) ? i : far, -1)
   return Object.fromEntries([...ladder.map((s, i): [string, boolean] => [s.id, open[i] && (
-    i <= furthest || preserved.has(s.id) || draftedStages?.has(s.id) === true || bookMissing(s.id, notes, index).length === 0
+    i <= furthest || preserved.has(s.id) || draftedStages?.has(s.id) === true || bookBlocking(s.id, notes, index).length === 0
   )]),
     ...stages.filter(s => s.pack).map((s): [string, boolean] => [s.id, unitPackOpen(unit)])])
 }
 /** A bridge task opens with its unit; the ladder's tasks are open whenever their stage is. */
 export const writeTaskOpen = (task: Pick<WriteTask, 'unit'>, unit: number) => task.unit === undefined || reached(task.unit, unit)
+/** What a task makes him practise: the words its prompt says to use ("Use and, but, and so."), otherwise its last
+ *  instruction. Two tasks of the same kind practise the same thing. */
+export function taskKind(task: Pick<WriteTask, 'prompt'>): string {
+  const use = task.prompt.match(/\bUse (.+?)\.\s*$/i)
+  if (use) return 'use:' + use[1].toLowerCase().split(/,\s*(?:and\s+)?|\s+and\s+/).map(w => w.trim()).filter(Boolean).sort().join('|')
+  return task.prompt.trim().split(/(?<=[.?!])\s+/).at(-1)?.toLowerCase() ?? ''
+}
 /** The task to go on to after `currentId` in the same stage: the next open one never tried, then the next one not passed
- *  yet (wrapping around); null when all the other open tasks have passed. */
+ *  yet (wrapping around); null when all the other open tasks have passed. Within each, a kind he has not passed yet
+ *  comes first, so two passes in a stage cover two different things (other connectors, an irregular past…). */
 export function nextWritingTask(stage: WriteStage, currentId: string, notes: Record<string, string>, unit: number): WriteTask | null {
   const open = stage.tasks.filter(t => writeTaskOpen(t, unit))
   const at = open.findIndex(t => t.id === currentId)
   const order = [...open.slice(at + 1), ...open.slice(0, Math.max(0, at))]
-  return order.find(t => !readWrite(notes, t.id)) ?? order.find(t => !taskDone(readWrite(notes, t.id), !!stage.ielts)) ?? null
+  const passed = (t: WriteTask) => taskDone(readWrite(notes, t.id), !!stage.ielts)
+  const passedKinds = new Set(open.filter(passed).map(taskKind))
+  const fresh = (t: WriteTask) => !passedKinds.has(taskKind(t))
+  const untried = order.filter(t => !readWrite(notes, t.id)), unpassed = order.filter(t => !passed(t))
+  return untried.find(fresh) ?? untried[0] ?? unpassed.find(fresh) ?? unpassed[0] ?? null
 }
 
 export interface WriteTaskPage {

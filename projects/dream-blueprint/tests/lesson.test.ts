@@ -433,3 +433,23 @@ test('只有一個情境的科目：練完再按下一個也有情境可做（�
   assert.equal(nextScenario(only, {}, [only[0].id])?.id, only[0].id, '都跳過了：回到同一個，不是 undefined')
   assert.equal(nextScenario([] as Parameters<typeof nextScenario>[0], {}), undefined, '真的沒有情境才是空的')
 })
+
+// Report S05: 「全改好了」 and the item list used different rules, so resolved:[0,0] or resolved:[8,9] said everything
+// was fixed while the list showed items not fixed; one item Claude forgot showed as 還沒改好.
+test('表達再批：整體「都改好了」和逐項清單用同一套判定；重複、超出範圍、漏評的編號都是待確認', async () => {
+  const { issuesFixed } = await import('../src/lib/lesson.ts')
+  const { fixProgress } = await import('../src/lib/correction.ts')
+  const fix = (w: string) => ({ wrong: w, right: w + '!', why: '' })
+  const prev = { verdict: 'small' as const, corrected: '', fixes: [fix('a'), fix('b')] }
+  const now = (resolved?: number[], still?: number[], verdict: 'small' | 'good' = 'small', fixes = [fix('c')]) => ({ verdict, corrected: '', fixes, resolved, still })
+  const both = (r: ReturnType<typeof now>) => [issuesFixed(r, prev), fixProgress(r, prev)] as const
+  assert.deepEqual(both(now([0, 0], [])), [false, ['fixed', 'unsure']], '重複的 0 不能當成兩項')
+  assert.deepEqual(both(now([8, 9], [])), [false, ['unsure', 'unsure']], '超出範圍的編號不算')
+  assert.deepEqual(both(now([0], [])), [false, ['fixed', 'unsure']], '漏評的一項是待確認，不是還沒改好')
+  assert.deepEqual(both(now([0, 1], [1])), [false, ['fixed', 'unsure']], '同一項兩邊都放：待確認')
+  assert.deepEqual(both(now([], [], 'small', [])), [false, ['unsure', 'unsure']], '沒有新問題但舊項都沒評：待確認')
+  assert.deepEqual(both(now([0, 1], [])), [true, ['fixed', 'fixed']])
+  assert.deepEqual(both(now([0], [1])), [false, ['fixed', 'open']])
+  assert.deepEqual(both(now(undefined, undefined, 'good', [])), [true, ['fixed', 'fixed']], '全對就沒有待確認')
+  assert.deepEqual(both(now(undefined, [1], 'good', [])), [false, ['fixed', 'open']], 'Claude 明說還沒改好的照樣是還沒改好')
+})

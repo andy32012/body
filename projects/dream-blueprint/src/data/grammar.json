@@ -2170,10 +2170,9 @@
     "q": "She ___ (can，否定) walk without help.",
     "accept": [
      "cannot",
-     "can't",
-     "can not"
+     "can't"
     ],
-    "why": "can 的否定是 cannot（can't）。"
+    "why": "can 的否定寫成一個字 cannot（或 can't）。"
    },
    {
     "k": "fix",
@@ -2734,8 +2733,8 @@
     ]
    },
    {
-    "t": "How 的家族；Who 當主詞時不加 did",
-    "p": "How long 多久、How often 多常、How many／much 多少。問「誰做的」：Who called you?（who 就是主詞，直接接動詞）；問「對象」才加 did：Who did you call?",
+    "t": "How 的家族；Who 當主詞時不加 do／did",
+    "p": "How long 多久、How often 多常、How many／much 多少。問「誰做的」時，who 就是主詞，直接接動詞，不加 do／does／did：Who called you?；問「找誰、給誰」時，who 是受詞，跟一般問句一樣加助動詞：Who do you call every day?（現在式 do／does）、Who did you call?（過去式 did）。",
     "ex": [
      {
       "en": "How often do you take this medicine?",
@@ -3141,9 +3140,10 @@
     "k": "fix",
     "q": "He goes often to the gym.",
     "accept": [
-     "He often goes to the gym."
+     "He often goes to the gym.",
+     "He goes to the gym often."
     ],
-    "why": "often 放在一般動詞前面。"
+    "why": "often 常放在一般動詞前面，也可以放句尾；不能夾在 goes 和 to the gym 中間。"
    },
    {
     "k": "fix",
@@ -3309,9 +3309,10 @@
     "k": "fix",
     "q": "Please to sit down.",
     "accept": [
-     "Please sit down."
+     "Please sit down.",
+     "Sit down, please."
     ],
-    "why": "Please 後面直接接原形。"
+    "why": "Please 後面直接接原形；please 也可以放句尾：Sit down, please."
    },
    {
     "k": "fix",
@@ -3320,7 +3321,7 @@
      "Don't eat before the test.",
      "Do not eat before the test."
     ],
-    "why": "祈使句的否定一律用 Don't。"
+    "why": "祈使句的否定用 Don't（Do not）＋原形動詞。"
    }
   ],
   "table": {
@@ -3378,7 +3379,7 @@
    },
    {
     "t": "all／most／none 和 both／either／neither",
-    "p": "all 全部、most 大部分、none 一個都沒有；兩個東西用 both（兩個都）、either（任一個）、neither（兩個都不）。most、none、either、neither 接 the、my 或代名詞要加 of；all、both 的 of 可加可不加（both my sisters＝both of my sisters），接代名詞（them、us）一定要 of。",
+    "p": "all 全部、most 大部分、none 一個都沒有；兩個東西用 both（兩個都）、either（任一個）、neither（兩個都不）。most、none、either、neither 接 the、my 或代名詞要加 of；all、both 的 of 可加可不加（both my sisters＝both of my sisters），接代名詞（them、us）一定要 of。all、most 也能接不可數名詞（All the equipment is ready.／Most of the water is gone.），動詞跟著名詞用單數或複數。",
     "ex": [
      {
       "en": "All of my friends are nurses.",
@@ -3475,7 +3476,7 @@
      "All of the beds are full.",
      "All the beds are full."
     ],
-    "why": "all of the 後面接複數名詞 beds。"
+    "why": "all of the 後面接可數名詞要用複數 beds，動詞 are 也是複數。"
    },
    {
     "k": "fix",
@@ -3505,7 +3506,7 @@
     [
      "all／most／none",
      "全部／大部分／一個都沒有",
-     "複數名詞（most、none 接 the、my 要加 of；all 可省）",
+     "複數名詞或不可數名詞（most、none 接 the、my 要加 of；all 可省）",
      "All of the beds are full."
     ],
     [
@@ -5680,9 +5681,10 @@
     "k": "fix",
     "q": "She said me that she was sick.",
     "accept": [
-     "She told me that she was sick."
+     "She told me that she was sick.",
+     "She said to me that she was sick."
     ],
-    "why": "後面有 me，要用 told。"
+    "why": "say 後面不能直接接人：改成 told me，或 said to me。"
    },
    {
     "k": "fix",
@@ -6580,9 +6582,10 @@
     "q": "She was tired. ___, she finished her work.（然而，一個字）",
     "accept": [
      "however",
-     "nevertheless"
+     "nevertheless",
+     "still"
     ],
-    "why": "第二句開頭的「然而」用 However。"
+    "why": "第二句開頭的「然而」：However、Nevertheless 或 Still 都可以，後面加逗號。"
    },
    {
     "k": "choose",
@@ -6740,9 +6743,10 @@
     "q": "She didn't sleep well. ___, she felt tired.（因此，一個字）",
     "accept": [
      "therefore",
-     "thus"
+     "thus",
+     "consequently"
     ],
-    "why": "第二句開頭的「因此」用 Therefore。"
+    "why": "第二句開頭的「因此」：Therefore、Thus 或 Consequently 都可以，後面加逗號。"
    },
    {
     "k": "choose",
@@ -7207,7 +7211,7 @@
    },
    {
     "k": "fill",
-    "q": "The patients ___ (wait) outside are tired.",
+    "q": "The patients ___ (wait，用分詞) outside are tired.",
     "accept": [
      "waiting"
     ],
@@ -7226,7 +7230,7 @@
    },
    {
     "k": "fill",
-    "q": "The report ___ (write) last week was very long.",
+    "q": "The report ___ (write，用分詞) last week was very long.",
     "accept": [
      "written"
     ],
@@ -7238,7 +7242,8 @@
     "accept": [
      "The nurse standing at the door is new."
     ],
-    "why": "護理師自己站著，用 standing。"
+    "why": "護理師自己站著，用 standing。",
+    "instruction": "用分詞片語改（V-ing 或過去分詞），不要改成 who／that 子句。"
    },
    {
     "k": "fix",
@@ -7246,7 +7251,8 @@
     "accept": [
      "The food cooked by my mother is delicious."
     ],
-    "why": "食物是「被煮」，用過去分詞 cooked。"
+    "why": "食物是「被煮」，用過去分詞 cooked。",
+    "instruction": "用分詞片語改（V-ing 或過去分詞），不要改成 who／that 子句。"
    }
   ],
   "table": {

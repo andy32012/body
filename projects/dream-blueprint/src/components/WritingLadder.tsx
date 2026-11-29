@@ -6,9 +6,9 @@ import { askTutor, ClaudeIncomplete, tutorKey } from '../lib/tutor'
 import { hasDraft, readDraft, savedDraftTexts, writeDraft } from '../lib/drafts'
 import { legacyRecordId } from '../lib/recordId'
 import { askClaude, useTaskContext } from '../lib/taskContext'
-import { applyIeltsLengthRule, chartKind, chartText, checksFor, bookChapter, bookMissing, countedBest, essayKind, essays, firstUndone, gradePrompt, mixedIeltsScores, nextWritingTask, parseGrade, readWrite, rubricFor, scoredParts, selfChecked, stageChapters, stagesOpen, stageTarget, suggestedStage, taskDone, taskNeighbors, wordCount, writeKey, writeTaskOpen, writingTaskPages, taskOneOutlines, type WriteFeedback, type WriteRecord, type WriteStage } from '../lib/writing'
+import { applyIeltsLengthRule, chartKind, chartText, checksFor, bookBlocking, bookChapter, countedBest, essayKind, essays, firstUndone, gradePrompt, mixedIeltsScores, nextWritingTask, parseGrade, patternResult, readWrite, rubricFor, scoredParts, selfChecked, selfChecklist, selfWordsShort, stageChapters, stagesOpen, stageTarget, suggestedStage, taskDone, taskNeighbors, wordCount, writeKey, writeTaskOpen, writingTaskPages, taskOneOutlines, type WriteFeedback, type WriteRecord, type WriteStage } from '../lib/writing'
 import { logSkill, packUnits } from '../lib/bridge'
-import { chapterReady, type BookIndex } from '../lib/grammarBook'
+import { chapterReady, chapterUnits, type BookIndex } from '../lib/grammarBook'
 import { LockLine } from './Locked'
 import { levelText, passes, rubrics } from '../lib/rubrics'
 import { speakEnglish, stopSpeaking } from '../lib/tts'
@@ -31,7 +31,9 @@ const levelOf = (score: number, max: number) =>
       : (score >= 7 ? 'hi' : score >= 6 ? 'mid' : 'lo')
 
 /** A check graded by a published table: the total, each score with the level it matches and why, and the stage's own requirements. */
-function Graded({ fb, short }: { fb: WriteFeedback; short?: { words: number; min: number } }) {
+function Graded({ fb, short, held }: { fb: WriteFeedback; short?: { words: number; min: number }
+  /** The score is kept but the task does not pass for another reason (a bridge task's set pattern not used). */
+  held?: boolean }) {
   const r = rubrics[fb.rubric!]
   const scores = fb.scores ?? []
   const ielts = r.id.startsWith('ielts')
@@ -41,7 +43,7 @@ function Graded({ fb, short }: { fb: WriteFeedback; short?: { words: number; min
     : r.id === 'gept-sentence' ? got + ' / ' + full + ' 分' : got + ' / 5 級分'
   return <>
     <div className="wl-fb-head"><strong>Claude 批改</strong>{total !== null && <span className="wl-band">{total}</span>}</div>
-    {total !== null && <p className="wl-pass" data-ok={ok && !short}>照「{r.title}」官方評分表給分{r.pass ? (ok ? (short ? '：分數有到練習目標（' + r.pass.note + '）' : '：✓ 達到這裡的練習目標（' + r.pass.note + '）') : '：還沒到這裡的練習目標（' + r.pass.note + '）') : '：四項平均，照雅思的方式進位'}</p>}
+    {total !== null && <p className="wl-pass" data-ok={ok && !short && !held}>照「{r.title}」官方評分表給分{r.pass ? (ok ? (short || held ? '：分數有到練習目標（' + r.pass.note + '）' : '：✓ 達到這裡的練習目標（' + r.pass.note + '）') : '：還沒到這裡的練習目標（' + r.pass.note + '）') : '：四項平均，照雅思的方式進位'}</p>}
     {short && <p className="wl-pass" data-ok={false}>這一版只有 {short.words} 字，題目要至少 {short.min} 字。{total !== null ? '分數照常給你看，但這次不算過關。' : '可以補足字數再送批。'}</p>}
     {fb.summary && <p>{fb.summary}</p>}
     <ul className="wl-scores">{scores.map((s, i) => <li key={s.name}>
@@ -194,7 +196,8 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
   const parts = scoredParts(stage, task)
   const checks = checksFor(stage, task)
   // Without Claude he ticks the stage's requirements himself (or each required sentence / IELTS criterion).
-  const selfList = checks.length ? checks : parts
+  const selfList = selfChecklist(stage, task)
+  const shortBy = selfWordsShort(task, words)
   const prompt = task.prompt + (task.chart ? '\n圖表資料：' + chartText(task.chart) : '')
   useTaskContext(openStage[stage.id] ? {
     label: '寫作 ' + stage.name + '：' + task.zh,
@@ -230,7 +233,7 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
       return { ...prev, notes }
     })
   }
-  const selfReady = !!currentSelf && selfList.length > 0 && selfList.every((_, i) => currentSelf.ticks[i])
+  const selfReady = !!currentSelf && selfList.length > 0 && selfList.every((_, i) => currentSelf.ticks[i]) && shortBy === 0
   async function saveSelf() {
     if (!currentSelf || !selfReady || currentSelf.pending || !selfDraft || savedSelf) return
     const pending = { ...currentSelf, pending: true, error: undefined }
@@ -282,7 +285,7 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
       }
       const feedback: WriteFeedback = { ...f, answer, submittedAt }
       const graded = stage.ielts ? applyIeltsLengthRule(feedback, words) : feedback
-      grade = { feedback: graded, best: countedBest(graded, !!stage.ielts, words, task), words, day: date }
+      grade = { feedback: graded, best: countedBest(graded, !!stage.ielts, words, task, stage), words, day: date }
     } catch (e) {
       const error = controller.signal.aborted ? '等候批改逾時。草稿已保留，可以重新送出。'
         : e instanceof Error ? e.message : String(e)
@@ -312,39 +315,40 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
   const bestText = rec?.best === undefined || rec.best > (stage.ielts ? 9 : 5) ? ''
     : stage.ielts ? '練習估計 ' + rec.best : sentencePoints ? Math.round(rec.best / 5 * sentencePoints) + ' / ' + sentencePoints + ' 分' : (Number.isInteger(rec.best) ? rec.best : rec.best.toFixed(1)) + ' / 5 級分'
 
-  const missing = bookMissing(stage.id, state.notes, index)
-  const unpublished = missing.some(m => !chapterReady(index, m.chapter))
+  // Only published chapters lock a stage; a chapter still waiting for its teaching is shown, never required.
+  const missing = bookBlocking(stage.id, state.notes, index)
+  const waiting = (id: string) => stageChapters(id).filter(ch => !chapterReady(index, ch))
+  /** A chapter not published yet: what to read meanwhile — the course units it covers that the course has reached. */
+  const waitingNote = (ch: number) => {
+    const units = chapterUnits(index, ch).filter(u => u <= unit)
+    return <>（教材尚未上架，先不用讀{units.length ? <>；可以先看課程單元 {units.map((u, i) => <span key={u}>{i ? '、' : ''}<a href={'#library/grammar/' + u}>{u}</a></span>)} 的講解</> : ''}）</>
+  }
   const strip = <div ref={stageStrip} className="pr-options wl-stages" role="group" aria-label="寫作階梯">
       {stages.map((s, i) => {
         const before = !s.pack ? stages.slice(0, i).filter(x => !x.pack).at(-1) : undefined
-        const chapters = bookMissing(s.id, state.notes, index)
-        const waiting = chapters.filter(m => !chapterReady(index, m.chapter))
+        const chapters = bookBlocking(s.id, state.notes, index)
         return <button key={s.id} type="button" aria-pressed={s.id === stage.id} onClick={() => { setStageId(s.id); setTaskId(firstOpenTask(s).id) }}>
           {s.name}{openStage[s.id] ? <small>{stageDone[s.id]} / {s.tasks.length}{s.id === suggested ? ' · 建議' : ''}</small>
             : <LockLine text={s.pack ? '上到單元 ' + packUnits[0] + ' 才打開'
               : before && stageDone[before.id] < stageTarget(before) ? '「' + before.name.replace(/^\S+\s*/, '') + '」做完 ' + stageTarget(before) + ' 題才打開（現在 ' + stageDone[before.id] + '）'
-              : waiting.length ? '第 ' + waiting.map(m => bookChapter(m.chapter).label).join('、') + ' 章教材尚未上架'
               : chapters.length ? '先讀完文法講解第 ' + chapters.map(m => bookChapter(m.chapter).label).join('、') + ' 章才打開'
               : '還沒打開'} />}</button>
       })}
     </div>
 
-  // The ladder follows 完整文法: a stage whose grammar is not learned yet shows what to read first.
+  // The ladder follows 完整文法: a stage whose published grammar is not learned yet shows what to read first.
   const prevStage = !stage.pack ? stages.slice(0, stages.indexOf(stage)).filter(x => !x.pack).at(-1) : undefined
   if (!openStage[stage.id]) return <div className="pr-stack wl">
     {strip}
     <section className="wl-locked" aria-live="polite">
-      <strong>{stage.name} · {stage.pack ? '橋接單元尚未解鎖' : unpublished ? '等待文法教材上架' : '先完成這一階的先修'}</strong>
+      <strong>{stage.name} · {stage.pack ? '橋接單元尚未解鎖' : '先完成這一階的先修'}</strong>
       {stage.pack && <p>上到單元 {packUnits[0]} 才開始橋接段落。</p>}
       {missing.length > 0 && <p>做完這一階必讀文法每一節的三題小練習，就符合文法門檻。</p>}
       {missing.length > 0 && <ul>{missing.map(m => {
         const chapter = bookChapter(m.chapter)
-        const name = '第 ' + chapter.label + ' 章 ' + chapter.title
-        return <li key={m.chapter}>{chapterReady(index, m.chapter)
-          ? <><a href={'#library/grammar/' + firstUndone(state.notes, m.chapter)}>{name}</a>（還有 {m.left} 節的小練習沒做）</>
-          : <>{name}（教材尚未上架）</>}
-        </li>
+        return <li key={m.chapter}><a href={'#library/grammar/' + firstUndone(state.notes, m.chapter)}>{'第 ' + chapter.label + ' 章 ' + chapter.title}</a>（還有 {m.left} 節的小練習沒做）</li>
       })}</ul>}
+      {!stage.pack && waiting(stage.id).length > 0 && <p>{waiting(stage.id).map(ch => '第 ' + bookChapter(ch).label + ' 章 ' + bookChapter(ch).title).join('、')}：教材還沒上架，不會擋住這一階。</p>}
       {prevStage && stageDone[prevStage.id] < stageTarget(prevStage) && <p>也要先把前一階「{prevStage.name}」做完 {stageTarget(prevStage)} 題（現在 {stageDone[prevStage.id]} 題）。</p>}
     </section>
   </div>
@@ -356,7 +360,7 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
       const name = '第 ' + chapter.label + ' 章 ' + chapter.title
       return <span key={ch}>{i ? '、' : ''}{chapterReady(index, ch)
         ? <a href={'#library/grammar/' + ch + '-1'}>{name}</a>
-        : name + '（教材尚未上架）'}</span>
+        : <>{name}{waitingNote(ch)}</>}</span>
     })}</p>}
     {stage.grammar && <details key={stage.id} className="wl-grammar" open={!stageStarted}>
       <summary>這一階要用的文法</summary>
@@ -443,6 +447,8 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
           <strong>逐項檢查，做到就打勾</strong>
           {selfList.map((c, i) => <label key={c}><input type="checkbox" checked={!!currentSelf.ticks[i]} disabled={currentSelf.pending}
             onChange={e => { const ticks = [...currentSelf.ticks]; ticks[i] = e.target.checked; setSelfForm({ ...currentSelf, ticks }) }} /> {c}</label>)}
+          <p className="ls-help" data-ok={shortBy === 0}>{shortBy === 0 ? '✓ 字數夠了（至少 ' + task.min + ' 字，現在 ' + words + ' 字）'
+            : '還差 ' + shortBy + ' 字：這題至少 ' + task.min + ' 字（現在 ' + words + ' 字）。先補足再記下來，草稿會自動留著。'}</p>
           {currentSelf.error && <p className="tu-error" role="alert">{currentSelf.error}</p>}
           <button type="button" disabled={!selfReady || currentSelf.pending} onClick={() => void saveSelf()}>{currentSelf.pending ? '正在儲存自評……' : '都做到了，記下來'}</button>
         </>}
@@ -457,13 +463,16 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
           writeDraft(draftKey, gradedAnswer)
         }}>從這版原稿接著改</button>}
       </details>}
-      {fb.rubric && fb.scores ? <Graded fb={fb} short={fb.answer !== undefined && wordCount(fb.answer) < task.min ? { words: wordCount(fb.answer), min: task.min } : undefined} /> : <>
+      {fb.rubric && fb.scores ? <Graded fb={fb} held={patternResult(stage, fb) === 'missed' || patternResult(stage, fb) === 'unchecked'}
+        short={fb.answer !== undefined && wordCount(fb.answer) < task.min ? { words: wordCount(fb.answer), min: task.min } : undefined} /> : <>
         {/* Feedback saved before the published tables. */}
         <div className="wl-fb-head"><strong>批改</strong>{stage.ielts && fb.band !== undefined && <span className="wl-band">IELTS 練習估計分數 {fb.band}</span>}</div>
         {fb.summary && <p>{fb.summary}</p>}
         <ul className="wl-crit">{fb.criteria.map(c => <li key={c.name}><span className="wl-score" data-level={stage.ielts ? (c.score >= 6.5 ? 'hi' : c.score >= 5.5 ? 'mid' : 'lo') : (c.score >= 4 ? 'hi' : c.score >= 3 ? 'mid' : 'lo')}>{stage.ielts ? c.score : c.score >= 4 ? '做到' : '要改'}</span>
           <div><b>{c.name}</b><small>{c.comment}</small></div></li>)}</ul>
       </>}
+      {patternResult(stage, fb) === 'missed' && <p className="wl-pass" data-ok={false}>這題指定的句型這次沒做到：分數照評分表留著，但要用對指定句型才算過關。照上面的說明補上句型，再批一次。</p>}
+      {patternResult(stage, fb) === 'unchecked' && <p className="wl-pass" data-ok={false}>這次批改沒有回答「指定的句型有沒有做到」，所以先不算過關（待確認）。可以再按一次批改確認。</p>}
       {stage.ielts && mixedIeltsScores(fb) && <p className="wl-pass" data-ok={false}>這次批改同時給了 0 分和其他分數。各項評語已保留，本次評分不計入過關。可以重新批改確認。</p>}
       {fb.next && <p className="wl-next"><b>下一版只改這件事：</b>{fb.next}</p>}
       {fb.fixes.length > 0 && <details><summary>文法和用字（{fb.fixes.length}）</summary><ul className="tu-fixes">{fb.fixes.map((f, i) => <li key={i}><span lang="en"><s>{f.wrong || '（漏寫）'}</s> → <b>{f.right}</b></span><small>{f.why}</small></li>)}</ul></details>}

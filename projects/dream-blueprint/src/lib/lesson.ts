@@ -1,3 +1,4 @@
+import { fixProgress } from './correction'
 import { mergeCorrectionFollowUps, type CorrectionFollowUp } from './correctionHistory'
 import { legacyRecordId } from './recordId'
 import type { Sentence } from './todayLesson'
@@ -78,12 +79,11 @@ export function writeHint(notes: Record<string, string>, day: string, id: string
   return { ...notes, [hintsKey(day)]: JSON.stringify({ ...readHints(notes, day), [id]: use }) }
 }
 export interface CorrectionResult { verdict: 'good' | 'small' | 'again' | 'changed'; corrected: string; fixes: { wrong: string; right: string; why: string; zh?: string; en?: string }[]; note?: string; resolved?: number[]; still?: number[] }
-/** A rewrite counts as fixed when every issue from the round before is resolved, or nothing is left to fix.
- *  Sending the same answer again is a retry, not a fix. */
+/** A rewrite counts as fixed when every issue from the round before is 改好了 (fixProgress), or — with nothing from
+ *  before — when nothing is left to fix. Sending the same answer again is a retry, not a fix. */
 export function issuesFixed(r: CorrectionResult, previous?: CorrectionResult): boolean {
-  if (r.verdict === 'good' || !r.fixes.length) return true
-  if (!previous?.fixes.length) return false
-  return (r.still?.length ?? 1) === 0 && (r.resolved?.length ?? 0) >= previous.fixes.length
+  if (!previous?.fixes.length) return r.verdict === 'good' || !r.fixes.length
+  return fixProgress(r, previous).every(state => state === 'fixed')
 }
 /** The open task: first answer and its feedback are kept apart from the corrected try. */
 export interface ExpressRecord {
@@ -98,6 +98,8 @@ export interface ExpressRecord {
   revealed?: boolean
   /** The last rewrite fixed every issue from the round before it (not just "sent again"). */
   fixed?: boolean
+  /** The round before `last` that it was compared with, so the 改好了 / 還沒改好 list comes back when the lesson reopens. */
+  lastCompared?: CorrectionResult
   /** The same task answered on another device the same day (kept by 「兩份合併」, so neither sentence is lost). */
   others?: ExpressAnswer[]
   /** Each question and answer is tied to the specific correction it discusses. */

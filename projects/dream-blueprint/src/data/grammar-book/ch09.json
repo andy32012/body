@@ -388,9 +388,10 @@
     "k": "fix",
     "q": "Could you speak more slow?",
     "accept": [
-     "Could you speak more slowly?"
+     "Could you speak more slowly?",
+     "Could you speak slower?"
     ],
-    "why": "修飾動詞 speak，要用副詞 slowly。"
+    "why": "修飾動詞 speak 要用副詞：正式說法是 more slowly；口語也常說 slower（slow 也能當副詞）。"
    }
   ]
  },
@@ -829,9 +830,11 @@
     "q": "This book is very more interesting than that one.",
     "accept": [
      "This book is much more interesting than that one.",
-     "This book is far more interesting than that one."
+     "This book is far more interesting than that one.",
+     "This book is a lot more interesting than that one.",
+     "This book is even more interesting than that one."
     ],
-    "why": "比較級前面用 much 或 far，不用 very。"
+    "why": "比較級前面用 much、far、a lot 或 even 加強，不用 very。"
    }
   ]
  },

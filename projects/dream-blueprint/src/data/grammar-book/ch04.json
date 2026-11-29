@@ -813,8 +813,8 @@
  "4-12": {
   "points": [
    {
-    "t": "冠詞和 my、this 不能放一起",
-    "p": "a、the、my、your、this、that 都是限定詞，一個名詞前面只放一個：不能說 the my bag、a this pen。",
+    "t": "冠詞、指示詞、所有格只能選一個",
+    "p": "a、the、my、your、this、that 都放在名詞前面同一個位置，只能選一個：不能說 the my bag、a this pen。",
     "ex": [
      {
       "en": "This is my bag.",
@@ -858,7 +858,7 @@
      "a my"
     ],
     "answer": 1,
-    "why": "一個名詞前只放一個限定詞。"
+    "why": "the、a、my 佔名詞前同一個位置，只能放一個：my phone。"
    },
    {
     "k": "choose",
@@ -879,7 +879,7 @@
      "Both the students passed the test.",
      "Both of the students passed the test."
     ],
-    "why": "both 放在 the 前面，或不用 the。"
+    "why": "both 放在 the 前面（both the students），也可以說 both of the students，或不用 the（both students）；the 不能放在 both 前面。"
    }
   ]
  },

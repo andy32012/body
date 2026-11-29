@@ -157,6 +157,7 @@ const contractions: [RegExp, string][] = [
   [/\bi'm\b/g, 'i am'], [/\byou're\b/g, 'you are'], [/\bwe're\b/g, 'we are'], [/\bthey're\b/g, 'they are'],
   [/\bcan't\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/\b(\w+)n't\b/g, '$1 not'],
   [/\b(i|you|we|they|he|she|it|there|that)'ll\b/g, '$1 will'], [/\b(i|you|we|they|who|there)'ve\b/g, '$1 have'], [/\bcan not\b/g, 'cannot'],
+  [/\b(should|could|would|must|might)'ve\b/g, '$1 have'],
 ]
 // Keep attached single quotes when expanding 's and 'd. Possessives like "the nurse's" stay as written.
 const sSubject = /^('*(?:it|that|he|she|there|what|where|who|here))'s('*)$/
@@ -181,19 +182,26 @@ function base(t: string) {
 /** A contraction occupies the same two word positions in either reading. Store the alternate verb at its position
  *  so comparison can try it directly. Commas use these same positions, after every contraction has been expanded. */
 function englishForm(text: string) {
-  const tokens = base(text).replace(/，/g, ',').match(/[a-z0-9']+|,/g) ?? []
+  const tokens = base(text).replace(/，/g, ',').replace(/[；;]/g, ';').replace(/[。．]/g, '.').match(/[a-z0-9']+|[,.;:!?]/g) ?? []
+  const mark = (t: string) => /^[,.;:!?]$/.test(t)
   const following = new Array<string>(tokens.length)
   let next = ''
   for (let i = tokens.length - 1; i >= 0; i--) {
     following[i] = next
-    if (tokens[i] !== ',' && !adverbs.has(tokens[i])) next = tokens[i]
+    if (!mark(tokens[i]) && !adverbs.has(tokens[i])) next = tokens[i]
   }
   const words: string[] = []
   const alternateVerbs = new Map<number, string>()
   const commas: number[] = []
+  /** Where a sentence ends or a semicolon splits two clauses: before the word at that position. */
+  const stops: number[] = []
   for (const [i, token] of tokens.entries()) {
     if (token === ',') {
       commas.push(words.length)
+      continue
+    }
+    if (mark(token)) {
+      if (words.length && token !== ':') stops.push(words.length)
       continue
     }
     const shortS = token.match(sSubject)
@@ -209,7 +217,7 @@ function englishForm(text: string) {
     words.push(subject, (inferred ? second : first) + quotes)
   }
   const question = /[?？][?？!！]*[\s"'’”»）)\]]*$/.test(text)
-  return { words, alternateVerbs, commas, question }
+  return { words, alternateVerbs, commas, stops, question }
 }
 type EnglishForm = ReturnType<typeof englishForm>
 
@@ -230,12 +238,29 @@ export function normalizeEnglish(t: string) {
  *  to be checked on its own. */
 const checkedForm = (t: string) => base(t).replace(/？/g, '?').replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim().replace(/[.!]+$/, '').trim()
 export const sameEnglish = (a: string, b: string) => checkedForm(a) === checkedForm(b)
-export function matchesReference(answer: string, refs: readonly string[], requireSameCommas = false) {
+export function matchesReference(answer: string, refs: readonly string[], requireSameCommas = false, requireBreaks = false) {
   if (!answer.trim()) return false
   const form = englishForm(answer)
-  return matchingReferences(form, refs).filter(ref => ref.question === form.question).some(ref => requireSameCommas
+  return matchingReferences(form, refs).filter(ref => ref.question === form.question && !splicedAdverb(ref, form)
+    && (!requireBreaks || !missingBreak(ref, form))).some(ref => requireSameCommas
     ? ref.commas.length === form.commas.length && ref.commas.every((position, i) => position === form.commas[i])
     : missingCommas(ref, form).length === 0 && !addedClauseComma(ref, form))
+}
+
+/** A sentence break (full stop, semicolon, ! or ?) inside the reference that the answer does not have at the same place:
+ *  "It was raining. We stayed inside." answered with "It was raining, we stayed inside." Used for 改錯 drills, where
+ *  where one sentence ends is often the point. */
+function missingBreak(ref: EnglishForm, answer: EnglishForm) {
+  return ref.stops.some(at => at > 0 && at < ref.words.length && !answer.stops.includes(at))
+}
+/** Conjunctive adverbs: words that join two sentences in meaning but are not conjunctions. */
+const linkingAdverbs = new Set(['however', 'therefore', 'moreover', 'furthermore', 'nevertheless', 'nonetheless', 'consequently',
+  'thus', 'hence', 'otherwise', 'meanwhile', 'besides', 'instead', 'accordingly'])
+/** "The room was small. However, it was…" keeps two sentences; "The room was small, however it was…" joins them with a
+ *  comma, which is wrong. Where the reference ends a sentence (or uses a semicolon) right before such an adverb, the
+ *  answer needs a full stop, semicolon, ! or ? there too. Other punctuation keeps its usual leeway. */
+function splicedAdverb(ref: EnglishForm, answer: EnglishForm) {
+  return ref.stops.some(at => linkingAdverbs.has(ref.words[at]) && !answer.stops.includes(at))
 }
 
 const relativeWords = new Set(['who', 'whom', 'which', 'whose', 'where'])

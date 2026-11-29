@@ -5,7 +5,7 @@ import { updateStore } from '../lib/store'
 import { dayKey } from '../lib/progress'
 import { addWeak } from '../lib/weakPoints'
 import type { RubricId } from '../lib/rubrics'
-import { correctionPrompt, parseCorrection, verdictNames, type Result } from '../lib/correction'
+import { correctionPrompt, fixProgress, parseCorrection, verdictNames, type Result } from '../lib/correction'
 import { correctionGrade, correctionSubmission, type CorrectionFollowUp, type CorrectionSubmission } from '../lib/correctionHistory'
 export type { Result } from '../lib/correction'
 import { RubricScore } from './RubricTable'
@@ -222,10 +222,10 @@ export default function CorrectBox({ zh, reference, words, answer, run, onSave, 
     </div>}
     {raw && <details className="tu-raw"><summary>看 Claude 這次回了什麼</summary><p>{raw}</p></details>}
     {result && graded && !sameEnglish(graded, answer) && <p className="tu-help tu-stale">下面是你改之前那一版的批改（<span lang="en">{graded}</span>）；改過的這一版還沒批改，再按一次批改就會看新的。</p>}
-    {result && previous?.fixes.length && (result.resolved || result.still) ? <ul className="tu-progress" aria-label="上次的問題">
-      {previous.fixes.map((f, i) => {
-        const ok = result.resolved?.includes(i) ?? false
-        return <li key={i} data-ok={ok}><span>{ok ? '✓ 改好了' : '✗ 還沒改好'}</span> <span lang="en">{f.wrong || '（漏寫）'} → {f.right}</span></li>
+    {result && previous?.fixes.length && (result.resolved || result.still || result.verdict === 'good') ? <ul className="tu-progress" aria-label="上次的問題">
+      {fixProgress(result, previous).map((state, i) => {
+        const f = previous.fixes[i]
+        return <li key={i} data-ok={state === 'fixed'} data-state={state}><span>{state === 'fixed' ? '✓ 改好了' : state === 'open' ? '✗ 還沒改好' : '？待確認'}</span> <span lang="en">{f.wrong || '（漏寫）'} → {f.right}</span></li>
       })}
     </ul> : null}
     {result && rubric && (result.score !== undefined && result.rubric ? <RubricScore id={result.rubric} score={result.score} reason={result.reason} />

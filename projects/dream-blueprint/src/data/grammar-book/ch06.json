@@ -577,7 +577,7 @@
     "options": [
      "something",
      "interesting something",
-     "nothing"
+     "thing"
     ],
     "answer": 0,
     "why": "形容詞放在 something 後面：something interesting。"
@@ -646,12 +646,12 @@
     "k": "choose",
     "q": "___ do you prefer, tea or coffee?",
     "options": [
-     "What",
+     "Whose",
      "Which",
      "Who"
     ],
     "answer": 1,
-    "why": "從兩個裡選用 which。"
+    "why": "從前面說的兩樣裡選一樣，用 which。"
    },
    {
     "k": "fix",
@@ -681,7 +681,7 @@
    },
    {
     "t": "who 指人，which 指東西，that 兩種都可以",
-    "p": "the patient who fell、the medicine which (that) he takes。詳細用法在第 27 章。",
+    "p": "the patient who fell、the medicine which (that) he takes。詳細用法在第 26 章〈關係子句與形容詞子句〉。",
     "ex": [
      {
       "en": "The patient who fell is now in bed.",
@@ -872,9 +872,10 @@
     "k": "fix",
     "q": "You should always do one's homework.",
     "accept": [
-     "You should always do your homework."
+     "You should always do your homework.",
+     "One should always do one's homework."
     ],
-    "why": "主詞是 you，後面也用 your。"
+    "why": "主詞是 you，後面也用 your；或整句改用正式的 one：One should always do one's homework."
    }
   ]
  },

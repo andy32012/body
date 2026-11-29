@@ -120,3 +120,25 @@ test('寫好的章：每一節都有重點和例句、常見錯誤、剛好三�
   }
   for (const f of files) assert.ok(/^(ch\d{2}|appendix)\.json$/.test(f), '只有章節檔案：' + f)
 })
+
+// Report S04: in 完整文法 第 8–10 章 (ch09–ch11) every choice drill had the right option first, and the screen showed
+// options in file order, so always pressing the first button scored 99/99.
+test('選擇題的選項順序：每題固定打亂，正解分散在各個位置；判分照原本的選項', async () => {
+  const { optionOrder } = await import('../src/lib/grammar.ts')
+  const chooses = (key: number) => Object.values(JSON.parse(readFileSync(path.join(dir, chapterFile(key) + '.json'), 'utf8')) as ChapterContent)
+    .flatMap(s => s.drills).filter(d => d.k === 'choose')
+  for (const key of [9, 10, 11]) {
+    const drills = chooses(key)
+    const first = drills.filter(d => optionOrder(d)[0] === d.answer).length
+    assert.ok(first < drills.length * 0.5, chapterFile(key) + '：一直選第一個不會過關（' + first + '/' + drills.length + '）')
+  }
+  const all = chapters.filter(c => c.ready).flatMap(c => chooses(c.n))
+  for (const d of all) {
+    const order = optionOrder(d)
+    assert.deepEqual([...order].sort(), d.options.map((_, i) => i), '每個選項都出現一次：' + d.q)
+    assert.deepEqual(optionOrder(d), order, '同一題每次打開順序一樣：' + d.q)
+    assert.equal(checkDrill(d, d.answer), true, '判分用原本的選項編號')
+  }
+  const spots = [0, 1, 2].map(p => all.filter(d => optionOrder(d).indexOf(d.answer) === p).length)
+  for (const n of spots) assert.ok(n > all.length * 0.2 && n < all.length * 0.5, '正解在各位置的題數：' + spots.join('／'))
+})

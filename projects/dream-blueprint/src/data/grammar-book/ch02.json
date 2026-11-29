@@ -325,7 +325,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "「She cooked dinner at seven.」哪一部分拿掉句子還完整？___",
+    "q": "「She cooked dinner at seven.」哪一個是說時間的附加語，拿掉句子還完整？___",
     "options": [
      "She",
      "dinner",
@@ -535,7 +535,7 @@
    {
     "bad": "I like very much this song.",
     "good": "I like this song very much.",
-    "why": "受詞 this song 要緊跟在 like 後面，very much 放最後。"
+    "why": "受詞 this song 要緊跟在 like 後面；very much 常放最後，也可以放在 like 前面（I very much like this song.），就是不能夾在中間。"
    }
   ],
   "drills": [
@@ -565,9 +565,10 @@
     "k": "fix",
     "q": "I enjoy very much reading.",
     "accept": [
-     "I enjoy reading very much."
+     "I enjoy reading very much.",
+     "I very much enjoy reading."
     ],
-    "why": "受詞 reading 緊跟動詞，very much 放句尾。"
+    "why": "受詞 reading 緊跟 enjoy；very much 常放句尾，也可以放在動詞前：I very much enjoy reading."
    }
   ]
  },
@@ -840,14 +841,14 @@
    },
    {
     "k": "choose",
-    "q": "My dad made a kite ___ me.",
+    "q": "My dad made a kite ___ me.（我爸爸做了一個風箏給我）",
     "options": [
      "to",
      "for",
-     "with"
+     "at"
     ],
     "answer": 1,
-    "why": "make 是為某人做，用 for。"
+    "why": "make 是為某人做，「做給我」用 for。"
    },
    {
     "k": "fill",
@@ -997,9 +998,12 @@
     "accept": [
      "It was raining, so we stayed inside.",
      "Because it was raining, we stayed inside.",
-     "We stayed inside because it was raining."
+     "We stayed inside because it was raining.",
+     "It was raining so we stayed inside.",
+     "It was raining. We stayed inside.",
+     "It was raining; we stayed inside."
     ],
-    "why": "兩個完整句子之間要有連接詞，例如 so。"
+    "why": "兩個完整句子不能只用逗號接：加連接詞（so、because），或改用句號、分號分開。"
    }
   ]
  },

@@ -647,7 +647,7 @@
    },
    {
     "t": "複數加在主要的那個名詞上",
-    "p": "通常加在最後一個字：bus stops、toothbrushes。但「人＋in-law」加在人身上：mothers-in-law、passers-by。",
+    "p": "通常加在最後一個字：bus stops、toothbrushes。有兩種是加在前面的主要名詞上：「人＋-in-law」（mothers-in-law、sisters-in-law），和「人＋by」的 passers-by（路人）。",
     "ex": [
      {
       "en": "There are two bus stops near the hospital.",
@@ -927,8 +927,8 @@
     ]
    },
    {
-    "t": "只有一個可能的人，就不用逗號",
-    "p": "my friend Amy（我有好幾個朋友，是叫 Amy 的那個）不加逗號；如果只是補充說明就加逗號：my mother, Mary, ...",
+    "t": "用來指出是哪一位：不加逗號；只是補充說明：加逗號",
+    "p": "my friend Amy（我有好幾個朋友，名字用來指出是哪一位）不加逗號；對象本來就清楚（我只有一個媽媽），名字只是補充說明，就用逗號隔開：my mother, Mary, ...",
     "ex": [
      {
       "en": "My friend Amy is a pharmacist.",
@@ -1045,7 +1045,8 @@
     "k": "fix",
     "q": "She gave me two good advices.",
     "accept": [
-     "She gave me two good pieces of advice."
+     "She gave me two good pieces of advice.",
+     "She gave me two pieces of good advice."
     ],
     "why": "advice 不可數，用 pieces of advice 來數。"
    }
@@ -1329,7 +1330,7 @@
     "accept": [
      "Her English is better than her brother's."
     ],
-    "why": "比較的是英文，要說 her brother's（他哥哥的英文）。"
+    "why": "比較的是兩人的英文，要說 her brother's（她哥哥或弟弟的英文），不是 her brother 這個人。"
    }
   ]
  },

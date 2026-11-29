@@ -157,7 +157,7 @@
      "prompt": "Write three sentences about your pencil case. Give one simple fact in each sentence.",
      "zh": "筆袋裡的文具：分開寫三句，每句只說一件事。先寫誰，再寫是什麼或平常做什麼；三句合計至少 10 字。",
      "min": 10,
-     "sample": "I have three pens. My friend uses a pencil. We need erasers."
+     "sample": "My pencil case holds three pens. It has a pencil. I keep an eraser in it."
     },
     {
      "id": "b16",
@@ -696,7 +696,7 @@
      "prompt": "Write three sentences about your visitor's questions. Give one simple fact in each sentence.",
      "zh": "練習聽懂訪客問題：分開寫三句，每句只說一件事。先寫誰，再寫是什麼或平常做什麼；三句合計至少 10 字。小字典：volunteer＝志工。",
      "min": 10,
-     "sample": "A visitor asks a question. The volunteer checks a map. Our teacher explains the words."
+     "sample": "A visitor asks about the clinic. The volunteer checks a map. Our teacher explains the words."
     },
     {
      "id": "b93",
@@ -745,7 +745,7 @@
      "prompt": "Write three sentences about your English learning goal. Give one simple fact in each sentence.",
      "zh": "寫出自己的英文學習目標：分開寫三句，每句只說一件事。先寫誰，再寫是什麼或平常做什麼；三句合計至少 10 字。",
      "min": 10,
-     "sample": "I study English. My family supports my goal. I practice English."
+     "sample": "I want to explain a hospital map in English. My family supports my goal. I practice English."
     },
     {
      "id": "b100",
@@ -1282,7 +1282,7 @@
     {
      "id": "l68",
      "prompt": "Write three sentences about your school test. Add details about place, time, or appearance.",
-     "zh": "準備學校的小考：在完整的三句上加細節。可以補地點、時間或樣子；一句先說一件事，三句合計至少 15 字。",
+     "zh": "描述學校的小考：在完整的三句上加細節。可以補地點、時間或樣子；一句先說一件事，三句合計至少 15 字。",
      "min": 15,
      "sample": "Our teacher gives a test every Friday morning. I read each question at my desk in class. My classmate writes her answers on the test paper."
     },
@@ -1452,7 +1452,7 @@
      "prompt": "Write three sentences about your visitor's questions. Add details about place, time, or appearance.",
      "zh": "練習聽懂訪客問題：在完整的三句上加細節。可以補地點、時間或樣子；一句先說一件事，三句合計至少 15 字。小字典：volunteer＝志工。",
      "min": 15,
-     "sample": "A visitor asks a question at the information desk. The volunteer checks a map beside the main door. Our teacher explains the words in our nursing classroom."
+     "sample": "At the information desk, a visitor asks where the clinic is. The volunteer checks a map beside the main door. She shows the visitor the way to the clinic."
     },
     {
      "id": "l93",
@@ -1501,7 +1501,7 @@
      "prompt": "Write three sentences about your English learning goal. Add details about place, time, or appearance.",
      "zh": "寫出自己的英文學習目標：在完整的三句上加細節。可以補地點、時間或樣子；一句先說一件事，三句合計至少 15 字。小字典：dormitory＝宿舍。",
      "min": 15,
-     "sample": "I study English at school every morning. My family supports my plan for a nursing job in America. I practice English in my dormitory after class every day."
+     "sample": "I want to give simple instructions to patients in English. I study English at school every morning. I practice English in my dormitory after class every day."
     },
     {
      "id": "l100",
@@ -1788,7 +1788,7 @@
      "prompt": "Write three sentences about your food preferences. Ask three questions. Use What, Where, and When.",
      "zh": "介紹自己的食物喜好：用 What 問什麼、Where 問哪裡、When 問何時，各寫一個問題。每句有主詞和動詞，問句記得用問號，三句合計至少 15 字。",
      "min": 15,
-     "sample": "What does your brother like for dinner? Where does your family buy vegetables? When do you usually have your evening meal?"
+     "sample": "What food do you like best? Where do you buy your favorite snack? When do you like to eat it?"
     },
     {
      "id": "n33",
@@ -2273,7 +2273,7 @@
    "name": "④ 寫昨天的事",
    "goal": "用三個簡單句，說清楚昨天或上週發生的事情。",
    "criteria": [
-    "分開寫三句，內容是已經發生的事情",
+    "分開寫三句，內容和過去的時間有關，並照本題要求寫敘述句、否定句或問句",
     "be 動詞用 was／were，一般動詞改成過去式",
     "did／did not 後面用原形動詞",
     "加入 yesterday 或 last week 等時間，整題至少 20 字"
@@ -2352,7 +2352,7 @@
     },
     {
      "id": "y5",
-     "prompt": "Write three sentences about introducing your classmates yesterday or last week. Describe three things that happened during one past day or visit.",
+     "prompt": "Write three sentences about meeting a new classmate yesterday or last week. Describe three things that happened during one past day or visit.",
      "zh": "回想認識同班同學的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：meet → met（遇見）；be → was／were（是、在）。",
      "min": 20,
      "sample": "I met my new classmate at school yesterday morning. She was in my English class after lunch. We talked about our nursing lessons in the classroom."
@@ -2521,7 +2521,7 @@
     {
      "id": "y29",
      "prompt": "Write three sentences about your water bottle yesterday or last week. Describe three things that happened during one past day or visit.",
-     "zh": "回想準備自己的水壺的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：leave → left（離開、留下）；find → found（找到）。",
+     "zh": "回想一件跟自己的水壺有關的事：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：leave → left（離開、留下）；find → found（找到）。",
      "min": 20,
      "sample": "I left my water bottle on the classroom desk yesterday. My classmate found it after our last lesson. I thanked her at the school gate in the afternoon."
     },
@@ -2544,7 +2544,7 @@
      "prompt": "Write three sentences about your food preferences yesterday or last week. Include two statements and one question about the past.",
      "zh": "回想介紹自己的食物喜好的經驗：寫兩個過去式敘述句，再問一個關於過去的問題。三句合計至少 20 字。",
      "min": 20,
-     "sample": "Our family tried a small noodle shop last Sunday. My brother ordered rice with vegetables for his lunch. Did you enjoy your meal at that shop?"
+     "sample": "Our family tried a small noodle shop last Sunday. I ordered spicy beef noodles, my favorite dish. Did you enjoy your meal at that shop?"
     },
     {
      "id": "y33",
@@ -2647,7 +2647,7 @@
     {
      "id": "y47",
      "prompt": "Write three sentences about your alarm clock yesterday or last week. Describe three things that happened during one past day or visit.",
-     "zh": "回想設定早上起床的鬧鐘的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：eat → ate（吃）；ring → rang（響）；get → got（得到；get up 起床）；get out → got out（離開）。小字典：cafeteria＝學生餐廳。",
+     "zh": "回想早上鬧鐘響了以後的事：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：eat → ate（吃）；ring → rang（響）；get → got（得到；get up 起床）；get out → got out（離開）。小字典：cafeteria＝學生餐廳。",
      "min": 20,
      "sample": "My alarm rang at six yesterday morning. I got out of bed after the first ring. We ate breakfast at the cafeteria before our first class."
     },
@@ -2773,7 +2773,7 @@
     {
      "id": "y65",
      "prompt": "Write three sentences about your online lesson yesterday or last week. Describe three things that happened during one past day or visit.",
-     "zh": "回想在宿舍上線上課的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。",
+     "zh": "回想上線上課的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。",
      "min": 20,
      "sample": "I joined an online English lesson last night. My teacher explained the picture on the screen. I typed three short answers into the chat box."
     },
@@ -2787,7 +2787,7 @@
     {
      "id": "y67",
      "prompt": "Write three sentences about your school test yesterday or last week. Include two statements and one question about the past.",
-     "zh": "回想準備學校的小考的經驗：寫兩個過去式敘述句，再問一個關於過去的問題。三句合計至少 20 字。這題可用的過去式：read → read（讀；過去式同拼法，唸作 red）；give → gave（給）。",
+     "zh": "回想參加學校小考的經驗：寫兩個過去式敘述句，再問一個關於過去的問題。三句合計至少 20 字。這題可用的過去式：read → read（讀；過去式同拼法，唸作 red）；give → gave（給）。",
      "min": 20,
      "sample": "Our teacher gave us a short English test yesterday. I read every question on the first page of the test. Did you check your spelling at the end of the test?"
     },
@@ -2850,7 +2850,7 @@
     {
      "id": "y76",
      "prompt": "Write three sentences about your first nursing class yesterday or last week. Describe three things that happened during one past day or visit.",
-     "zh": "回想認識護理課堂的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：read → read（讀；過去式同拼法，唸作 red）。",
+     "zh": "回想第一堂護理課的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。這題可用的過去式：read → read（讀；過去式同拼法，唸作 red）。",
      "min": 20,
      "sample": "I attended my first nursing class yesterday morning. Our teacher explained the pictures in the first chapter. We read a short page together after the introduction."
     },
@@ -2885,7 +2885,7 @@
     {
      "id": "y81",
      "prompt": "Write three sentences about your hospital visit yesterday or last week. Describe three things that happened during one past day or visit.",
-     "zh": "回想第一次參觀醫院的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。小字典：reception＝接待處。",
+     "zh": "回想參觀醫院的經驗：用三個簡單句回想某次活動：誰做了什麼、當時在哪裡或感覺如何。三句合計至少 20 字。小字典：reception＝接待處。",
      "min": 20,
      "sample": "I visited a hospital with my nursing class yesterday. A nurse greeted our group near the reception desk. We followed our teacher through the main hallway."
     },
@@ -3843,7 +3843,7 @@
      "prompt": "Write five sentences about a nurse checking a seated patient's blood pressure. Describe quiet rest, body position, the cuff, and the readings.",
      "zh": "用五句描述坐姿量血壓：先安靜休息至少 5 分鐘，背有支撐、雙腳平放不交叉；尺寸合適的壓脈帶（cuff）放裸露上臂，手臂支撐在心臟高度；測量時不動、不說話，兩次量測間隔至少 1 分鐘。另留意量測前 30 分鐘避免咖啡因、運動與吸菸，並先排空膀胱。",
      "min": 40,
-     "sample": "First, the patient sits quietly for at least five minutes with back support and both feet flat on the floor. Then, the nurse puts a cuff of the correct size on the bare upper arm. After that, the arm rests on a table at heart level. The patient stays still and does not talk during the measurement. Finally, the nurse waits one minute and takes another reading."
+     "sample": "First, the patient sits quietly for at least five minutes with back support, both feet flat on the floor and legs uncrossed. Then, the nurse puts a cuff of the correct size on the bare upper arm. After that, the arm rests on a table at heart level. The patient stays still and does not talk during the measurement. Finally, the nurse waits one minute and takes another reading."
     },
     {
      "id": "st4",
@@ -4022,7 +4022,7 @@
     },
     {
      "id": "st29",
-     "prompt": "Write four sentences about your usual routine for reporting a question to a teacher. Show the steps in order with First, Then, After that, and Finally.",
+     "prompt": "Write four sentences about your usual routine for asking a teacher a question about a lesson. Show the steps in order with First, Then, After that, and Finally.",
      "zh": "寫「把不懂的地方問清楚」平常怎麼做：四句、現在式。把準備、主要動作和最後收尾依序寫清楚，至少 40 字。",
      "min": 40,
      "sample": "First, I write my question about the lesson in my class notebook. Then, I find a suitable time to speak with my teacher. After that, I explain my question with my class notes beside me. Finally, I write the answer in my notebook after the short conversation."
@@ -4246,7 +4246,7 @@
     },
     {
      "id": "st61",
-     "prompt": "Write four sentences describing reporting a question to a teacher yesterday. Use the past tense and clear time-order words.",
+     "prompt": "Write four sentences describing asking a teacher a question about a lesson yesterday. Use the past tense and clear time-order words.",
      "zh": "把「把不懂的地方問清楚」改成昨天的一次經驗：四句都用過去式，用 First、Then、After that、Finally 交代順序，至少 40 字。",
      "min": 40,
      "sample": "First, I wrote my question about the lesson in my class notebook yesterday. Then, I found a suitable time to speak with my teacher. After that, I explained my question with my class notes beside me. Finally, I wrote the answer in my notebook after the short conversation."
@@ -4470,7 +4470,7 @@
     },
     {
      "id": "st93",
-     "prompt": "Write five sentences about a problem with reporting a question to a teacher. Say how you started, what went wrong, what you did next, and how you finished.",
+     "prompt": "Write five sentences about a problem with asking a teacher a question about a lesson. Say how you started, what went wrong, what you did next, and how you finished.",
      "zh": "寫「把不懂的地方問清楚」遇到小問題的經驗。用五句依序交代開始、問題、處理方法和後續；全段用過去式，至少 40 字。情境參考：My teacher was busy with another student after the lesson。",
      "min": 40,
      "sample": "First, I wrote my question about the lesson in my class notebook. Then, my teacher was busy with another student after the lesson. After that, I waited for my turn near the classroom door. I explained my question with my class notes beside me. Finally, I wrote the answer in my notebook after the short conversation."
@@ -4753,7 +4753,7 @@
      "prompt": "Write one paragraph about reading a draft aloud. Take this position: \"Reading my draft aloud helps me find simple sentence problems.\" Include a topic sentence, three supporting details, and a closing sentence.",
      "zh": "主題：把自己寫的草稿念出來。這題練「支持這個做法」：先寫主題句，接三個不同的支持細節（其中一個可以是實際例子），最後用一句話收尾；至少 60 字。",
      "min": 60,
-     "sample": "My view is that reading my draft aloud helps me find simple sentence problems. First, a complete spoken sentence makes a missing subject or verb noticeable, so I stop and check that part of the draft. Also, I hear repeated words in nearby sentences and choose a clear revision from the language in my current lesson. In addition, a spoken check also helps me practise a smooth reading of my own ideas for a later classroom presentation. For example, yesterday I read my short introduction aloud at my desk. One sentence sounded incomplete, so I found its missing verb and corrected the sentence. In short, reading my draft aloud helps me find simple sentence problems."
+     "sample": "My view is that reading my draft aloud helps me find simple sentence problems. First, reading a sentence aloud can help me notice a missing subject or verb, so I stop and check that part of the draft. Also, I hear repeated words in nearby sentences and choose a clear revision from the language in my current lesson. In addition, a spoken check also helps me practise a smooth reading of my own ideas for a later classroom presentation. For example, yesterday I read my short introduction aloud at my desk. One sentence sounded incomplete, so I found its missing verb and corrected the sentence. In short, reading my draft aloud helps me find simple sentence problems."
     },
     {
      "id": "p32",
@@ -5201,7 +5201,7 @@
      "prompt": "Write one paragraph about reading a draft aloud. Take this position: \"A silent meaning check and spoken practice both help me improve a draft.\" Include a topic sentence, three supporting details, and a closing sentence.",
      "zh": "主題：把自己寫的草稿念出來。這題練「按照情況調整做法」：先寫主題句，接三個不同的支持細節（其中一個可以是實際例子），最後用一句話收尾；至少 60 字。",
      "min": 60,
-     "sample": "In my school life, a silent meaning check and spoken practice both help me improve a draft. First, a complete spoken sentence makes a missing subject or verb noticeable, so I stop and check that part of the draft. Also, a silent check also respects other students in the library and gives me a quiet way to review the whole paragraph. In addition, the spoken part also gives me practice presenting my own ideas to a classmate during our next lesson. For example, yesterday I first compared my paragraph with the task in silence. After dinner I read it aloud in my room and checked one repeated word. That is why I am sure a silent meaning check and spoken practice both help me improve a draft."
+     "sample": "In my school life, a silent meaning check and spoken practice both help me improve a draft. First, reading a sentence aloud can help me notice a missing subject or verb, so I stop and check that part of the draft. Also, a silent check also respects other students in the library and gives me a quiet way to review the whole paragraph. In addition, the spoken part also gives me practice presenting my own ideas to a classmate during our next lesson. For example, yesterday I first compared my paragraph with the task in silence. After dinner I read it aloud in my room and checked one repeated word. That is why I am sure a silent meaning check and spoken practice both help me improve a draft."
     },
     {
      "id": "p96",
@@ -6266,7 +6266,7 @@
      "prompt": "Write an email to your teacher asking for advice about reading a draft aloud. Describe a recent attempt, explain one difficulty, and ask two specific questions. Use separate paragraphs and a polite ending.",
      "zh": "寫信向老師詢問「把自己寫的草稿念出來」。分段交代最近的一次嘗試、一個困難，提出兩個具體問題，最後禮貌收尾；至少 120 字。間接問句注意「主詞在動詞前」。",
      "min": 120,
-     "sample": "Dear Ms Lin,\n\nI am writing to ask for advice about reading a draft aloud. I would like a simple method that suits my timetable and my level of English.\n\nFor example, yesterday I read my short introduction aloud at my desk. One sentence sounded incomplete, so I found its missing verb and corrected the sentence. I think reading my draft aloud helps me find simple sentence problems. A complete spoken sentence makes a missing subject or verb noticeable, so I stop and check that part of the draft. But I also notice a difficulty: a sentence sometimes sounds smooth but says the wrong thing, so I first compare the meaning with the writing task. I would like to know what I should try next.\n\nCould you please tell me how I can check the meaning before reading aloud? I also want to know which common sentence problems I can hear during practice. I will keep your advice in my notebook and use it in my next practice.\n\nThank you in advance for your advice.\n\nYours sincerely,\nXuanye"
+     "sample": "Dear Ms Lin,\n\nI am writing to ask for advice about reading a draft aloud. I would like a simple method that suits my timetable and my level of English.\n\nFor example, yesterday I read my short introduction aloud at my desk. One sentence sounded incomplete, so I found its missing verb and corrected the sentence. I think reading my draft aloud helps me find simple sentence problems. Reading my draft aloud helps me notice when a subject or verb is missing, so I stop and check that part of the draft. But I also notice a difficulty: a sentence sometimes sounds smooth but says the wrong thing, so I first compare the meaning with the writing task. I would like to know what I should try next.\n\nCould you please tell me how I can check the meaning before reading aloud? I also want to know which common sentence problems I can hear during practice. I will keep your advice in my notebook and use it in my next practice.\n\nThank you in advance for your advice.\n\nYours sincerely,\nXuanye"
     },
     {
      "id": "m32",
@@ -6490,7 +6490,7 @@
      "prompt": "Write an email to a classmate planning a short meeting about reading a draft aloud. Explain the purpose, suggest work for each person, give a clear time and place, and say what you want to finish.",
      "zh": "寫信和同學約一次「把自己寫的草稿念出來」的小練習。分段寫目的、兩人各自準備什麼、時間地點，以及結束時要完成的成果；至少 120 字。用 will 說安排，用 Could you please 提出禮貌請求。",
      "min": 120,
-     "sample": "Hi Amy,\n\nI am writing about reading a draft aloud. I want to meet in the school discussion room at four on Wednesday. Our aim is one revised draft with clear subjects and verbs. Could you please tell me whether that time works for you?\n\nI think a silent meaning check and spoken practice both help me improve a draft. A complete spoken sentence makes a missing subject or verb noticeable, so I stop and check that part of the draft. But a silent check also respects other students in the library and gives me a quiet way to review the whole paragraph. For example, yesterday I first compared my paragraph with the task in silence. After dinner I read it aloud in my room and checked one repeated word. We can start from this small example when we meet.\n\nI will bring a short draft with three complete sentences. Could you please listen to the draft after our silent task check? We will compare our ideas with the course notes and write down any questions for our teacher. I will bring a printed copy of our notes and share the final version afterwards.\n\nPlease message me if you need to change the plan.\n\nSee you then,\nXuanye"
+     "sample": "Hi Amy,\n\nI am writing about reading a draft aloud. I want to meet in the school discussion room at four on Wednesday. Our aim is one revised draft with clear subjects and verbs. Could you please tell me whether that time works for you?\n\nI think a silent meaning check and spoken practice both help me improve a draft. Reading my draft aloud helps me notice when a subject or verb is missing, so I stop and check that part of the draft. But a silent check also respects other students in the library and gives me a quiet way to review the whole paragraph. For example, yesterday I first compared my paragraph with the task in silence. After dinner I read it aloud in my room and checked one repeated word. We can start from this small example when we meet.\n\nI will bring a short draft with three complete sentences. Could you please listen to the draft after our silent task check? We will compare our ideas with the course notes and write down any questions for our teacher. I will bring a printed copy of our notes and share the final version afterwards.\n\nPlease message me if you need to change the plan.\n\nSee you then,\nXuanye"
     },
     {
      "id": "m64",
@@ -6532,7 +6532,7 @@
      "prompt": "Write a short piece for your class about studying in the school library. Explain your position, develop your reasons with one experience, mention a limitation, and finish with your next practical step. Use separate paragraphs.",
      "zh": "給同學看的一篇短文：談「在學校圖書館讀書」。分段寫立場、理由與具體經驗，再交代一個限制和接下來的做法；至少 120 字。每段各做一件事，不把整篇擠成一段。",
      "min": 120,
-     "sample": "I often think about studying in the school library in my school life. My view is that I need different study places for different kinds of homework. I want a method that fits an ordinary week of nursing classes and English practice.\n\nFirst, the quiet tables help me read one page at a time without music from the next room. Also, I can use the nursing books on the shelves and check unfamiliar words in the same place. For example, last Monday I reviewed a nursing chapter near the library window. I found a useful picture in another book and understood the lesson. This experience shows one useful part of the method in my own daily routine.\n\nBut some books stay in my dormitory, so I sometimes need to carry a heavy bag to the library. I can practise English aloud in my room, but the quiet library area is not suitable for this activity. These limits matter during a busy day, so I do not use exactly the same plan for every situation.\n\nTo sum up, I need different study places for different kinds of homework. For my next step, I will check the library opening times before our meeting. After one week, I will check whether this plan really helps me."
+     "sample": "I often think about studying in the school library in my school life. My view is that I need different study places for different kinds of homework. I want a method that fits an ordinary week of nursing classes and English practice.\n\nFirst, the quiet tables help me read one page at a time without music from the next room. Also, I can use the nursing books on the shelves and check unfamiliar words in the same place. For example, last Monday I reviewed a nursing chapter near the library window. I found a useful picture in another book and understood the lesson. This experience shows one useful part of the method in my own daily routine.\n\nBut some books stay in my dormitory, so I sometimes need to carry a heavy bag to the library. I can practise English aloud in my room, but the quiet library area is not suitable for this activity. These limits matter during a busy day, so I do not use exactly the same plan for every situation.\n\nTo sum up, I need different study places for different kinds of homework. For my next step, I will choose two times next week to study in the library and keep speaking practice for a place where talking is allowed. After one week, I will check whether this plan really helps me."
     },
     {
      "id": "m70",
@@ -6714,7 +6714,7 @@
      "prompt": "Write a short piece for your class about reading a draft aloud. Explain your position, develop your reasons with one experience, mention a limitation, and finish with your next practical step. Use separate paragraphs.",
      "zh": "給同學看的一篇短文：談「把自己寫的草稿念出來」。分段寫立場、理由與具體經驗，再交代一個限制和接下來的做法；至少 120 字。每段各做一件事，不把整篇擠成一段。",
      "min": 120,
-     "sample": "I often think about reading a draft aloud in my school life. My view is that a silent meaning check and spoken practice both help me improve a draft. I want a method that fits an ordinary week of nursing classes and English practice.\n\nFirst, a complete spoken sentence makes a missing subject or verb noticeable, so I stop and check that part of the draft. Also, I hear repeated words in nearby sentences and choose a clear revision from the language in my current lesson. For example, yesterday I read my short introduction aloud at my desk. One sentence sounded incomplete, so I found its missing verb and corrected the sentence. This experience shows one useful part of the method in my own daily routine.\n\nBut a smooth sentence sometimes expresses the wrong idea, so I first compare the meaning with the writing task. A silent check also respects other students in the library and gives me a quiet way to review the whole paragraph. These limits matter during a busy day, so I do not use exactly the same plan for every situation.\n\nAll in all, I still believe a silent meaning check and spoken practice both help me improve a draft. For my next step, I will bring a short draft with three complete sentences. If it works, I will keep it as part of my weekly routine."
+     "sample": "I often think about reading a draft aloud in my school life. My view is that a silent meaning check and spoken practice both help me improve a draft. I want a method that fits an ordinary week of nursing classes and English practice.\n\nFirst, reading my draft aloud helps me notice when a subject or verb is missing, so I stop and check that part of the draft. Also, I hear repeated words in nearby sentences and choose a clear revision from the language in my current lesson. For example, yesterday I read my short introduction aloud at my desk. One sentence sounded incomplete, so I found its missing verb and corrected the sentence. This experience shows one useful part of the method in my own daily routine.\n\nBut a smooth sentence sometimes expresses the wrong idea, so I first compare the meaning with the writing task. A silent check also respects other students in the library and gives me a quiet way to review the whole paragraph. These limits matter during a busy day, so I do not use exactly the same plan for every situation.\n\nAll in all, I still believe a silent meaning check and spoken practice both help me improve a draft. For my next step, I will bring a short draft with three complete sentences. If it works, I will keep it as part of my weekly routine."
     },
     {
      "id": "m96",
@@ -7701,7 +7701,7 @@
     {
      "id": "nu25",
      "prompt": "Describe this fictional chart of reusable note cards prepared by an English study group from January to June. Start with the overall change, then describe the early and later months. Identify the highest and lowest figures. Use from, to, or by accurately.",
-     "zh": "這是「英文讀書小組製作的複習卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「英文讀書小組準備的可重複使用筆記卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows reusable note cards prepared by an English study group from January to June. The figures are fictional practice data. Overall, the first and last months had the same figure of 80 cards, but the middle months had different figures. The figure was 80 cards in January. It stayed the same at 80 cards in February. In March, it fell by 20 to 60 cards. It fell from 60 to 40 cards in April. In May, it rose by 20 to 60 cards. It rose from 60 to 80 cards in June. The highest figure was 80 cards, in January, February, and June. The lowest figure was 40 cards, in April.",
      "chart": {
@@ -8565,7 +8565,7 @@
     {
      "id": "nu49",
      "prompt": "Describe this fictional chart of reusable note cards prepared by an English study group from July to December. Compare the first and last months, then use the middle months to show changes or repeated values. Include the highest and lowest figures. Use from, to, or by accurately.",
-     "zh": "這是「英文讀書小組製作的複習卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「英文讀書小組準備的可重複使用筆記卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows reusable note cards prepared by an English study group from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 30 cards. The highest figure was 70 cards, in December. The lowest figure was 40 cards, in July and November. The figure was 40 cards in July. It rose from 40 to 50 cards in August. It stayed the same at 50 cards in September. It rose from 50 to 60 cards in October. In November, it fell by 20 to 40 cards. It rose from 40 to 70 cards in December.",
      "chart": {
@@ -9429,7 +9429,7 @@
     {
      "id": "nu73",
      "prompt": "Describe this fictional chart of reusable note cards prepared by an English study group from January to June. Describe the figures in time order and compare at least two neighbouring months. Explain the overall change and the highest and lowest values. Use from, to, or by accurately.",
-     "zh": "這是「英文讀書小組製作的複習卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「英文讀書小組準備的可重複使用筆記卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows reusable note cards prepared by an English study group from January to June. The figures are fictional practice data. The figure was 40 cards in January. It rose from 40 to 70 cards in February. In March, it fell by 10 to 60 cards. Overall, the final figure was above the first figure, with a total rise of 60 cards. It rose from 60 to 90 cards in April. In May, it fell by 10 to 80 cards. It rose from 80 to 100 cards in June. The highest figure was 100 cards, in June. The lowest figure was 40 cards, in January.",
      "chart": {
@@ -9537,7 +9537,7 @@
     {
      "id": "nu76",
      "prompt": "Describe this fictional chart of average daily English practice time for one nursing student from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「一位護理學生每天平均練英文的時間」的虛構練習資料，單位是 minutes。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「一位護理學生每天平均練英文的時間」的虛構練習資料，單位是 minutes。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows average daily English practice time for one nursing student from July to December. The figures are fictional practice data. Overall, the first and last months had the same figure of 40 minutes, but the middle months had different figures. The figure was 40 minutes in July. It stayed the same at 40 minutes in August. In September, it fell by 10 to 30 minutes. It fell from 30 to 20 minutes in October. In November, it rose by 10 to 30 minutes. It rose from 30 to 40 minutes in December. The highest figure was 40 minutes, in July, August, and December. The lowest figure was 20 minutes, in October.",
      "chart": {
@@ -9573,7 +9573,7 @@
     {
      "id": "nu77",
      "prompt": "Describe this fictional chart of nursing book loans at a student library from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學校圖書館護理書的借出次數」的虛構練習資料，單位是 loans。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學校圖書館護理書的借出次數」的虛構練習資料，單位是 loans。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows nursing book loans at a student library from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 10 loans. The figure was 55 loans in July. It rose from 55 to 75 loans in August. In September, it rose by 20 to 95 loans. It stayed the same at 95 loans in October. In November, it fell by 20 to 75 loans. It fell from 75 to 65 loans in December. The highest figure was 95 loans, in September and October. The lowest figure was 55 loans, in July.",
      "chart": {
@@ -9609,7 +9609,7 @@
     {
      "id": "nu78",
      "prompt": "Describe this fictional chart of visits to a fictional community clinic from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「虛構社區診所的看診人次」的虛構練習資料，單位是 visits。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「虛構社區診所的看診人次」的虛構練習資料，單位是 visits。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows visits to a fictional community clinic from July to December. The figures are fictional practice data. Overall, the first and last months had the same figure of 100 visits, but the middle months had different figures. The figure was 100 visits in July. It stayed the same at 100 visits in August. It stayed the same at 100 visits in September. It rose from 100 to 145 visits in October. It stayed the same at 145 visits in November. It fell from 145 to 100 visits in December. The highest figure was 145 visits, in October and November. The lowest figure was 100 visits, in July, August, September, and December.",
      "chart": {
@@ -9645,7 +9645,7 @@
     {
      "id": "nu79",
      "prompt": "Describe this fictional chart of students at a school English conversation club from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學校英文會話社的參加人數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學校英文會話社的參加人數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows students at a school English conversation club from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 15 students. The figure was 20 students in July. It rose from 20 to 25 students in August. It stayed the same at 25 students in September. It rose from 25 to 30 students in October. In November, it fell by 10 to 20 students. It rose from 20 to 35 students in December. The highest figure was 35 students, in December. The lowest figure was 20 students, in July and November.",
      "chart": {
@@ -9681,7 +9681,7 @@
     {
      "id": "nu80",
      "prompt": "Describe this fictional chart of bookings for a nursing simulation room from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「護理模擬教室的預約次數」的虛構練習資料，單位是 bookings。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「護理模擬教室的預約次數」的虛構練習資料，單位是 bookings。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows bookings for a nursing simulation room from July to December. The figures are fictional practice data. Overall, the figure fell by 25 bookings between the first and last months. The figure was 55 bookings in July. It fell from 55 to 50 bookings in August. In September, it fell by 10 to 40 bookings. It stayed the same at 40 bookings in October. In November, it rose by 5 to 45 bookings. It fell from 45 to 30 bookings in December. The highest figure was 55 bookings, in July. The lowest figure was 30 bookings, in December.",
      "chart": {
@@ -9717,7 +9717,7 @@
     {
      "id": "nu81",
      "prompt": "Describe this fictional chart of completed beginner writing exercises in one class from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「一個班級完成的初學寫作練習數」的虛構練習資料，單位是 exercises。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「一個班級完成的初學寫作練習數」的虛構練習資料，單位是 exercises。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows completed beginner writing exercises in one class from July to December. The figures are fictional practice data. Overall, the first and last months had the same figure of 70 exercises, but the middle months had different figures. The figure was 70 exercises in July. It rose from 70 to 90 exercises in August. In September, it rose by 20 to 110 exercises. It fell from 110 to 100 exercises in October. In November, it fell by 20 to 80 exercises. It fell from 80 to 70 exercises in December. The highest figure was 110 exercises, in September. The lowest figure was 70 exercises, in July and December.",
      "chart": {
@@ -9753,7 +9753,7 @@
     {
      "id": "nu82",
      "prompt": "Describe this fictional chart of short English recordings made by a study group from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「讀書小組完成的英文短錄音數」的虛構練習資料，單位是 recordings。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「讀書小組完成的英文短錄音數」的虛構練習資料，單位是 recordings。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows short English recordings made by a study group from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 30 recordings. The figure was 20 recordings in July. It rose from 20 to 35 recordings in August. In September, it fell by 5 to 30 recordings. It rose from 30 to 45 recordings in October. In November, it fell by 5 to 40 recordings. It rose from 40 to 50 recordings in December. The highest figure was 50 recordings, in December. The lowest figure was 20 recordings, in July.",
      "chart": {
@@ -9789,7 +9789,7 @@
     {
      "id": "nu83",
      "prompt": "Describe this fictional chart of study room reservations by nursing students from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「護理學生預約討論室的次數」的虛構練習資料，單位是 reservations。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「護理學生預約討論室的次數」的虛構練習資料，單位是 reservations。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows study room reservations by nursing students from July to December. The figures are fictional practice data. Overall, the figure fell by 10 reservations between the first and last months. The figure was 85 reservations in July. It fell from 85 to 65 reservations in August. In September, it fell by 20 to 45 reservations. It rose from 45 to 55 reservations in October. In November, it rose by 10 to 65 reservations. It rose from 65 to 75 reservations in December. The highest figure was 85 reservations, in July. The lowest figure was 45 reservations, in September.",
      "chart": {
@@ -9825,7 +9825,7 @@
     {
      "id": "nu84",
      "prompt": "Describe this fictional chart of students at a fictional hospital orientation session from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「虛構醫院實習說明的參加學生數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「虛構醫院實習說明的參加學生數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows students at a fictional hospital orientation session from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 15 students. The figure was 35 students in July. It stayed the same at 35 students in August. In September, it rose by 10 to 45 students. It rose from 45 to 55 students in October. It stayed the same at 55 students in November. It fell from 55 to 50 students in December. The highest figure was 55 students, in October and November. The lowest figure was 35 students, in July and August.",
      "chart": {
@@ -9861,7 +9861,7 @@
     {
      "id": "nu85",
      "prompt": "Describe this fictional chart of copies of a fictional hospital information leaflet collected from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「虛構醫院簡介單張的取閱份數」的虛構練習資料，單位是 copies。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「虛構醫院簡介單張的取閱份數」的虛構練習資料，單位是 copies。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows copies of a fictional hospital information leaflet collected from July to December. The figures are fictional practice data. Overall, the figure fell by 45 copies between the first and last months. The figure was 135 copies in July. It fell from 135 to 105 copies in August. In September, it rose by 30 to 135 copies. It fell from 135 to 105 copies in October. In November, it fell by 30 to 75 copies. It rose from 75 to 90 copies in December. The highest figure was 135 copies, in July and September. The lowest figure was 75 copies, in November.",
      "chart": {
@@ -9897,7 +9897,7 @@
     {
      "id": "nu86",
      "prompt": "Describe this fictional chart of questions brought to a supervised classroom review from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學生帶到老師指導複習課的問題數」的虛構練習資料，單位是 questions。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學生帶到老師指導複習課的問題數」的虛構練習資料，單位是 questions。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows questions brought to a supervised classroom review from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 15 questions. The figure was 35 questions in July. It fell from 35 to 25 questions in August. It stayed the same at 25 questions in September. It rose from 25 to 40 questions in October. In November, it rose by 5 to 45 questions. It rose from 45 to 50 questions in December. The highest figure was 50 questions, in December. The lowest figure was 25 questions, in August and September.",
      "chart": {
@@ -9933,7 +9933,7 @@
     {
      "id": "nu87",
      "prompt": "Describe this fictional chart of bus journeys made by a student study group from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學生讀書小組搭公車的總趟數」的虛構練習資料，單位是 journeys。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學生讀書小組搭公車的總趟數」的虛構練習資料，單位是 journeys。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows bus journeys made by a student study group from July to December. The figures are fictional practice data. Overall, the figure fell by 20 journeys between the first and last months. The figure was 80 journeys in July. It rose from 80 to 100 journeys in August. In September, it fell by 10 to 90 journeys. It fell from 90 to 70 journeys in October. In November, it fell by 20 to 50 journeys. It rose from 50 to 60 journeys in December. The highest figure was 100 journeys, in August. The lowest figure was 50 journeys, in November.",
      "chart": {
@@ -9969,7 +9969,7 @@
     {
      "id": "nu88",
      "prompt": "Describe this fictional chart of visits to an English practice room at school from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學校英文練習室的使用人次」的虛構練習資料，單位是 visits。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學校英文練習室的使用人次」的虛構練習資料，單位是 visits。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows visits to an English practice room at school from July to December. The figures are fictional practice data. Overall, the first and last months had the same figure of 80 visits, but the middle months had different figures. The figure was 80 visits in July. It stayed the same at 80 visits in August. In September, it fell by 20 to 60 visits. It fell from 60 to 40 visits in October. In November, it rose by 20 to 60 visits. It rose from 60 to 80 visits in December. The highest figure was 80 visits, in July, August, and December. The lowest figure was 40 visits, in October.",
      "chart": {
@@ -10005,7 +10005,7 @@
     {
      "id": "nu89",
      "prompt": "Describe this fictional chart of completed fictional patient introduction role plays from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「完成的虛構病人自我介紹角色扮演次數」的虛構練習資料，單位是 role plays。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「完成的虛構病人自我介紹角色扮演次數」的虛構練習資料，單位是 role plays。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows completed fictional patient introduction role plays from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 5 role plays. The figure was 30 role plays in July. It rose from 30 to 40 role plays in August. In September, it rose by 10 to 50 role plays. It stayed the same at 50 role plays in October. In November, it fell by 10 to 40 role plays. It fell from 40 to 35 role plays in December. The highest figure was 50 role plays, in September and October. The lowest figure was 30 role plays, in July.",
      "chart": {
@@ -10041,7 +10041,7 @@
     {
      "id": "nu90",
      "prompt": "Describe this fictional chart of loaned nursing dictionaries at a college from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「大學護理字典的借出次數」的虛構練習資料，單位是 loans。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「大學護理字典的借出次數」的虛構練習資料，單位是 loans。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows loaned nursing dictionaries at a college from July to December. The figures are fictional practice data. Overall, the first and last months had the same figure of 40 loans, but the middle months had different figures. The figure was 40 loans in July. It stayed the same at 40 loans in August. It stayed the same at 40 loans in September. It rose from 40 to 55 loans in October. It stayed the same at 55 loans in November. It fell from 55 to 40 loans in December. The highest figure was 55 loans, in October and November. The lowest figure was 40 loans, in July, August, September, and December.",
      "chart": {
@@ -10077,7 +10077,7 @@
     {
      "id": "nu91",
      "prompt": "Describe this fictional chart of students at an introductory medical vocabulary workshop from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「醫護單字入門工作坊的學生參加人數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「醫護單字入門工作坊的學生參加人數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows students at an introductory medical vocabulary workshop from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 30 students. The figure was 40 students in July. It rose from 40 to 50 students in August. It stayed the same at 50 students in September. It rose from 50 to 60 students in October. In November, it fell by 20 to 40 students. It rose from 40 to 70 students in December. The highest figure was 70 students, in December. The lowest figure was 40 students, in July and November.",
      "chart": {
@@ -10113,7 +10113,7 @@
     {
      "id": "nu92",
      "prompt": "Describe this fictional chart of returned feedback forms after a classroom simulation from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「課堂模擬後收回的回饋表份數」的虛構練習資料，單位是 forms。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「課堂模擬後收回的回饋表份數」的虛構練習資料，單位是 forms。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows returned feedback forms after a classroom simulation from July to December. The figures are fictional practice data. Overall, the figure fell by 50 forms between the first and last months. The figure was 105 forms in July. It fell from 105 to 95 forms in August. In September, it fell by 20 to 75 forms. It stayed the same at 75 forms in October. In November, it rose by 10 to 85 forms. It fell from 85 to 55 forms in December. The highest figure was 105 forms, in July. The lowest figure was 55 forms, in December.",
      "chart": {
@@ -10149,7 +10149,7 @@
     {
      "id": "nu93",
      "prompt": "Describe this fictional chart of requests for a practice conversation with a teacher from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學生申請和老師練習會話的次數」的虛構練習資料，單位是 requests。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學生申請和老師練習會話的次數」的虛構練習資料，單位是 requests。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows requests for a practice conversation with a teacher from July to December. The figures are fictional practice data. Overall, the first and last months had the same figure of 40 requests, but the middle months had different figures. The figure was 40 requests in July. It rose from 40 to 50 requests in August. In September, it rose by 10 to 60 requests. It fell from 60 to 55 requests in October. In November, it fell by 10 to 45 requests. It fell from 45 to 40 requests in December. The highest figure was 60 requests, in September. The lowest figure was 40 requests, in July and December.",
      "chart": {
@@ -10185,7 +10185,7 @@
     {
      "id": "nu94",
      "prompt": "Describe this fictional chart of completed peer reviews of short English paragraphs from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「同學互看英文短段落的完成次數」的虛構練習資料，單位是 reviews。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「同學互看英文短段落的完成次數」的虛構練習資料，單位是 reviews。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows completed peer reviews of short English paragraphs from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 30 reviews. The figure was 20 reviews in July. It rose from 20 to 35 reviews in August. In September, it fell by 5 to 30 reviews. It rose from 30 to 45 reviews in October. In November, it fell by 5 to 40 reviews. It rose from 40 to 50 reviews in December. The highest figure was 50 reviews, in December. The lowest figure was 20 reviews, in July.",
      "chart": {
@@ -10221,7 +10221,7 @@
     {
      "id": "nu95",
      "prompt": "Describe this fictional chart of students at a school nursing career talk from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「學校護理職涯講座的學生參加人數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「學校護理職涯講座的學生參加人數」的虛構練習資料，單位是 students。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows students at a school nursing career talk from July to December. The figures are fictional practice data. Overall, the figure fell by 15 students between the first and last months. The figure was 125 students in July. It fell from 125 to 95 students in August. In September, it fell by 30 to 65 students. It rose from 65 to 80 students in October. In November, it rose by 15 to 95 students. It rose from 95 to 110 students in December. The highest figure was 125 students, in July. The lowest figure was 65 students, in September.",
      "chart": {
@@ -10257,7 +10257,7 @@
     {
      "id": "nu96",
      "prompt": "Describe this fictional chart of fictional clinic information desk enquiries from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「虛構診所服務台接受的詢問次數」的虛構練習資料，單位是 enquiries。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「虛構診所服務台接受的詢問次數」的虛構練習資料，單位是 enquiries。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows fictional clinic information desk enquiries from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 45 enquiries. The figure was 85 enquiries in July. It stayed the same at 85 enquiries in August. In September, it rose by 30 to 115 enquiries. It rose from 115 to 145 enquiries in October. It stayed the same at 145 enquiries in November. It fell from 145 to 130 enquiries in December. The highest figure was 145 enquiries, in October and November. The lowest figure was 85 enquiries, in July and August.",
      "chart": {
@@ -10293,7 +10293,7 @@
     {
      "id": "nu97",
      "prompt": "Describe this fictional chart of reusable note cards prepared by an English study group from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「英文讀書小組製作的複習卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「英文讀書小組準備的可重複使用筆記卡張數」的虛構練習資料，單位是 cards。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows reusable note cards prepared by an English study group from July to December. The figures are fictional practice data. Overall, the figure fell by 30 cards between the first and last months. The figure was 90 cards in July. It fell from 90 to 70 cards in August. In September, it rose by 20 to 90 cards. It fell from 90 to 70 cards in October. In November, it fell by 20 to 50 cards. It rose from 50 to 60 cards in December. The highest figure was 90 cards, in July and September. The lowest figure was 50 cards, in November.",
      "chart": {
@@ -10329,7 +10329,7 @@
     {
      "id": "nu98",
      "prompt": "Describe this fictional chart of practice chart descriptions submitted by one nursing class from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「一個護理班繳交的圖表描述練習份數」的虛構練習資料，單位是 descriptions。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「一個護理班繳交的圖表描述練習份數」的虛構練習資料，單位是 descriptions。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows practice chart descriptions submitted by one nursing class from July to December. The figures are fictional practice data. Overall, the final figure was above the first figure, with a total rise of 15 descriptions. The figure was 35 descriptions in July. It fell from 35 to 25 descriptions in August. It stayed the same at 25 descriptions in September. It rose from 25 to 40 descriptions in October. In November, it rose by 5 to 45 descriptions. It rose from 45 to 50 descriptions in December. The highest figure was 50 descriptions, in December. The lowest figure was 25 descriptions, in August and September.",
      "chart": {
@@ -10365,7 +10365,7 @@
     {
      "id": "nu99",
      "prompt": "Describe this fictional chart of small group meetings about an English learning plan from July to December. Group the main rises, falls, or unchanged values clearly. Compare the first and last figures and name the highest and lowest months. Use from, to, or by accurately.",
-     "zh": "這是「討論英文學習計畫的小組聚會次數」的虛構練習資料，單位是 meetings。寫至少 80 字，先看六個月份的整體變化，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
+     "zh": "這是「討論英文學習計畫的小組聚會次數」的虛構練習資料，單位是 meetings。寫至少 80 字，先看六個月份的整體變化，把連續上升、下降或持平的月份合成一段來寫，再用數字說明增加、減少或不變，指出最高與最低；from…to…寫起終點，by…寫差額，不猜原因。",
      "min": 80,
      "sample": "The chart shows small group meetings about an English learning plan from July to December. The figures are fictional practice data. Overall, the figure fell by 10 meetings between the first and last months. The figure was 45 meetings in July. It rose from 45 to 55 meetings in August. In September, it fell by 5 to 50 meetings. It fell from 50 to 40 meetings in October. In November, it fell by 10 to 30 meetings. It rose from 30 to 35 meetings in December. The highest figure was 55 meetings, in August. The lowest figure was 30 meetings, in November.",
      "chart": {
@@ -14365,7 +14365,7 @@
        }
       ]
      },
-     "sample": "The table compares the percentages of students at a fictional nursing school who used five different ways of travelling to school in 2019 and 2024.\n\nOverall, the bus and the scooter remained the two most common choices, but both became less popular. Cycling showed the most dramatic change, more than doubling over the period, and walking and travelling by car also increased slightly.\n\nIn 2019, 38% of students took the bus and 34% rode a scooter, so these two methods together accounted for 72% of all journeys. By 2024, the bus had fallen to 30% and the scooter to 28%, and their combined share had dropped to 58%.\n\nThe other three methods grew. The proportion of students who cycled rose from 8% to 17%, which made the bicycle the third most common way of getting to school. Walking increased by 2 percentage points to 14%, while the share of students travelling by car went up from 8% to 11%. As a result, the gap between the least and most popular methods became narrower."
+     "sample": "The table compares the percentages of students at a fictional nursing school who used five different ways of travelling to school in 2019 and 2024.\n\nOverall, the bus and the scooter remained the two most common choices, but both became less popular. Cycling showed the most dramatic change, more than doubling over the period, and walking and travelling by car also increased slightly.\n\nIn 2019, 38% of students took the bus and 34% rode a scooter, so 72% of students used one of these two methods. By 2024, the bus had fallen to 30% and the scooter to 28%, and the combined figure had dropped to 58% of students.\n\nThe other three methods grew. The proportion of students who cycled rose from 8% to 17%, which made the bicycle the third most common way of getting to school. Walking increased by 2 percentage points to 14%, while the share of students travelling by car went up from 8% to 11%. As a result, the gap between the least and most popular methods became narrower."
     },
     {
      "id": "t1-108",
@@ -14545,7 +14545,7 @@
        "Results sent to the doctor's computer"
       ]
      },
-     "sample": "The diagram shows the stages involved in processing a blood sample in a fictional hospital, from the moment a test is ordered until the result reaches the doctor.\n\nOverall, there are eight steps in the process. The first three take place on the ward, three more are carried out in the laboratory after the sample arrives, and the process ends when the results are sent electronically to the doctor.\n\nThe process starts when a doctor orders a blood test. A nurse then checks the patient's identity and takes the blood sample. Immediately afterwards, the tube is labelled at the bedside, so that the sample cannot be confused with another patient's. When this has been done, the sample is sent to the laboratory.\n\nOn arrival, the sample is registered and checked. It is then tested by an analyser, which produces the results. Before anything is released, laboratory staff check these results carefully. In the final stage, the results are sent to the doctor's computer, where they can be read and used to make decisions about the patient's care."
+     "sample": "The diagram shows the stages involved in processing a blood sample in a fictional hospital, from the moment a test is ordered until the result reaches the doctor.\n\nOverall, there are eight steps in the process. The first steps happen before the sample is sent to the laboratory, three more are carried out in the laboratory after it arrives, and the process ends when the results are sent electronically to the doctor.\n\nThe process starts when a doctor orders a blood test. A nurse then checks the patient's identity and takes the blood sample. Immediately afterwards, the tube is labelled at the bedside to identify the sample. When this has been done, the sample is sent to the laboratory.\n\nOn arrival, the sample is registered and checked. It is then tested by an analyser, which produces the results. Before anything is released, laboratory staff check these results carefully. In the final stage, the results are sent to the doctor's computer, where they can be read and used to make decisions about the patient's care."
     },
     {
      "id": "t1-113",
@@ -14669,7 +14669,7 @@
     {
      "id": "t1-119",
      "prompt": "The diagram shows how plastic bottles are recycled. Summarise the information by selecting and reporting the main features.",
-     "zh": "流程圖（簡化）：寶特瓶回收再製的流程。寫至少 150 字：總覽說一共幾個步驟、從收集到做成新產品，再照順序寫（多用被動語態）。",
+     "zh": "流程圖（簡化）：塑膠瓶回收再製的流程。寫至少 150 字：總覽說一共幾個步驟、從收集到做成新產品，再照順序寫（多用被動語態）。",
      "min": 150,
      "chart": {
       "kind": "process",
@@ -15240,28 +15240,28 @@
     {
      "id": "ts54",
      "prompt": "Some people prefer one agreed family contact for routine updates. Others prefer separate routine updates for several relatives. Write four paragraphs about both views and give your own opinion. Include reasons and a concrete example.",
-     "zh": "主題：固定聯絡人與多人聯絡。練習比較兩種做法：開頭交代選擇，兩個主體段各寫理由及具體例子，結尾說自己的選擇。共四段，至少150字；這是意見練習，不是現行機構規定。",
+     "zh": "主題：只由一位家屬聯絡人接收例行更新，或分別向多位親屬提供例行更新。練習比較兩種做法：開頭交代選擇，兩個主體段各寫理由及具體例子，結尾說自己的選擇。共四段，至少150字；這是意見練習，不是現行機構規定。",
      "min": 150,
      "sample": "People have different preferences about family communication. Some prefer one agreed family contact for routine updates, but others favour separate routine updates for several relatives. I think the decision should consider the purpose and the people involved.\n\nOn the one hand, an agreed contact can reduce repeated arrangements and help a family share general plans. For example, one relative coordinates visiting times and tells the others where to meet. Staff and families know whom to approach about practical matters, subject to the patient's permission and local rules.\n\nOn the other hand, family relationships differ, and one person may not be available or suitable for every conversation. Patients may have specific wishes about who receives information. A contact arrangement must not replace the patient's own voice. There also needs to be a way to change the arrangement when circumstances change.\n\nTaking both views into account, I support discussing a contact arrangement with the patient rather than imposing one. Permission, privacy and flexibility are essential."
     },
     {
      "id": "ts55",
      "prompt": "Some people think that one agreed family contact for routine updates should be the standard approach for everyone. Others think people should choose between one agreed family contact for routine updates and separate routine updates for several relatives. Write four paragraphs about a common rule and a flexible choice, and give your own opinion.",
-     "zh": "主題：固定聯絡人與多人聯絡。這題練「全部統一規定」和「保留個人選擇」的差別，不能只列出兩種工具。四段寫支持共同規則的理由、規則的限制與例子，再表明立場；至少150字。",
+     "zh": "主題：只由一位家屬聯絡人接收例行更新，或分別向多位親屬提供例行更新。這題練「全部統一規定」和「保留個人選擇」的差別，不能只列出兩種工具。四段寫支持共同規則的理由、規則的限制與例子，再表明立場；至少150字。",
      "min": 150,
      "sample": "There is a debate about whether one agreed family contact for routine updates should become the standard choice. Some people want one common approach, but others prefer more flexibility. I think a clear plan needs to respect different circumstances.\n\nOn the one hand, supporters of a common approach see useful benefits. An agreed contact can reduce repeated arrangements and help a family share general plans. For example, one relative coordinates visiting times and tells the others where to meet. Staff and families know whom to approach about practical matters, subject to the patient's permission and local rules.\n\nOn the other hand, a single rule does not fit every situation. Family relationships differ, and one person may not be available or suitable for every conversation. Patients may have specific wishes about who receives information. A contact arrangement must not replace the patient's own voice. There also needs to be a way to change the arrangement when circumstances change.\n\nIn conclusion, I support discussing a contact arrangement with the patient rather than imposing one. Permission, privacy and flexibility are essential."
     },
     {
      "id": "ts56",
      "prompt": "Some people prefer large name badges with clear student roles. Others prefer small badges with limited visible information. Write four paragraphs about both views and give your own opinion. Include reasons and a concrete example.",
-     "zh": "主題：名字清楚的名牌與簡化名牌。練習比較兩種做法：開頭交代選擇，兩個主體段各寫理由及具體例子，結尾說自己的選擇。共四段，至少150字；這是意見練習，不是現行機構規定。",
+     "zh": "主題：清楚標示學生身分的大名牌，與只顯示少量資訊的簡化名牌。練習比較兩種做法：開頭交代選擇，兩個主體段各寫理由及具體例子，結尾說自己的選擇。共四段，至少150字；這是意見練習，不是現行機構規定。",
      "min": 150,
      "sample": "People have different preferences about student name badges. Some prefer large name badges with clear student roles, but others favour small badges with limited visible information. I think the decision should consider the purpose and the people involved.\n\nOn the one hand, a clear role label helps people know whom they are speaking with. A visitor can distinguish a nursing student from a qualified staff member. For example, a student introduces themselves and points to the role on the badge, making the introduction easier to follow.\n\nOn the other hand, a badge also needs to follow the organisation's identification and safety rules. Making every detail large is not necessarily useful. Staff and students may have concerns about displaying unnecessary personal information. A clear spoken introduction still matters because some people cannot read the badge easily.\n\nTo sum up, I support a readable role label and a spoken introduction. The design should follow local requirements and limit unnecessary personal details."
     },
     {
      "id": "ts57",
      "prompt": "Some people think that large name badges with clear student roles should be the standard approach for everyone. Others think people should choose between large name badges with clear student roles and small badges with limited visible information. Write four paragraphs about a common rule and a flexible choice, and give your own opinion.",
-     "zh": "主題：名字清楚的名牌與簡化名牌。這題練「全部統一規定」和「保留個人選擇」的差別，不能只列出兩種工具。四段寫支持共同規則的理由、規則的限制與例子，再表明立場；至少150字。",
+     "zh": "主題：清楚標示學生身分的大名牌，與只顯示少量資訊的簡化名牌。這題練「全部統一規定」和「保留個人選擇」的差別，不能只列出兩種工具。四段寫支持共同規則的理由、規則的限制與例子，再表明立場；至少150字。",
      "min": 150,
      "sample": "There is a debate about whether large name badges with clear student roles should become the standard choice. Some people want one common approach, but others prefer more flexibility. I think a clear plan needs to respect different circumstances.\n\nOn the one hand, supporters of a common approach see useful benefits. A clear role label helps people know whom they are speaking with. A visitor can distinguish a nursing student from a qualified staff member. For example, a student introduces themselves and points to the role on the badge, making the introduction easier to follow.\n\nOn the other hand, a single rule does not fit every situation. A badge also needs to follow the organisation's identification and safety rules. Making every detail large is not necessarily useful. Staff and students may have concerns about displaying unnecessary personal information. A clear spoken introduction still matters because some people cannot read the badge easily.\n\nAll things considered, I support a readable role label and a spoken introduction. The design should follow local requirements and limit unnecessary personal details."
     },
@@ -15969,14 +15969,14 @@
     {
      "id": "t2-056",
      "prompt": "Some people support large name badges with clear student roles, while others favour small badges with limited visible information. Discuss both views and give your own opinion.",
-     "zh": "主題：名字清楚的名牌與簡化名牌。討論兩種看法並表達自己的意見。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
+     "zh": "主題：清楚標示學生身分的大名牌，與只顯示少量資訊的簡化名牌。討論兩種看法並表達自己的意見。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
      "min": 250,
      "sample": "People have different views about student name badges. Some support large name badges with clear student roles, while others prefer small badges with limited visible information. In my opinion, the choice should depend on the purpose and the needs of the people involved. Neither option needs to become the only acceptable approach in every situation.\n\nSupporters of the first option have several reasons for their view. A clear role label helps people know whom they are speaking with. A visitor can distinguish a nursing student from a qualified staff member. For example, a student introduces themselves and points to the role on the badge, making the introduction easier to follow.\n\nHowever, the alternative also deserves attention. A badge also needs to follow the organisation's identification and safety rules. Making every detail large is not necessarily useful. Staff and students may have concerns about displaying unnecessary personal information. A clear spoken introduction still matters because some people cannot read the badge easily.\n\nA practical response should connect these arguments with the way the service or course actually works. The hospital can ask patients, students and staff which information helps them identify roles. The badge should be easy to read without becoming crowded. Alternative ways to explain a role are also necessary. A uniform design is helpful only when the people using it understand the words and symbols.\n\nTo conclude, I support a readable role label and a spoken introduction. The design should follow local requirements and limit unnecessary personal details. Both views raise fair points, so the final arrangement should keep what works well on each side of the argument."
     },
     {
      "id": "t2-057",
      "prompt": "Some people argue that large name badges with clear student roles should completely replace simple name badges. To what extent do you agree or disagree?",
-     "zh": "主題：名字清楚的名牌與簡化名牌。同意程度題：先表明是否贊成把規定套用在所有情況，理由要支持同一立場。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
+     "zh": "主題：清楚標示學生身分的大名牌，與只顯示少量資訊的簡化名牌。同意程度題：先表明是否贊成把規定套用在所有情況，理由要支持同一立場。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
      "min": 250,
      "sample": "Some people argue that large name badges with clear student roles should completely replace simple name badges. This proposal raises questions about student name badges. I disagree with applying it as a universal rule. There are useful ideas behind the proposal, but different situations require a more flexible approach.\n\nIt is reasonable to recognise the benefits of large name badges with clear student roles. A clear role label helps people know whom they are speaking with. A visitor can distinguish a nursing student from a qualified staff member. For example, a student introduces themselves and points to the role on the badge, making the introduction easier to follow.\n\nNevertheless, a decision must also take account of the other side. A badge also needs to follow the organisation's identification and safety rules. Making every detail large is not necessarily useful. Staff and students may have concerns about displaying unnecessary personal information. A clear spoken introduction still matters because some people cannot read the badge easily.\n\nFor these reasons, I favour clear guidance with practical alternatives rather than a single requirement for everyone. The hospital can ask patients, students and staff which information helps them identify roles. The badge should be easy to read without becoming crowded. Alternative ways to explain a role are also necessary. A uniform design is helpful only when the people using it understand the words and symbols.\n\nOverall, I support a readable role label and a spoken introduction. The design should follow local requirements and limit unnecessary personal details. Making it compulsory for everyone would solve one problem but create several others. The aim should be an arrangement that works in practice for different people."
     },
@@ -16263,14 +16263,14 @@
     {
      "id": "t2-098",
      "prompt": "Consider a proposal favouring more quiet outdoor spaces on campus over more indoor teaching rooms. What are the advantages and disadvantages of this proposal?",
-     "zh": "主題：綠地與新教室。分析優點和缺點；題目沒有要求哪邊較多，不必硬選輸贏。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
+     "zh": "主題：增加校園安靜的戶外空間，或增加室內教室。分析優點和缺點；題目沒有要求哪邊較多，不必硬選輸贏。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
      "min": 250,
      "sample": "The proposal favouring more quiet outdoor spaces on campus over more indoor teaching rooms raises questions about campus environment. This approach offers practical advantages, but it also has limitations. Both sides need consideration because an arrangement that works well for one person may be less suitable for another.\n\nOne important advantage concerns the way people can carry out the activity. Outdoor spaces give students a place for informal conversation or a short break between activities. A shaded seating area can also support small non-clinical group discussions. For example, students review an English dialogue together outside before returning to the library for individual work.\n\nThere are also disadvantages that the proposal should address. Teaching rooms are necessary for scheduled classes and suitable equipment. A growing course may struggle to find space at busy times. Weather also limits the use of outdoor areas. The value of a green space needs consideration alongside the practical requirements of the learning programme.\n\nThese disadvantages do not mean that the proposal has no value, but they affect how it should be organised. The university can examine room bookings across the week and improve scheduling before removing outdoor space. Students and teachers can identify which spaces are actually useful. A plan can combine accessible indoor rooms with places for informal activity. The decision should consider long-term use, not just a single crowded day.\n\nTo conclude, I support protecting useful outdoor areas while reviewing how existing classrooms are used. New construction should answer a clear need. The approach works best when its limits are explained honestly and another reasonable option remains available to those who need it."
     },
     {
      "id": "t2-099",
      "prompt": "Institutions promote more quiet outdoor spaces on campus, but some people find this approach difficult to use or fit into their routine. What problems can this cause, and what solutions can you suggest?",
-     "zh": "主題：綠地與新教室。問題與解決題：每個方法都要對應前面提出的困難。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
+     "zh": "主題：增加校園安靜的戶外空間。問題與解決題：每個方法都要對應前面提出的困難。至少250字，提出解釋與具體例子；範文是練習示範，不代表保證取得某個雅思級分。",
      "min": 250,
      "sample": "When institutions promote more quiet outdoor spaces on campus, the change can cause practical difficulties for some people. A new approach may be useful, but people differ in their access, experience and available time. This essay considers the problems and suggests ways to make the arrangement more workable.\n\nThe main problems become clear when the proposal meets different individual circumstances. Teaching rooms are necessary for scheduled classes and suitable equipment. A growing course may struggle to find space at busy times. Weather also limits the use of outdoor areas. The value of a green space needs consideration alongside the practical requirements of the learning programme. A person who cannot use the main arrangement may then miss a useful opportunity or need extra help to take part.\n\nOne solution is to improve the design and explain the available support clearly. The university can examine room bookings across the week and improve scheduling before removing outdoor space. Students and teachers can identify which spaces are actually useful. A plan can combine accessible indoor rooms with places for informal activity. The decision should consider long-term use, not just a single crowded day.\n\nAnother solution is to retain an appropriate alternative instead of assuming the main approach suits everyone. I support protecting useful outdoor areas while reviewing how existing classrooms are used. New construction should answer a clear need. This still allows the useful features of the proposal to remain. Outdoor spaces give students a place for informal conversation or a short break between activities.\n\nIn conclusion, quiet outdoor spaces give students a place to rest and talk, but teaching rooms are still necessary and the weather limits outdoor use. Reviewing how existing rooms are booked and protecting the outdoor areas that people actually use would balance both needs."
     },
@@ -16336,8 +16336,8 @@
    "tasks": [
     {
      "id": "br43a",
-     "prompt": "Write a paragraph (about 100 words) about a time something unexpected happened to you at school, at work or on a trip. Use the past simple, the past continuous and the past perfect.",
-     "zh": "寫一段（約 100 字）：一次在學校、打工或旅行時發生的意外事件。要用到過去式、過去進行式和過去完成式。",
+     "prompt": "Write a paragraph (at least 100 words) about a time something unexpected happened to you at school, at work or on a trip. Use the past simple, the past continuous and the past perfect.",
+     "zh": "寫一段（至少 100 字）：一次在學校、打工或旅行時發生的意外事件。要用到過去式、過去進行式和過去完成式。",
      "min": 100,
      "sample": "Last winter, something unexpected happened on my way to school. I was waiting for the bus in the rain when an old man near me suddenly fell down. At first, nobody moved, because everyone was looking at their phones. I had learned basic first aid in class the week before, so I knelt next to him and asked if he was hurt. He told me that he had not eaten anything since the night before and felt dizzy. I gave him my sandwich and asked another student to call an ambulance. By the time the ambulance arrived, he was feeling better. I missed my first class that day, but I did not mind at all.",
      "unit": 48,
@@ -16345,8 +16345,8 @@
     },
     {
      "id": "br43b",
-     "prompt": "Write a paragraph (about 120 words) comparing your life now with your life when you were a child. Use \"used to\" for things that are no longer true, and the past simple for one special memory.",
-     "zh": "寫一段（約 120 字）：比較你現在和小時候的生活。已經不再這樣的習慣用 used to，再用過去式講一個特別的回憶。",
+     "prompt": "Write a paragraph (at least 120 words) comparing your life now with your life when you were a child. Use \"used to\" for things that are no longer true, and the past simple for one special memory.",
+     "zh": "寫一段（至少 120 字）：比較你現在和小時候的生活。已經不再這樣的習慣用 used to，再用過去式講一個特別的回憶。",
      "min": 120,
      "sample": "When I was a child, my life was very different from my life now. I used to live with my grandparents in a small town in Chiayi. I used to wake up early because my grandfather took me to the market every morning. I also used to be afraid of doctors and hospitals, and I cried every time I had an injection. Now I live in a busy city, I usually sleep late, and I am studying to become a nurse. One memory is still very clear. When I was eight, my grandmother was in hospital for a week. A kind nurse let me help her check my grandmother's temperature. I had never felt so useful before. Maybe that was the day I first wanted to be a nurse.",
      "unit": 48,
@@ -16354,8 +16354,8 @@
     },
     {
      "id": "br44a",
-     "prompt": "Write a paragraph (about 100 words) about your plans for next weekend. Include an arrangement you have made (present continuous), what you will be doing at a certain time (will be + -ing), and something you will have finished by Sunday night (will have + past participle).",
-     "zh": "寫一段（約 100 字）：下個週末的計畫。要有已經約好的安排（現在進行式）、某個時間你會正在做的事（will be + -ing），以及星期天晚上以前會完成的事（will have + 過去分詞）。",
+     "prompt": "Write a paragraph (at least 100 words) about your plans for next weekend. Include an arrangement you have made (present continuous), what you will be doing at a certain time (will be + -ing), and something you will have finished by Sunday night (will have + past participle).",
+     "zh": "寫一段（至少 100 字）：下個週末的計畫。要有已經約好的安排（現在進行式）、某個時間你會正在做的事（will be + -ing），以及星期天晚上以前會完成的事（will have + 過去分詞）。",
      "min": 100,
      "sample": "I have a busy weekend ahead. On Saturday morning, I'm meeting my classmates at the library, because we have a pharmacology test next week. At ten o'clock, we will be going through the chapter on antibiotics together. In the afternoon, I'm visiting my grandmother, who lives near the station. This time on Saturday evening, I will probably be helping her cook dinner. On Sunday, I'm going to sleep late and then do some shopping. By Sunday night, I will have finished my notes for the test, and I will have cleaned my room. I hope I will also have time to watch a movie.",
      "unit": 49,
@@ -16363,8 +16363,8 @@
     },
     {
      "id": "br44b",
-     "prompt": "Write a paragraph (about 120 words) about where you see yourself in five years. Use \"will be + -ing\" and \"will have + past participle\", and give reasons.",
-     "zh": "寫一段（約 120 字）：五年後的你會在哪裡、在做什麼？用 will be + -ing 和 will have + 過去分詞，並說明理由。",
+     "prompt": "Write a paragraph (at least 120 words) about where you see yourself in five years. Use \"will be + -ing\" and \"will have + past participle\", and give reasons.",
+     "zh": "寫一段（至少 120 字）：五年後的你會在哪裡、在做什麼？用 will be + -ing 和 will have + 過去分詞，並說明理由。",
      "min": 120,
      "sample": "In five years, I hope my life will look very different. By then, I will have graduated from university, and I will have passed the nursing licensing exam. I will probably be working in a large hospital in Taipei, because I want to gain experience in an intensive care unit. I will also be preparing for the IELTS test, since my dream is to work as a nurse in the United States. By the time I am twenty-six, I will have saved enough money to take the exam and apply for a visa. I know that it will not be easy at all. However, if I keep studying a little every day, I believe I will be ready when the chance comes.",
      "unit": 49,
@@ -16372,17 +16372,17 @@
     },
     {
      "id": "br45a",
-     "prompt": "Look at the clues and write a paragraph (about 100 words). Your roommate's bed hasn't been slept in, her umbrella is wet, there are two concert tickets on the table, and her phone is switched off. What must, might or can't have happened? Explain each guess with a clue.",
-     "zh": "看線索寫一段（約 100 字）：室友的床沒有睡過的痕跡、她的雨傘是濕的、桌上有兩張演唱會門票、她的手機關機。用 must／might／can't (have) 推測發生了什麼，每個推測都要說是根據哪個線索。",
+     "prompt": "Look at the clues and write a paragraph (at least 100 words). Your roommate's bed hasn't been slept in, her umbrella is wet, there are two concert tickets on the table, and her phone is switched off. What must, might or can't have happened? Explain each guess with a clue.",
+     "zh": "看線索寫一段（至少 100 字）：室友的床沒有睡過的痕跡、她的雨傘是濕的、桌上有兩張演唱會門票、她的手機關機。用 must／might／can't (have) 推測發生了什麼，每個推測都要說是根據哪個線索。",
      "min": 100,
-     "sample": "My roommate can't have stayed at home last night, because her bed hasn't been slept in. Her umbrella is wet, so she must have been outside in the rain at some point. The two concert tickets on the table are another clue. She might have planned to go to a concert with a friend, but the tickets are still here, so perhaps the concert is on another day. Her phone is switched off, so the battery might have died, or she might have turned it off herself. These clues don't tell me where she slept. She might have stayed at a friend's place, but I can't be sure, so I will send her a message and wait for her reply.",
+     "sample": "Her bed hasn't been slept in, so she can't have slept in her bed last night. She might have slept somewhere else. Her umbrella is wet, so she might have used it in the rain. The two concert tickets on the table are another clue. She might have planned to go to a concert with a friend, but the tickets are still here, so perhaps the concert is on another day. Her phone is switched off, so the battery might have died, or she might have turned it off herself. These clues don't tell me where she slept. She might have stayed at a friend's place, but I can't be sure, so I will send her a message and wait for her reply.",
      "unit": 50,
      "focus": "推測：must／might／can't be（現在）、must／might／can't have + 過去分詞（過去）"
     },
     {
      "id": "br45b",
-     "prompt": "Write a paragraph (about 120 words) about a time you had to guess what was wrong with someone, such as a friend, a family member or a patient. What clues did you notice, and what did you think must, might or can't have happened?",
-     "zh": "寫一段（約 120 字）：有一次你必須猜朋友、家人或病人怎麼了。你注意到哪些線索？你推測一定、可能、不可能發生了什麼？",
+     "prompt": "Write a paragraph (at least 120 words) about a time you had to guess what was wrong with someone, such as a friend, a family member or a patient. What clues did you notice, and what did you think must, might or can't have happened?",
+     "zh": "寫一段（至少 120 字）：有一次你必須猜朋友、家人或病人怎麼了。你注意到哪些線索？你推測一定、可能、不可能發生了什麼？",
      "min": 120,
      "sample": "Last month, my younger brother came home from school and went straight to his room without saying hello. This was strange, because he usually talks non-stop about his day. At first, I thought he must be tired, since he had a basketball game that afternoon. Then I noticed that his school bag was much lighter than usual. He might have left his books at school, or someone might have taken them. When I knocked on his door, I saw that his eyes were red. He can't have been only tired; something must have upset him. In the end, he told me that he had lost his new phone and was afraid our parents would be angry. We looked for it together and found it in his basketball shoes.",
      "unit": 50,
@@ -16390,17 +16390,17 @@
     },
     {
      "id": "br46a",
-     "prompt": "Write a paragraph (about 100 words) about a time something went wrong because of a small decision. Describe what happened, then write at least three sentences with \"If I had…, I would/wouldn't have…\".",
-     "zh": "寫一段（約 100 字）：一個小決定讓事情出錯的經驗。先說發生了什麼，再寫至少三句 If I had…, I would/wouldn't have…。",
+     "prompt": "Write a paragraph (at least 100 words) about a time something went wrong because of a small decision. Describe what happened, then write at least three sentences with \"If I had…, I would/wouldn't have…\".",
+     "zh": "寫一段（至少 100 字）：一個小決定讓事情出錯的經驗。先說發生了什麼，再寫至少三句 If I had…, I would/wouldn't have…。",
      "min": 100,
-     "sample": "Last semester, I made a small decision that caused a big problem. The night before my anatomy exam, I decided to watch just one episode of a drama. One episode became four, and I went to bed at three in the morning. The next day, I overslept and arrived at the exam twenty minutes late. If I had turned off my computer after one episode, I wouldn't have stayed up so late. If I had set two alarms, I would have woken up on time. If I had arrived earlier, I could have finished all the questions. I passed the exam, but only just. Now I never start a drama before an exam.",
+     "sample": "Last semester, I made a small decision that caused a big problem. The night before my anatomy exam, I decided to watch just one episode of a drama. One episode became four, and I went to bed at three in the morning. The next day, I overslept and arrived at the exam twenty minutes late. If I had turned off my computer after one episode, I wouldn't have stayed up so late. If I had set two alarms, I would have woken up on time. If I had arrived earlier, I would have had enough time to answer all the questions. I passed the exam, but only just. Now I never start a drama before an exam.",
      "unit": 51,
      "focus": "第三類假設：If + had + 過去分詞，would／could／might have + 過去分詞"
     },
     {
      "id": "br46b",
-     "prompt": "Write a paragraph (about 120 words) about an important event in history or in your family. How would things have been different if it hadn't happened? Use the third conditional at least three times.",
-     "zh": "寫一段（約 120 字）：歷史上或你家裡的一件重要事件。如果它當初沒有發生，事情會有什麼不同？至少用三次第三類假設。",
+     "prompt": "Write a paragraph (at least 120 words) about an important event in history or in your family. How would things have been different if it hadn't happened? Use the third conditional at least three times.",
+     "zh": "寫一段（至少 120 字）：歷史上或你家裡的一件重要事件。如果它當初沒有發生，事情會有什麼不同？至少用三次第三類假設。",
      "min": 120,
      "sample": "An important event in my family happened in 1999, when my grandparents moved from a small village in Yunlin to Taichung. My grandfather had found a job in a factory there. If they hadn't moved, my father wouldn't have gone to a good high school in the city, and he might not have become an engineer. He also met my mother in Taichung, so if my grandparents had stayed in the village, my parents would probably never have met. Of course, the move was hard for my grandmother. She missed her friends, and she often says that if she had known how lonely she would feel, she might have refused to go. Still, I am grateful that they took the risk.",
      "unit": 51,
@@ -16408,8 +16408,8 @@
     },
     {
      "id": "br47a",
-     "prompt": "Write a paragraph (about 100 words) about two things you wish were different in your life now, and why. Then write about one thing you wish you had done differently in the past.",
-     "zh": "寫一段（約 100 字）：你希望現在生活中哪兩件事不一樣、為什麼（wish + 過去式）；再寫一件你希望過去做得不一樣的事（wish + had + 過去分詞）。",
+     "prompt": "Write a paragraph (at least 100 words) about two things you wish were different in your life now, and why. Then write about one thing you wish you had done differently in the past.",
+     "zh": "寫一段（至少 100 字）：你希望現在生活中哪兩件事不一樣、為什麼（wish + 過去式）；再寫一件你希望過去做得不一樣的事（wish + had + 過去分詞）。",
      "min": 100,
      "sample": "There are two things I wish were different in my life right now. First, I wish I had more free time. Between classes, homework and my part-time job, I hardly have time to see my friends. Second, I wish my English were better, because I want to work abroad one day and I still feel nervous when I speak. I also have one regret about the past. When I was in high school, I spent most evenings playing games. I wish I had used that time to read English books or practise speaking. If only I could go back and tell my younger self to start earlier!",
      "unit": 52,
@@ -16417,8 +16417,8 @@
     },
     {
      "id": "br47b",
-     "prompt": "Write a paragraph (about 120 words) giving advice to a first-year nursing student, based on your own mistakes. Use \"should have\" / \"shouldn't have\" for your mistakes and \"should\" for your advice.",
-     "zh": "寫一段（約 120 字）：用你自己犯過的錯給大一護理系學生建議。說自己的錯用 should have／shouldn't have，給建議用 should。",
+     "prompt": "Write a paragraph (at least 120 words) giving advice to a first-year nursing student, based on your own mistakes. Use \"should have\" / \"shouldn't have\" for your mistakes and \"should\" for your advice.",
+     "zh": "寫一段（至少 120 字）：用你自己犯過的錯給大一護理系學生建議。說自己的錯用 should have／shouldn't have，給建議用 should。",
      "min": 120,
      "sample": "If I could give one piece of advice to a first-year nursing student, it would be this: take care of yourself as well as your patients. In my first year, I made a few mistakes. I shouldn't have stayed up so late before early classes, because I was always tired and couldn't concentrate. I should have joined a study group, too. I tried to learn everything alone, and when I didn't understand something, I just gave up. I also should have asked my teachers more questions instead of worrying about what others thought. So, my advice is simple. You should sleep enough, find classmates to study with, and never be afraid to ask. These small habits will make the next four years much easier.",
      "unit": 52,
@@ -16426,8 +16426,8 @@
     },
     {
      "id": "br48a",
-     "prompt": "Write a paragraph (about 100 words) introducing three people in your life. Use non-defining relative clauses with who, whose and where, and remember the commas.",
-     "zh": "寫一段（約 100 字）：介紹你生活中的三個人。用加逗號的 who、whose、where 補充說明。",
+     "prompt": "Write a paragraph (at least 100 words) introducing three people in your life. Use non-defining relative clauses with who, whose and where, and remember the commas.",
+     "zh": "寫一段（至少 100 字）：介紹你生活中的三個人。用加逗號的 who、whose、where 補充說明。",
      "min": 100,
      "sample": "I would like to introduce three important people in my life. The first is my mother, who works as an accountant in Kaohsiung. She is the most patient person I know. The second is my best friend, Jenny, whose family runs a small noodle shop near our old school. We have been friends since we were seven, and I still visit the shop every summer. The third is my high school biology teacher, Mr. Chen, who made me interested in the human body. He now teaches in Pingtung, where he grew up. Without these three people, I would not be studying nursing today.",
      "unit": 53,
@@ -16435,8 +16435,8 @@
     },
     {
      "id": "br48b",
-     "prompt": "Write a paragraph (about 120 words) describing a place you know well, such as your school, your hometown or a hospital. Use at least four non-defining relative clauses with who, which, whose or where, and remember the commas.",
-     "zh": "寫一段（約 120 字）：介紹一個你很熟的地方（學校、家鄉或醫院）。至少用四個加逗號的 who／which／whose／where 補充說明。",
+     "prompt": "Write a paragraph (at least 120 words) describing a place you know well, such as your school, your hometown or a hospital. Use at least four non-defining relative clauses with who, which, whose or where, and remember the commas.",
+     "zh": "寫一段（至少 120 字）：介紹一個你很熟的地方（學校、家鄉或醫院）。至少用四個加逗號的 who／which／whose／where 補充說明。",
      "min": 120,
      "sample": "I would like to describe my nursing school, which is on a hill just outside Taichung. The main building, which was built in the 1970s, is old but full of character. On the first floor is the skills lab, where we practise giving injections on plastic arms. Our favourite teacher, Ms. Wang, who worked in an intensive care unit for fifteen years, teaches most of our lab classes. Next to the lab is the library, whose big windows look out over the city. In the evenings, many students study there until it closes at ten. Behind the school there is a small night market, where we often eat after class. I will miss this place when I graduate, which will be in two years.",
      "unit": 53,
@@ -16969,7 +16969,7 @@
      "prompt": "Write about your plan for a course project submission. Include an arranged activity with the present continuous, what will be happening at two specific times, and what will have been completed by a deadline. Explain one reason for the plan.",
      "zh": "單元49加練：課程專題繳交。已約好的活動用現在進行式；兩個未來時間點正在做的事用 will be＋-ing；期限前完成的事用 will have＋過去分詞。再說一個安排理由，至少120字。",
      "min": 120,
-     "sample": "Our group is submitting a course project next Monday. We have agreed on the main file and assigned the final checks. At three o'clock on Sunday afternoon, I will be reading the introduction and checking whether it matches the assignment question. At five o'clock, my partner will be checking the source list. By Sunday evening, we will have corrected the agreed changes and saved the final version. We are meeting online for a short confirmation before the deadline. By Monday morning, the designated group member will have submitted the file through the official course page. Everyone will check the confirmation afterwards. We are leaving time for a technical problem instead of planning to upload at the final minute, and we will contact the teacher through the normal process if needed.",
+     "sample": "Our group is submitting a course project next Monday. We have agreed on the main file and assigned the final checks. At three o'clock on Sunday afternoon, I will be reading the introduction and checking whether it matches the assignment question. At five o'clock, my partner will be checking the source list. By Sunday evening, we will have made the agreed changes and saved the final version. We are meeting online for a short confirmation before the deadline. By Monday morning, the designated group member will have submitted the file through the official course page. Everyone will check the confirmation afterwards. We are leaving time for a technical problem instead of planning to upload at the final minute, and we will contact the teacher through the normal process if needed.",
      "unit": 49,
      "focus": "未來的說法：已經約好的安排（現在進行式）、will be + -ing、will have + 過去分詞"
     },

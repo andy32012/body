@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import curriculum from '../src/data/curriculum.json' with { type: 'json' }
-import { checkDrill, drillAnswer, drillSummary, drillsForDay, grammarFor, grammarUnits, readGrammar, saveDrill } from '../src/lib/grammar.ts'
+import { checkDrill, drillAnswer, drillSummary, drillsForDay, grammarFor, grammarUnits, readGrammar, saveDrill, type Drill } from '../src/lib/grammar.ts'
 import { matchesReference } from '../src/lib/evidence.ts'
 
 const hasChinese = (s: string) => /[一-鿿]/.test(s)
@@ -122,4 +122,29 @@ test('A1–A2 補充：六個單元有補充講解和小練習，每題只有一
       if (d.k === 'fix') assert.equal(checkDrill(d, d.q), false, unit + ' ' + d.q + ' 原句不算對')
     }
   }
+})
+
+// Report S06: 完整文法 7-10 第 3 題 accepted "The room was small, however it was very comfortable." — a comma splice the
+// same section teaches against (a linking adverb between two sentences needs a full stop or a semicolon).
+test('改錯題：however 這類連接副詞前面用逗號硬接兩句不算對；句號、分號都算對', async () => {
+  const { readFileSync } = await import('node:fs')
+  const ch08 = JSON.parse(readFileSync(new URL('../src/data/grammar-book/ch08.json', import.meta.url), 'utf8')) as Record<string, { drills: Drill[] }>
+  const d = ch08['8-10'].drills[2]
+  assert.equal(checkDrill(d, 'The room was small. However, it was very comfortable.'), true)
+  assert.equal(checkDrill(d, 'The room was small; however, it was very comfortable.'), true)
+  assert.equal(checkDrill(d, 'the room was small.  however it was very comfortable'), true, '大小寫、however 後面的逗號照舊寬容')
+  assert.equal(checkDrill(d, 'The room was small, however it was very comfortable.'), false, '逗號硬接')
+  assert.equal(checkDrill(d, 'The room was small, however, it was very comfortable.'), false)
+  assert.equal(checkDrill(d, 'The room was small however it was very comfortable.'), false, '什麼都沒有')
+  // Other punctuation keeps its leeway: a reference with however inside one sentence is unaffected.
+  const inside: Drill = { k: 'fix', q: 'The room, therefore, was small.', accept: ['The room, however, was small.'], why: '' }
+  assert.equal(checkDrill(inside, 'The room however was small.'), true)
+})
+
+// Report D219: "He should've taken the medicine." was judged wrong against "He should have taken the medicine."
+test("should've、could've、would've、must've、might've 跟完整寫法一樣算對（直引號、彎引號都可以）", () => {
+  assert.equal(matchesReference("He should've taken the medicine.", ['He should have taken the medicine.']), true)
+  assert.equal(matchesReference('You should’ve washed your hands first.', ['You should have washed your hands first.']), true)
+  assert.equal(matchesReference("She must've left.", ['She must have left.']), true)
+  assert.equal(matchesReference("We could've booked earlier.", ['We could have booked earlier.']), true)
 })

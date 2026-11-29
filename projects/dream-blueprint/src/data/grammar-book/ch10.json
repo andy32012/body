@@ -354,7 +354,7 @@
    },
    {
     "t": "until 和 by",
-    "p": "until 是動作「一直持續到」：Wait here until 5.；by 是「最晚在……之前完成」：Finish it by 5.",
+    "p": "until 是動作「一直持續到」：Wait here until 5.；by 是「最晚在那個時間（含）完成」：Finish it by 5.（五點以前或五點整都可以）",
     "ex": [
      {
       "en": "Please wait here until five.",
@@ -362,7 +362,7 @@
      },
      {
       "en": "Please hand in your report by Friday.",
-      "zh": "請在星期五前交報告。"
+      "zh": "請最晚在星期五交報告。"
      }
     ]
    }
@@ -397,7 +397,7 @@
     ],
     [
      "by",
-     "最晚在……之前",
+     "最晚到……（含那一刻）",
      "finish by 5"
     ]
    ]
@@ -419,7 +419,7 @@
      "since"
     ],
     "answer": 0,
-    "why": "最晚星期五前交，用 by。"
+    "why": "最晚星期五（星期五當天也可以）交，用 by。"
    },
    {
     "k": "choose",
@@ -999,10 +999,10 @@
     "options": [
      "to",
      "of",
-     "for"
+     "at"
     ],
     "answer": 0,
-    "why": "answer to。"
+    "why": "answer to the question 是固定搭配。"
    },
    {
     "k": "fill",
@@ -1130,10 +1130,10 @@
     "options": [
      "from",
      "of",
-     "with"
+     "at"
     ],
     "answer": 0,
-    "why": "suffer from。"
+    "why": "suffer from（受……之苦）是最常用的搭配。"
    },
    {
     "k": "choose",
