@@ -17,7 +17,7 @@
    },
    {
     "t": "拼字要注意的變化",
-    "p": "-y 改 -ily（happy → happily、easy → easily）；-le 去 e 加 y（gentle → gently、simple → simply）；-ic 加 -ally（basic → basically）；-ll 只加 y（full → fully）。",
+    "p": "常見的規律：子音＋y 改 -ily（happy → happily、easy → easily）；子音＋le 去 e 加 y（gentle → gently、simple → simply）；-ic 多半加 -ally（basic → basically）；-ll 只加 y（full → fully）。也有例外，要查字典：shy → shyly、public → publicly。",
     "ex": [
      {
       "en": "She smiled happily.",
@@ -290,8 +290,8 @@
     ]
    },
    {
-    "t": "Here／There 開頭",
-    "p": "名詞時動詞放前面：Here comes the bus.；代名詞時不倒裝：Here it is.",
+    "t": "用 Here／There 指出人或東西出現了",
+    "p": "用 Here／There 開頭提醒對方「來了、在這裡」時，主詞是名詞就把動詞放前面：Here comes the bus.；主詞是代名詞時不倒裝：Here it is. 只是說「在這裡」這個地點時用一般語序：Here, the rules are different.",
     "ex": [
      {
       "en": "Here comes the bus.",
@@ -321,7 +321,7 @@
      "in abroad"
     ],
     "answer": 0,
-    "why": "abroad 是副詞，前面不加介系詞。"
+    "why": "abroad 本身就是「在國外、去國外」，所以 study abroad、go abroad 不加 in 或 to。（說「從國外」才用 from abroad。）"
    },
    {
     "k": "choose",
@@ -597,7 +597,7 @@
   "points": [
    {
     "t": "把重點放在某個字上",
-    "p": "only、even、also、just、especially、mainly 讓注意力集中在旁邊的字。位置不同，意思就不同：Only I saw him.（只有我看到）／I only saw him.（我只是看到，沒說話）",
+    "p": "only、even、also、just、especially、mainly 讓注意力集中在某個字上，通常是它旁邊的字。位置不同，意思就不同：Only I saw him.（只有我看到）／I only saw him.（我只是看到，沒說話；口語加重 him 時也可以是「我只看到他」）。要寫得清楚，就把 only 直接放在要強調的字前面：I saw only him.",
     "ex": [
      {
       "en": "Only I saw him.",
@@ -697,7 +697,7 @@
    },
    {
     "t": "評論整件事",
-    "p": "fortunately、unfortunately、luckily、surprisingly、honestly 放句首加逗號，說你對整件事的看法。",
+    "p": "fortunately、unfortunately、luckily、surprisingly、honestly 最常放句首加逗號，說你對整件事的看法；也可以放在句子中間：The shop was unfortunately closed.",
     "ex": [
      {
       "en": "Fortunately, nobody was hurt.",
@@ -754,7 +754,7 @@
   "points": [
    {
     "t": "連接兩句話的意思",
-    "p": "however（但是）、therefore（因此）、moreover／besides（而且）、otherwise（否則）、instead（反而）。它們是副詞，不是連接詞，兩句之間要用句號或分號。",
+    "p": "however（但是）、therefore（因此）、moreover／besides（而且）、otherwise（否則）、instead（改成、取而代之；有時譯成「反而」）。它們是副詞，不是連接詞，兩句之間要用句號或分號。",
     "ex": [
      {
       "en": "It was raining. However, we went out.",
@@ -1290,7 +1290,7 @@
   "points": [
    {
     "t": "位置一換，意思就換",
-    "p": "副詞修飾旁邊的字：I failed almost every test.（幾乎每次考試都沒及格）／I almost failed the test.（差一點不及格，其實過了）。",
+    "p": "副詞通常修飾旁邊的字：I failed almost every test.（幾乎每次考試都沒及格）／I almost failed the test.（差一點不及格，其實過了）。",
     "ex": [
      {
       "en": "I failed almost every test.",
@@ -1392,7 +1392,7 @@
    },
    {
     "t": "有些名詞片語直接當副詞",
-    "p": "last week、this morning、next month、every day、two hours 前面不加介系詞：I saw her last week.（不說 in last week）",
+    "p": "last week、this morning、next month、every day、two hours 直接說事情發生的時間時，前面不加 at／on／in：I saw her last week.（不說 in last week）since、until、by 這些字有自己的意思，還是可以接：I have been here since last Monday.",
     "ex": [
      {
       "en": "I saw her last week.",
@@ -1433,7 +1433,7 @@
      "in last Monday"
     ],
     "answer": 0,
-    "why": "last 開頭的時間前面不加介系詞。"
+    "why": "last Monday 直接說開會的時間，前面不加 on 或 in。"
    },
    {
     "k": "fix",

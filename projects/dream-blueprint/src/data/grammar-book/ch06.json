@@ -3,7 +3,7 @@
   "points": [
    {
     "t": "主格當主詞，受格當受詞",
-    "p": "主格：I、you、he、she、it、we、they，放在動詞前面當主詞。受格：me、you、him、her、it、us、them，放在動詞或介系詞後面。",
+    "p": "主格：I、you、he、she、it、we、they，當主詞用（一般的肯定句裡在動詞前面；問句裡會在 be 或助動詞後面：Are they your classmates?）。受格：me、you、him、her、it、us、them，當動詞或介系詞的受詞用。",
     "ex": [
      {
       "en": "She helped me.",
@@ -525,7 +525,7 @@
   "points": [
    {
     "t": "some-、any-、no-、every- 加 one／body／thing",
-    "p": "someone（某人）、anything（任何事）、nobody（沒有人）、everything（所有事）。和 some／any 一樣，肯定句用 some-，否定和問句用 any-。",
+    "p": "someone（某人）、anything（任何事）、nobody（沒有人）、everything（所有事）。和 some／any 一樣：肯定句常用 some-；要說「一個也沒有」的否定句和一般的問句常用 any-。請人吃喝、預期對方會說好的問句也用 some-（Can I get you something to drink?）；any- 在肯定句是「任何一個都可以」（Anyone can ask.）。",
     "ex": [
      {
       "en": "Someone is at the door.",
@@ -569,7 +569,7 @@
      "no one"
     ],
     "answer": 1,
-    "why": "否定句用 anyone。"
+    "why": "要說「一個人也沒看到」，否定句用 anyone。"
    },
    {
     "k": "choose",
@@ -640,7 +640,7 @@
      "Whose"
     ],
     "answer": 0,
-    "why": "問地方（東西）用 what。"
+    "why": "問的是首都「叫什麼名字」（是哪一個城市），用 what；問東京「在哪裡」才用 where。"
    },
    {
     "k": "choose",
@@ -681,7 +681,7 @@
    },
    {
     "t": "who 指人，which 指東西，that 兩種都可以",
-    "p": "the patient who fell、the medicine which (that) he takes。詳細用法在第 26 章〈關係子句與形容詞子句〉。",
+    "p": "the patient who fell、the medicine which (that) he takes。這裡的 that 用在指出「是哪一個」、沒有逗號的子句；用逗號隔開的補充說明不能用 that（My nurse, who helped my mother, retired.）。詳細用法在第 26 章〈關係子句與形容詞子句〉。",
     "ex": [
      {
       "en": "The patient who fell is now in bed.",
@@ -1019,7 +1019,7 @@
     "accept": [
      "If anyone calls, tell them I'm busy."
     ],
-    "why": "指人不能用 it，用 them。"
+    "why": "anyone 指的是某一個人，受詞用 them（不知道性別的單一個人用 they／them）。"
    }
   ]
  },
@@ -1027,7 +1027,7 @@
   "points": [
    {
     "t": "代名詞要跟它代替的名詞一致",
-    "p": "單數配單數、複數配複數、人配人：The nurses finished their work.／The hospital opened its new wing.",
+    "p": "單數配單數、複數配複數、人配人：The nurses finished their work.／The hospital opened its new wing. 不指定性別的單一個人可以用 they／them／their（上一節）：Each nurse must wash their hands.",
     "ex": [
      {
       "en": "The nurses finished their work.",
@@ -1071,7 +1071,7 @@
      "their"
     ],
     "answer": 1,
-    "why": "dog 單數，「牠的」用 its。"
+    "why": "這裡用 it 來稱這隻狗，「牠的」是 its（its 沒有撇號；知道是公的或母的時也會說 his／her）。"
    },
    {
     "k": "choose",

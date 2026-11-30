@@ -74,7 +74,7 @@
   "points": [
    {
     "t": "述語是主詞以外的部分",
-    "p": "一個句子可以分成「主詞」和「述語」兩半。述語從動詞開始，說主詞做什麼或是什麼：My mother｜works at a clinic.",
+    "p": "一個句子可以分成「主詞」和「述語」兩半。述語是主詞以外、以動詞為核心的那一半，說主詞做什麼或是什麼：My mother｜works at a clinic. 動詞前面的副詞也算在述語裡：My mother｜often works at a clinic.",
     "ex": [
      {
       "en": "My mother works at a clinic.",
@@ -144,8 +144,8 @@
  "2-3": {
   "points": [
    {
-    "t": "直接受詞：動作直接作用的東西",
-    "p": "I bought a cake. 買的東西是 a cake，它是直接受詞。問「動詞＋什麼？」就找得到。",
+    "t": "直接受詞：動作直接作用的人或東西",
+    "p": "I bought a cake. 買的東西是 a cake，它是直接受詞。問「動詞＋誰或什麼？」就找得到；直接受詞也可以是人：The doctor called me.",
     "ex": [
      {
       "en": "I bought a cake.",
@@ -419,7 +419,7 @@
      "（不加）"
     ],
     "answer": 0,
-    "why": "arrive 接比較小的地點用 at。"
+    "why": "把機場看成旅程中的一個點，用 arrive at；抵達一個國家或城市這樣的區域用 arrive in（arrive in Taiwan）。"
    },
    {
     "k": "fix",
@@ -427,7 +427,7 @@
     "accept": [
      "I went home at eight."
     ],
-    "why": "home 本身就有「回家」的意思，前面不加 to。"
+    "why": "這裡的 home 是「到家」的方向副詞，直接接在 went 後面，不加 to。（home 當名詞、前面有 his 這類字時才用 to：I went to his home.）"
    }
   ]
  },
@@ -721,7 +721,7 @@
   "points": [
    {
     "t": "SVA：動詞需要地點等說明",
-    "p": "be、live、stay 這類動詞常需要後面說地點或時間才完整：She lives in Taichung.／The meeting is at ten. 這個地點、時間是必要成分。",
+    "p": "be、live、stay 這類動詞常接地點或時間，句子才完整：The meeting is at ten.／She lives in Taichung. 這個地點、時間是句子需要的成分。（live 也可以接別的說明，例如 My grandmother lives alone.）",
     "ex": [
      {
       "en": "She lives in Taichung.",
@@ -735,7 +735,7 @@
    },
    {
     "t": "SVOA：受詞後面需要地點",
-    "p": "put、place、keep 後面接受詞，再接地點：Put the medicine in the fridge. 少了地點句子就不完整。",
+    "p": "put、place 後面接受詞，再接地點：Put the medicine in the fridge. 少了地點句子就不完整。keep 說「放在哪裡保管」時也是這種句型（Keep the receipt in your bag.）；只說「留著」就不用地點（Keep the receipt.）。",
     "ex": [
      {
       "en": "Put the medicine in the fridge.",
@@ -750,9 +750,9 @@
   ],
   "mistakes": [
    {
-    "bad": "My grandmother lives.",
-    "good": "My grandmother lives in Tainan.",
-    "why": "live 表示「住」時，要說住在哪裡。"
+    "bad": "The meeting is.",
+    "good": "The meeting is at ten.",
+    "why": "要說會議在什麼時候，be 動詞後面要有時間：at ten。"
    }
   ],
   "drills": [
@@ -881,7 +881,7 @@
    },
    {
     "t": "虛主詞 it：天氣、時間、距離",
-    "p": "英文句子一定要有主詞，說天氣、時間、距離時用 it 當主詞，沒有實際意思：It is raining.／It's ten o'clock.",
+    "p": "英文的陳述句要有主詞，說天氣、時間、距離時用 it 當主詞，沒有實際意思：It is raining.／It's ten o'clock.（祈使句不把主詞 you 說出來，是另一回事：Please close the door.）",
     "ex": [
      {
       "en": "It is raining outside.",
@@ -1014,7 +1014,7 @@
   "points": [
    {
     "t": "陳述句和疑問句",
-    "p": "陳述句說事情（She is a nurse.）。疑問句問問題，把 be 動詞或助動詞放到主詞前面（Is she a nurse?），或用 what、where 開頭（Where does she work?）。",
+    "p": "陳述句說事情（She is a nurse.）。疑問句問問題，把 be 動詞或助動詞放到主詞前面（Is she a nurse?），或用 what、where 開頭（Where does she work?／Where did she work?）。疑問詞本身是主詞時，後面直接接動詞：Who works here?",
     "ex": [
      {
       "en": "She is a nurse.",
@@ -1028,7 +1028,7 @@
    },
    {
     "t": "祈使句和感嘆句",
-    "p": "祈使句叫人做事，用原形動詞開頭、通常沒有主詞（Sit down, please.）。感嘆句表達強烈情緒，用 What 或 How 開頭（What a cute baby!／How tall he is!）。",
+    "p": "祈使句叫人做事，用原形動詞、通常不把主詞說出來（Sit down, please.／Please sit down.）；否定用 Don't（Don't close the door.）。感嘆句表達強烈情緒，用 What 或 How 開頭（What a cute baby!／How tall he is!）。",
     "ex": [
      {
       "en": "Sit down, please.",
@@ -1045,7 +1045,7 @@
    {
     "bad": "Where she works?",
     "good": "Where does she work?",
-    "why": "一般動詞的疑問句要加 does，動詞回到原形。"
+    "why": "主詞是 she、時間是現在，一般動詞的疑問句加 does（其他主詞用 do，過去用 did），動詞回到原形。"
    }
   ],
   "drills": [
@@ -1058,7 +1058,7 @@
      "感嘆句"
     ],
     "answer": 1,
-    "why": "原形動詞開頭叫人做事，是祈使句。"
+    "why": "用原形動詞 close 請人做事，是祈使句；please 可以放在前面。"
    },
    {
     "k": "choose",
@@ -1077,7 +1077,7 @@
     "accept": [
      "What time is it?"
     ],
-    "why": "疑問句要把 be 動詞放在主詞前面：is it。"
+    "why": "這是直接問句：疑問詞 What time 後面先接 is，再接主詞 it。"
    }
   ]
  },

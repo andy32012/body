@@ -200,7 +200,7 @@
      "happiness"
     ],
     "answer": 1,
-    "why": "look 後面接形容詞。"
+    "why": "look 在這裡是「看起來」，後面接形容詞 happy 描述主詞。（look 當「看」的動作時才用副詞：She looked closely at the photo.）"
    },
    {
     "k": "fix",
@@ -493,7 +493,7 @@
    },
    {
     "t": "不可分級：本身就是極端或二選一",
-    "p": "exhausted（累壞了）、freezing、perfect、dead 不能加 very；要加強用 absolutely、completely：absolutely exhausted。",
+    "p": "exhausted（累壞了）、freezing、perfect、dead 這類字通常不加 very；要加強常用 absolutely、completely：absolutely exhausted、absolutely perfect、completely dead。直接說 perfect 也可以。",
     "ex": [
      {
       "en": "After the night shift, I was absolutely exhausted.",
@@ -543,7 +543,7 @@
      "Your answer is absolutely perfect.",
      "Your answer is perfect."
     ],
-    "why": "perfect 不能加 very，可以用 absolutely，或直接說 perfect。"
+    "why": "perfect 通常不加 very，可以用 absolutely，或直接說 perfect。"
    }
   ]
  },
@@ -941,7 +941,7 @@
   "drills": [
    {
     "k": "choose",
-    "q": "He did ___ on the test.",
+    "q": "He did ___ on the test.（標準的書面寫法）",
     "options": [
      "good",
      "well",
@@ -964,10 +964,11 @@
    {
     "k": "fix",
     "q": "The nurse answered the question quick.",
+    "instruction": "這句有一個地方錯了：改成標準的書面寫法。",
     "accept": [
      "The nurse answered the question quickly."
     ],
-    "why": "描述動作 answered，用副詞 quickly。"
+    "why": "描述動作 answered，標準的書面寫法用副詞 quickly。（口語有時會聽到 Come quick!）"
    }
   ]
  }

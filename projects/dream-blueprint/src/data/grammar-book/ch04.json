@@ -176,7 +176,7 @@
    {
     "bad": "Where is a bathroom in this hospital?",
     "good": "Where is the bathroom in this hospital?",
-    "why": "問的是這間醫院裡的那間廁所，用 the 比較自然。"
+    "why": "這裡要找的是剛才說的那一間（或這層樓大家都知道的那一間）廁所，用 the。如果是問「附近有沒有任何一間」，可以說 Is there a bathroom near here?"
    }
   ],
   "drills": [
@@ -532,7 +532,7 @@
   "points": [
    {
     "t": "職業和身分用 a／an",
-    "p": "說一個人是做什麼的、是什麼身分，要加 a／an：She is a nurse.／He is an engineer.（中文說「她是護理師」不需要「一位」，英文要）",
+    "p": "說一個人是哪一種職業或身分（用可數單數名詞），要加 a／an，看下一個字開頭的發音選：She is a nurse.／He is an engineer.（中文說「她是護理師」不需要「一位」，英文要）指特定的那一位就用 the：She is the nurse on duty.",
     "ex": [
      {
       "en": "She is a nurse.",
@@ -563,7 +563,7 @@
    {
     "bad": "I want to be nurse.",
     "good": "I want to be a nurse.",
-    "why": "職業前面要加 a。"
+    "why": "說某人是哪一種職業，可數單數名詞前面要加 a（或 an）。"
    }
   ],
   "drills": [
@@ -576,7 +576,7 @@
      "（不加）"
     ],
     "answer": 0,
-    "why": "職業前面加 a。"
+    "why": "說某人是哪一種職業，可數單數名詞前面加 a。"
    },
    {
     "k": "choose",
@@ -595,7 +595,7 @@
     "accept": [
      "My brother is a pharmacist."
     ],
-    "why": "職業前面要加 a。"
+    "why": "說某人是哪一種職業，可數單數名詞前面要加 a（或 an）。"
    }
   ]
  },
@@ -617,7 +617,7 @@
    },
    {
     "t": "不加 the 的地名",
-    "p": "大部分國家、城市、洲、單一座山、湖：Japan、Taipei、Asia、Mount Fuji、Sun Moon Lake。",
+    "p": "大部分國家、城市、洲、「Mount＋名字」的山、湖：Japan、Taipei、Asia、Mount Fuji、Sun Moon Lake。（少數單一座山的名字習慣加 the，例如 the Matterhorn。）",
     "ex": [
      {
       "en": "Mount Fuji is in Japan.",
@@ -666,7 +666,7 @@
     "accept": [
      "He climbed Mount Everest."
     ],
-    "why": "單一座山名不加 the。"
+    "why": "Mount Everest 這種「Mount＋名字」的山名不加 the。"
    }
   ]
  },
@@ -674,7 +674,7 @@
   "points": [
    {
     "t": "機構：去做它本來的事不加 the",
-    "p": "go to school（上學）、go to church、go to bed、go to work。美式英文說病人住院是 in the hospital（英式 in hospital）。只是去那個地方（例如去探病）要加 the：I went to the school to see the teacher.",
+    "p": "go to school（上學）、go to church、go to bed、go to work。美式英文說病人住院是 in the hospital（英式 in hospital）。只是去那個地方（例如去找人）就照一般名詞的規則：雙方都知道是哪一間用 the（I went to the school to see the teacher.），第一次提到、對方不知道是哪一間用 a（I went to a school to interview a teacher.）。",
     "ex": [
      {
       "en": "My grandfather is in the hospital.",
@@ -688,7 +688,7 @@
    },
    {
     "t": "三餐和交通",
-    "p": "三餐不加冠詞：have breakfast、after dinner（但加了形容詞要用 a：a big breakfast）。交通用 by：by bus、by car、by train；走路是 on foot。",
+    "p": "說平常的三餐不加冠詞：have breakfast、after dinner；說某一餐怎麼樣時加 a（a big breakfast）；指雙方都知道的那一餐用 the（The breakfast we ordered was great.）。交通用 by：by bus、by car、by train；走路是 on foot。",
     "ex": [
      {
       "en": "We had dinner at six.",
@@ -711,14 +711,14 @@
   "drills": [
    {
     "k": "choose",
-    "q": "What time do you have ___ lunch?",
+    "q": "What time do you have ___ lunch?（問平常吃午餐的時間）",
     "options": [
      "a",
      "the",
      "（不加）"
     ],
     "answer": 2,
-    "why": "三餐不加冠詞。"
+    "why": "說平常吃的午餐，不加冠詞。"
    },
    {
     "k": "choose",
@@ -745,7 +745,7 @@
   "points": [
    {
     "t": "最高級和序數加 the",
-    "p": "the best、the tallest、the first、the second、the last：只有一個，所以用 the。",
+    "p": "the best、the tallest、the first、the second、the last：在說好的範圍裡指的就是那一個，所以用 the（the biggest hospital in the city）。前面有 my 這類字就不再加 the（my first day）；說「另一個、又一次」時序數也會配 a（a second opinion）。",
     "ex": [
      {
       "en": "She is the best nurse on our team.",
@@ -789,7 +789,7 @@
      "（不加）"
     ],
     "answer": 1,
-    "why": "最高級加 the。"
+    "why": "在 in the city 這個範圍裡最大的就是那一間，最高級加 the。"
    },
    {
     "k": "choose",

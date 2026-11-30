@@ -3,7 +3,7 @@
   "points": [
    {
     "t": "限定詞放在名詞前面，說「哪一個、多少、誰的」",
-    "p": "冠詞（a、the）、指示（this、that）、所有（my、her）、數量（some、many、every）、數字（two）都是限定詞。可數單數名詞前面一定要有一個。",
+    "p": "冠詞（a、the）、指示（this、that）、所有（my、her）、數量（some、many、every）、數字（two）都是限定詞。一般的可數單數名詞當主詞或受詞時，前面要有一個限定詞（少數固定說法例外：go to bed、be at school）。",
     "ex": [
      {
       "en": "My sister has two cats.",
@@ -138,7 +138,7 @@
      "Those shoes are too small.",
      "That shoe is too small."
     ],
-    "why": "those 後面接複數名詞 shoes。"
+    "why": "those 後面接複數名詞 shoes（Those shoes are…）；也可以整句改成單數：That shoe is too small."
    }
   ]
  },
@@ -320,7 +320,7 @@
    {
     "bad": "I don't have some money.",
     "good": "I don't have any money.",
-    "why": "否定句用 any。"
+    "why": "要說「一個也沒有、一點也沒有」，否定句用 any。（只否定其中一部分時仍然用 some：I don't eat some kinds of fish.）"
    }
   ],
   "drills": [
@@ -349,10 +349,11 @@
    {
     "k": "fix",
     "q": "There aren't some chairs in the room.",
+    "instruction": "這句有一個地方錯了：要說的是「房間裡一張椅子也沒有」。",
     "accept": [
      "There aren't any chairs in the room."
     ],
-    "why": "否定句用 any。"
+    "why": "要說「一個也沒有、一點也沒有」，否定句用 any。（只否定其中一部分時仍然用 some：I don't eat some kinds of fish.）"
    }
   ]
  },
@@ -430,8 +431,8 @@
  "5-7": {
   "points": [
    {
-    "t": "a few／a little：有一些（正面）",
-    "p": "a few＋可數複數、a little＋不可數，表示「有一些，夠用」：I have a few friends here.／I speak a little English.",
+    "t": "a few／a little：有幾個、有一點",
+    "p": "a few＋可數複數、a little＋不可數，表示「有幾個、有一點」（夠不夠要看情況：We have a little milk, but not enough for everyone.）：I have a few friends here.／I speak a little English.",
     "ex": [
      {
       "en": "I have a few friends in Taipei.",
@@ -788,7 +789,7 @@
   "points": [
    {
     "t": "most：大部分",
-    "p": "說一般的人事物：most people（不加 the）；說特定的那群：most of the people、most of my friends。",
+    "p": "most 可以直接接名詞：most people、most students in my class。用 most of 時，後面要接有 the／my 這類字的名詞或代名詞：most of the people、most of my friends、most of them。",
     "ex": [
      {
       "en": "Most people like music.",
@@ -802,7 +803,7 @@
    },
    {
     "t": "several 和 enough",
-    "p": "several＋複數（幾個，比 a few 多一點）。enough 放在名詞前面（enough time），但放在形容詞或副詞後面（old enough、fast enough）。",
+    "p": "several＋複數（好幾個）。enough 放在名詞前面（enough time），但放在形容詞或副詞後面（old enough、fast enough）。",
     "ex": [
      {
       "en": "I called you several times.",
@@ -859,7 +860,7 @@
   "points": [
    {
     "t": "another 和 other",
-    "p": "another＋單數（另一個、再一個）：another cup。other＋複數或不可數（其他的）：other people、other ideas。",
+    "p": "another＋單數（另一個、再一個）：another cup。other 單獨放在名詞前時接複數或不可數（其他的）：other people、other ideas；前面有 the、my 這類字時也可以接單數：the other shirt、my other shirt。",
     "ex": [
      {
       "en": "Can I have another cup of tea?",
@@ -929,8 +930,8 @@
  "5-14": {
   "points": [
    {
-    "t": "一般的：不加 of",
-    "p": "some people、many students、all children：說一般的、不特定的。",
+    "t": "直接接名詞：不加 of",
+    "p": "some people、many students、all children：數量詞直接接名詞（後面有範圍也可以：most students in my class）。",
     "ex": [
      {
       "en": "Some people are afraid of needles.",
@@ -943,8 +944,8 @@
     ]
    },
    {
-    "t": "特定的：加 of＋the／my／this／代名詞",
-    "p": "some of the people、many of my classmates、all of them。代名詞前面一定要有 of：all of us（不說 all us）、both of them。",
+    "t": "加 of 時，後面要有 the／my／this 或代名詞",
+    "p": "some of the people、many of my classmates、all of them。代名詞前面一定要有 of：all of us（不說 all us）、both of them。all、both 在 the／my 前面可以省略 of：all the patients＝all of the patients。",
     "ex": [
      {
       "en": "Some of the patients are asleep.",
@@ -994,7 +995,7 @@
      "Most children like ice cream.",
      "Most of the children like ice cream."
     ],
-    "why": "沒有 the 時不加 of。"
+    "why": "沒有 the 時不加 of：Most children（一般的小孩）；要加 of 就要有 the：Most of the children（特定的那群小孩）。"
    }
   ]
  },
@@ -1137,7 +1138,7 @@
      "Is this phone yours?",
      "Is this your phone?"
     ],
-    "why": "單獨用要換成 yours。"
+    "why": "單獨用要換成 yours（Is this phone yours?）；也可以把 your 放回名詞前面：Is this your phone?"
    }
   ]
  },

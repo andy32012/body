@@ -6,6 +6,9 @@ import { fileURLToPath } from 'node:url'
 import writing from '../src/data/writing.json' with { type: 'json' }
 import fixture from './fixtures/audit-teaching.json' with { type: 'json' }
 import { countLabel, lengthLine, wordCount, type WriteStage } from '../src/lib/writing.ts'
+import { checkDrill } from '../src/lib/grammar.ts'
+import type { ChapterContent } from '../src/lib/grammarBook.ts'
+import { matchesReference } from '../src/lib/evidence.ts'
 
 /**
  * 2026-11-28 的逐題審查報告裡有 312 組「教學建議」：範文沒有示範到題目要的重點、規則講得太寬或太窄、練習分布不平均。
@@ -125,5 +128,56 @@ test('審查的教學建議・每日文法（D006–D237）：課文、解析、
       assert.ok(holding.length > 0, group + ' 找不到：' + first)
       for (const l of holding) assert.ok(l[0] === first || !l.slice(1).includes(first), group + '：' + first + ' 要排在第一個，現在是 ' + l[0])
     }
+  }
+})
+
+test('審查的教學建議・完整文法（B005–B143）：重點、常見錯誤和小練習照建議改的地方都還在', () => {
+  const f = fixture.book as unknown as Record<string, [string, string][]>
+  let put = 0
+  for (let n = 1; n <= 11; n++) {
+    const name = 'ch' + String(n).padStart(2, '0')
+    const text = raw('grammar-book/' + name + '.json')
+    for (const [group, wording] of f[name]) { assert.ok(text.includes(escaped(wording)), group + '（' + name + '）少了：' + wording); put++ }
+    for (const [group, old] of f[name + ' gone'] ?? []) assert.ok(!text.includes(escaped(old)), group + '（' + name + '）舊的說法又出現：' + old)
+  }
+  assert.ok(put >= 140, '完整文法記下的改動有 ' + put + ' 處')
+  const section = (file: string, id: string) => (JSON.parse(raw('grammar-book/' + file + '.json')) as ChapterContent)[id]
+  // B127: besides can also mean "except" (no one besides …), so it no longer stands as a wrong option next to except.
+  const ken = section('ch10', '10-9').drills[0]
+  assert.ok(ken.k === 'choose' && ken.options[ken.answer] === 'except' && !ken.options.includes('besides'), 'B127：考 except 的那題，選項不放 besides')
+  // B128: with the preposition left at the end, who, whom, that or nothing are all right.
+  const spoke = section('ch10', '10-16').drills[2]
+  for (const answer of ['The person to whom I spoke was very kind.', 'The person who I spoke to was very kind.', 'The person I spoke to was very kind.']) {
+    assert.ok(checkDrill(spoke, answer), 'B128：' + answer)
+  }
+  assert.equal(checkDrill(spoke, 'The person to who I spoke was very kind.'), false, 'B128：to who 還是錯的')
+  // B143: "Although being tired" cannot be ruled out for certain, so the drill asks what follows despite.
+  const tired = section('ch11', '11-12').drills[1]
+  assert.ok(tired.k === 'choose' && tired.q === 'Despite ___ tired, she finished the report.' && tired.options[tired.answer] === 'being', 'B143：考 despite 後面接什麼')
+})
+
+test('審查的教學建議・相關句型（A006–A028）：中翻英、起步句型和主題課的提示、解析照建議改的地方都還在', () => {
+  const f = fixture.related as unknown as Record<string, [string, string][]>
+  let put = 0
+  for (const name of ['sentences', 'starters', 'topics']) {
+    const text = raw(name + '.json')
+    for (const [group, wording] of f[name]) { assert.ok(text.includes(escaped(wording)), group + '（' + name + '）少了：' + wording); put++ }
+    for (const [group, old] of f[name + ' gone'] ?? []) assert.ok(!text.includes(escaped(old)), group + '（' + name + '）舊的說法又出現：' + old)
+  }
+  assert.ok(put >= 30, '相關句型記下的改動有 ' + put + ' 處')
+  // The lesson teaches "a black tea, two teas", its grammar label is "a cup of", and the Chinese has no tense:
+  // these ways of saying it count as right too.
+  const references = new Map<string, string[]>()
+  const walk = (node: unknown) => {
+    if (Array.isArray(node)) node.forEach(walk)
+    else if (node && typeof node === 'object') {
+      const o = node as Record<string, unknown>
+      if (typeof o.id === 'string' && Array.isArray(o.reference)) references.set(o.id, o.reference as string[])
+      Object.values(o).forEach(walk)
+    }
+  }
+  walk(JSON.parse(raw('topics.json')))
+  for (const [id, answer] of [['t4-p1', 'Can I have a large cup of milk tea, please?'], ['t4-r1', "I'd like a bowl of white rice and a hot tea."], ['t7-r1', 'That movie is so funny.']] as const) {
+    assert.ok(matchesReference(answer, references.get(id) ?? []), id + '：' + answer)
   }
 })

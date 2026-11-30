@@ -3,7 +3,7 @@
   "points": [
    {
     "t": "三種形式",
-    "p": "原級 tall（不比較）、比較級 taller（兩個比）、最高級 tallest（三個以上比出第一）。",
+    "p": "原級 tall（不比高低；說「一樣高」也用原級：as tall as）、比較級 taller（兩個比）、最高級 tallest（通常是三個以上比出第一）。",
     "ex": [
      {
       "en": "My brother is tall.",
@@ -16,8 +16,8 @@
     ]
    },
    {
-    "t": "比較級＋than，最高級前面加 the",
-    "p": "She is taller than me.／She is the tallest in the class.",
+    "t": "比較級＋than，最高級前面通常加 the",
+    "p": "She is taller than me.／She is the tallest in the class. 前面有 my 這類字時不再加 the：my best friend。",
     "ex": [
      {
       "en": "She is the tallest in the class.",
@@ -118,7 +118,7 @@
    },
    {
     "t": "-y 結尾改 -ier，長的字用 more／most",
-    "p": "happy → happier、easy → easiest；其他兩個音節以上用 more／most：more careful、the most important。",
+    "p": "happy → happier、easy → easiest；三個音節以上用 more／most（the most important），兩個音節的要看字：more careful，但 quiet → quieter、narrow → narrower。",
     "ex": [
      {
       "en": "This test is easier than the last one.",
@@ -556,7 +556,7 @@
    },
    {
     "t": "數量：fewer 和 less",
-    "p": "可數名詞用 fewer／fewest：fewer patients；不可數名詞用 less／least：less sugar。",
+    "p": "標準的書面寫法：可數名詞用 fewer／fewest（fewer patients），不可數名詞用 less／least（less sugar）。口語常聽到 less people，考試和寫作還是用 fewer。",
     "ex": [
      {
       "en": "There were fewer patients today.",
@@ -602,6 +602,7 @@
    {
     "k": "fix",
     "q": "I have less books than you.",
+    "instruction": "這句有一個地方錯了：改成標準的書面寫法。",
     "accept": [
      "I have fewer books than you."
     ],
@@ -783,7 +784,7 @@
    },
    {
     "t": "只差一點：a little、a bit、slightly",
-    "p": "a little taller、slightly better。最高級的加強：by far the best（遠遠最好）。",
+    "p": "a little taller、slightly better。最高級的加強：by far the best（遠遠勝過其他的）。",
     "ex": [
      {
       "en": "I'm a little taller than my mother.",
@@ -791,7 +792,7 @@
      },
      {
       "en": "This is by far the best restaurant in town.",
-      "zh": "這絕對是鎮上最好的餐廳。"
+      "zh": "這家餐廳遠勝鎮上其他餐廳。"
      }
     ]
    }
@@ -843,7 +844,7 @@
   "points": [
    {
     "t": "幾倍：twice／three times as ... as",
-    "p": "This room is twice as big as that one.（兩倍大）；三倍以上也可以說 three times bigger than。",
+    "p": "This room is twice as big as that one.（兩倍大）；三倍以上用 three times as big as（總共是三倍）。日常也會聽到 three times bigger than，但它可以有兩種讀法，要講精確的數字時用 as…as。",
     "ex": [
      {
       "en": "This room is twice as big as that one.",
@@ -1056,7 +1057,7 @@
   "points": [
    {
     "t": "the same (as)：一樣",
-    "p": "the same 前面一定有 the：Your bag is the same as mine.／the same size as。",
+    "p": "說兩個東西一樣的這個句型用 the same as：Your bag is the same as mine.／the same size as。（same 前面也可以是 this、that：on that same day。）",
     "ex": [
      {
       "en": "Your bag is the same as mine.",

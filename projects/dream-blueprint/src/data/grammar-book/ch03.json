@@ -74,7 +74,7 @@
   "points": [
    {
     "t": "具體名詞和抽象名詞",
-    "p": "具體名詞看得到、摸得到：bed、apple、nurse。抽象名詞是想法、感覺、狀態：love、health、pain、advice，大多不可數。",
+    "p": "具體名詞看得到、摸得到：bed、apple、nurse。抽象名詞是想法、感覺、狀態：love、health、happiness、advice。抽象名詞有的不可數（happiness、advice），有的可數（an idea、two suggestions），可不可數要一個字一個字記。",
     "ex": [
      {
       "en": "Good health is important.",
@@ -105,7 +105,7 @@
    {
     "bad": "Can you give me an advice?",
     "good": "Can you give me some advice?",
-    "why": "advice 是抽象名詞，不可數，不能加 an。"
+    "why": "advice 在英文是不可數名詞，不能加 an（可數的說法是 a suggestion）。"
    }
   ],
   "drills": [
@@ -160,7 +160,7 @@
    },
    {
     "t": "不可數名詞：不能直接數",
-    "p": "water、rice、money、information、homework、furniture 不可數：沒有複數、不加 a。要表示多少，用 some、much、a little 或單位：a glass of water。",
+    "p": "water、rice、money、information、homework、furniture 在日常用法是不可數：不加 s、不加 a。要表示多少，用 some、much、a little 或單位：a glass of water。",
     "ex": [
      {
       "en": "I need some information.",
@@ -234,7 +234,7 @@
     "accept": [
      "He has a lot of money."
     ],
-    "why": "money 不可數，沒有複數。"
+    "why": "日常說「錢」用不可數的 money，不加 s。（monies 只出現在正式文件裡，指不同來源的款項。）"
    }
   ]
  },
@@ -314,7 +314,7 @@
   "points": [
    {
     "t": "大部分名詞加 -s",
-    "p": "nurse → nurses、bed → beds、day → days。字尾是 s、x、sh、ch 的加 -es：box → boxes、watch → watches。",
+    "p": "nurse → nurses、bed → beds、day → days。字尾是 s、x、sh，或唸 /tʃ/ 的 ch 加 -es：box → boxes、watch → watches（stomach 的 ch 唸 /k/，只加 s：stomachs）。",
     "ex": [
      {
       "en": "There are four nurses on duty.",
@@ -393,7 +393,7 @@
    },
    {
     "t": "單複數同形和外來複數",
-    "p": "sheep、fish、deer 單複數一樣。有些字來自拉丁文或希臘文，醫學上常見：bacterium → bacteria、analysis → analyses、diagnosis → diagnoses、criterion → criteria。",
+    "p": "sheep、fish、deer 單複數一樣（two fish；fishes 只在說「不同種類的魚」時用）。有些字來自拉丁文或希臘文，醫學上常見：bacterium → bacteria、analysis → analyses、diagnosis → diagnoses、criterion → criteria。",
     "ex": [
      {
       "en": "These bacteria can cause infections.",
@@ -491,8 +491,8 @@
  "3-7": {
   "points": [
    {
-    "t": "成對的東西只有複數",
-    "p": "glasses（眼鏡）、scissors、pants、jeans、clothes 總是複數，動詞用複數。要說一件，用 a pair of：a pair of glasses。",
+    "t": "成對的東西只有複數；clothes 也只有複數",
+    "p": "glasses（眼鏡）、scissors、pants、jeans 總是複數，動詞用複數。要說一件，用 a pair of：a pair of glasses。clothes 也總是複數，但不是成對的東西：一件衣服說 an item of clothing，或直接說是哪一種（a shirt）。",
     "ex": [
      {
       "en": "My glasses are on the desk.",
@@ -577,7 +577,7 @@
    },
    {
     "t": "強調裡面的每個人時",
-    "p": "英式英文常用複數動詞強調成員：The staff are tired. 另外 police、people 一定用複數：The police are coming.",
+    "p": "英式英文常用複數動詞強調成員：The staff are tired. 另外 police 一定用複數動詞（The police are coming.）；people 指「很多人」時也用複數動詞（a people 指一個民族，是另一個意思）。",
     "ex": [
      {
       "en": "The police are on their way.",
@@ -607,7 +607,7 @@
      "is having"
     ],
     "answer": 1,
-    "why": "people 是複數，用 have。"
+    "why": "people 在這裡指很多人，是複數，用 have。"
    },
    {
     "k": "choose",
@@ -757,7 +757,7 @@
      "meeting's"
     ],
     "answer": 0,
-    "why": "名詞當修飾語用單數：meeting room。"
+    "why": "meeting room 是固定的說法，這裡的 meeting 用單數。（放在名詞前面的名詞通常用單數，但也有 sports car、sales department 這種固定用複數的。）"
    },
    {
     "k": "fix",
@@ -970,7 +970,7 @@
      "it is a famous lake"
     ],
     "answer": 0,
-    "why": "同位語是名詞片語，沒有動詞。"
+    "why": "同位語是名詞片語 a famous lake；這個位置不能直接放一個沒有連接詞的完整句子。"
    },
    {
     "k": "fix",
@@ -980,7 +980,7 @@
      "My brother, a nurse, works at night.",
      "My brother, who is a nurse, works at night."
     ],
-    "why": "同位語是名詞片語，不能放完整句子 he is a nurse。"
+    "why": "逗號中間不能直接放完整句子 he is a nurse：可以改成名詞同位語 a nurse，或改成補充說明的關係子句 who is a nurse。"
    }
   ]
  },
@@ -1251,7 +1251,7 @@
      "you"
     ],
     "answer": 1,
-    "why": "of 後面用所有代名詞 yours。"
+    "why": "a neighbor of yours 是「你的鄰居之一」，這種說法用所有代名詞 yours。（a photo of you 是「拍你的照片」，意思不同。）"
    },
    {
     "k": "fix",

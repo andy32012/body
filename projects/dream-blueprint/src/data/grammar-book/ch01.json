@@ -3,7 +3,7 @@
   "points": [
    {
     "t": "四種大小：單字、片語、子句、句子",
-    "p": "單字是一個字（nurse）。片語是幾個字一起用，但沒有「主詞＋動詞」（the new nurse、in the morning）。子句有主詞和動詞（the nurse came）。句子是意思完整的一句，開頭大寫，最後有句點、問號或驚嘆號。",
+    "p": "單字是一個字（nurse）。片語是以一個中心字為主、當成一個單位用的字，沒有「主詞＋動詞」（the new nurse、in the morning）；片語也可以只有中心字一個字（Catch it. 的 it）。子句通常有主詞和動詞（the nurse came）；祈使句（Sit down.）和 to＋動詞的子句不把主詞說出來。句子是意思完整的一句，開頭大寫，最後有句點、問號或驚嘆號。",
     "ex": [
      {
       "en": "The new nurse came in the morning.",
@@ -17,7 +17,7 @@
    },
    {
     "t": "一個句子可以有好幾個子句",
-    "p": "because I worked late 有主詞 I 和動詞 worked，是一個子句；但它不能自己成為一句，要接在 I was tired 這種能自己站的子句後面。",
+    "p": "because I worked late 有主詞 I 和動詞 worked，是一個子句；但在正式的書寫裡它不能自己成為一句，要跟 I was tired 這種能自己站的子句連在一起，放前面或後面都可以（Because I worked late, I was tired.）。",
     "ex": [
      {
       "en": "I was tired because I worked late.",
@@ -34,7 +34,7 @@
    {
     "bad": "Because I was sick.",
     "good": "I stayed home because I was sick.",
-    "why": "because 開頭的子句不能自己當一句，要接一個能自己站的子句。"
+    "why": "正式書寫時，because 開頭的子句不能自己當一句，要跟一個能自己站的子句連在一起（放前面或後面都可以）。"
    }
   ],
   "drills": [
@@ -58,11 +58,11 @@
      "子句"
     ],
     "answer": 2,
-    "why": "有主詞＋動詞就是子句。"
+    "why": "這裡有主詞＋動詞，是子句。"
    },
    {
     "k": "choose",
-    "q": "下面哪一個是完整的句子？___",
+    "q": "正式書寫時，下面哪一個能自己成為完整的句子？___",
     "options": [
      "Because I was late.",
      "I was late.",
@@ -280,7 +280,7 @@
   "points": [
    {
     "t": "片語用它最重要的那個字命名",
-    "p": "名詞片語以名詞為主（a very kind nurse）；動詞片語以動詞為主（has been working）；形容詞片語以形容詞為主（very tired）；副詞片語以副詞為主（very slowly）；介系詞片語是介系詞加後面的名詞（in the hospital）。",
+    "p": "名詞片語以名詞為主（a very kind nurse）；動詞片語以動詞為主（has been working）；形容詞片語以形容詞為主（very tired）；副詞片語以副詞為主（very slowly）；介系詞片語是介系詞加它後面接的東西，最常見的是名詞片語或代名詞（in the hospital、to me），也可以是動詞 -ing（for making ice cream）。",
     "ex": [
      {
       "en": "A very kind nurse works in the hospital.",
@@ -426,7 +426,7 @@
   "points": [
    {
     "t": "主要子句能自己成為一句",
-    "p": "主要子句有主詞和動詞，意思完整（I went home）。",
+    "p": "主要子句通常有主詞和動詞，意思完整（I went home）；祈使句的主詞 you 不說出來，也是主要子句（If you feel dizzy, sit down.）。",
     "ex": [
      {
       "en": "I went home.",
@@ -500,7 +500,7 @@
   "points": [
    {
     "t": "限定動詞子句：動詞有時態",
-    "p": "動詞有現在、過去等時態，會跟著主詞變化（she works、he worked），這種子句叫限定動詞子句（finite）。一般句子都是這種。",
+    "p": "動詞有現在、過去等時態，這種子句叫限定動詞子句（finite）。現在式會跟著主詞變化（she works／they work）；過去式 worked 不管主詞是誰都同一個樣子，一樣是限定動詞。一般句子都是這種。",
     "ex": [
      {
       "en": "She works at night.",
@@ -585,7 +585,7 @@
    },
    {
     "t": "格和所有關係",
-    "p": "代名詞有主格（I、she）和受格（me、her）：主詞用主格，受詞和介系詞後面用受格。表示「誰的」用所有格：my、her，名詞加 's（Amy's bag）。",
+    "p": "代名詞有主格（I、she）和受格（me、her）：主詞用主格，受詞和介系詞後面用受格。表示「誰的」用所有格：my、her，單數名詞加 's（Amy's bag）；字尾已經是 s 的複數名詞只加撇號（the nurses' station）。",
     "ex": [
      {
       "en": "She called me yesterday.",
@@ -623,7 +623,7 @@
     "accept": [
      "Tom's"
     ],
-    "why": "名詞的所有格加 's：Tom's。"
+    "why": "Tom 是單數，所有格加 's：Tom's。"
    },
    {
     "k": "fix",
@@ -639,7 +639,7 @@
   "points": [
    {
     "t": "時態和體貌：什麼時候、做到哪裡",
-    "p": "時態說時間：現在（I work）、過去（I worked）。體貌說動作的樣子：進行中（I am working）、已經完成（I have worked）。學「現在進行式」時，其實就是現在時態加進行體貌。",
+    "p": "時態說時間：現在（I work）、過去（I worked）。體貌說動作的樣子：進行中（I am working）；完成體是從某個時間點往回看，可以是已經完成的事（I have finished.），也可以是一直持續到現在的狀態（I have lived here for ten years.）。學「現在進行式」時，其實就是現在時態加進行體貌。",
     "ex": [
      {
       "en": "I am working now.",
@@ -724,7 +724,7 @@
    },
    {
     "t": "詞形變化也會表示關係",
-    "p": "動詞加 -s、-ed，名詞加 -s，代名詞 I 變 me，這些詞形變化告訴你時間、單複數和誰是主詞、誰是受詞。中文常常不變形，英文一定要變。",
+    "p": "動詞加 -s、-ed，名詞加 -s，代名詞 I 變 me，這些詞形變化告訴你時間、單複數和誰是主詞、誰是受詞。中文常常不變形，英文在很多地方要變（但 can 這類助動詞後面的動詞用原形：She can help.）。",
     "ex": [
      {
       "en": "She helps him every day.",
@@ -770,7 +770,7 @@
     "accept": [
      "She helps him every day."
     ],
-    "why": "主詞 she 是第三人稱單數，現在式動詞加 s。"
+    "why": "這句是現在簡單式的肯定句，主詞 she 是第三人稱單數，help 要寫成 helps。"
    }
   ]
  },
@@ -866,7 +866,7 @@
    },
    {
     "t": "動詞形式的符號",
-    "p": "V＝原形動詞（go）、V-ing＝現在分詞或動名詞（going）、p.p.＝過去分詞（gone）。看到「be＋p.p.」就是被動，「have＋p.p.」就是完成式。",
+    "p": "V＝原形動詞（go）、V-ing＝現在分詞或動名詞（going）、p.p.＝過去分詞（gone）。「be＋p.p.」通常是被動（主詞是接受動作的一方），「have＋p.p.」是完成式。be 後面的字如果只是在說狀態，就不是被動：My money is gone.",
     "ex": [
      {
       "en": "The report was written by the doctor.",

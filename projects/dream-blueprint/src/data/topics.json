@@ -1280,7 +1280,7 @@
    "points": [
     "有禮貌地點餐：Can I have…? ／ I'd like…（I would like 的縮寫）／ Could I get…?",
     "數得出來的東西用 a、two、three：two egg tarts。數不出來的（rice、water）可以用容器來數：a bowl of rice、a bottle of water。點飲料時也常直接說 a black tea、two teas（一杯、兩杯）。",
-    "說偏好：less sugar（少糖）、no ice（去冰）、No onions, please.（不要洋蔥：可數的用複數）、No ice, please.（冰塊不可數，不加 s）。half sugar（半糖）是台灣飲料店的說法；在美國可說 less sugar 或 half the usual sugar。",
+    "說偏好：less sugar（少糖）、no ice（去冰）、No onions, please.（不要洋蔥：洋蔥一次放好幾片，用複數）、No ice, please.（冰塊不可數，不加 s）、No bag, please.（不要袋子：只有一個，用單數）。half sugar（半糖）是台灣飲料店的說法；在美國可說 less sugar 或 half the usual sugar。",
     "店員常問：For here or to go?（內用還是外帶？）Anything else?（還要別的嗎？）"
    ],
    "examples": [
@@ -1411,9 +1411,10 @@
     "reference": [
      "Can I have a large milk tea, please?",
      "I'd like a large milk tea, please.",
-     "Could I get a large milk tea, please?"
+     "Could I get a large milk tea, please?",
+     "Can I have a large cup of milk tea, please?"
     ],
-    "why": "禮貌點餐用 Can I have…? 或 I'd like…；大杯 large 放在飲料前面。",
+    "why": "禮貌點餐用 Can I have…? 或 I'd like…；大杯 large 放在飲料前面。點飲料常直接說 a large milk tea；要把「一杯」說出來，就是 a large cup of milk tea。",
     "newWords": []
    },
    {
@@ -1636,16 +1637,18 @@
       "禮貌請求"
      ],
      "hints": [
-      "飯和茶要用容器來數。",
+      "這句的「一碗」「一杯」用容器來說：a bowl of、a cup of。",
       "I'd like a bowl of white rice and a cup of hot tea."
      ],
      "reference": [
       "I'd like a bowl of white rice and a cup of hot tea.",
       "Can I have a bowl of white rice and a cup of hot tea?",
       "I would like a bowl of white rice and a cup of hot tea.",
-      "Could I get a bowl of white rice and a cup of hot tea?"
+      "Could I get a bowl of white rice and a cup of hot tea?",
+      "I'd like a bowl of white rice and a hot tea.",
+      "Can I have a bowl of white rice and a hot tea?"
      ],
-     "why": "rice 和 tea 不可數，用 a bowl of、a cup of 來數；點餐用 I'd like 或 Can I have。",
+     "why": "rice 不可數；tea 當液體時也不可數，這題用 a bowl of、a cup of 對應「一碗」「一杯」。（點飲料時也可以把 tea 當一份來數：a hot tea。）點餐用 I'd like 或 Can I have。",
      "newWords": []
     },
     {
@@ -1663,7 +1666,7 @@
       "Please don't add onions.",
       "Please do not add any onions."
      ],
-     "why": "說不要什麼，最常用 No + 名詞, please：可數的用複數（No onions），不可數的不加 s（No ice）；也可以說 Please don't add onions。",
+     "why": "說不要什麼，最常用 No + 名詞, please：洋蔥一次放好幾片，用複數（No onions）；不可數的不加 s（No ice）；只有一個的東西用單數（No bag, please.）。也可以說 Please don't add onions。",
      "newWords": []
     },
     {
@@ -2143,7 +2146,7 @@
    "title": "形容詞和副詞：slow 和 slowly",
    "points": [
     "形容詞形容名詞，或放在 be 動詞後面：a slow walk、He is careful.；說「動作怎麼做」要用副詞：He walks slowly. Drive carefully.",
-    "大部分副詞是形容詞加 ly：slow → slowly、careful → carefully、quiet → quietly、deep → deeply；y 結尾改成 ily：easy → easily、happy → happily。",
+    "大部分副詞是形容詞加 ly：slow → slowly、careful → carefully、quiet → quietly、deep → deeply；子音加 y 結尾的常改成 ily：easy → easily、happy → happily（也有保留 y 的：shy → shyly）。",
     "特別的：good 的副詞是 well（He swims well.）；fast、hard、late 本身就是副詞：She works hard.（hardly 是「幾乎不」，意思完全不一樣）",
     "feel、look、sound、smell、taste 用來描述主詞的狀態時，可以接形容詞，例如 I feel good.、You look tired.、It smells bad.。look 用作「看」這個動作時，也能用副詞描述怎麼看，例如 Look carefully at the label."
    ],
@@ -2507,7 +2510,7 @@
       "He is a very good swimmer.",
       "He's a very good swimmer."
      ],
-     "why": "說動作做得好用 well；good 是形容詞，要放在名詞前面：a good swimmer。",
+     "why": "說動作做得好用 well；good 是形容詞，在 a good swimmer 裡放在名詞前面（也可以放在 feel、look 這類動詞後面：I feel good.）。",
      "newWords": []
     },
     {
@@ -2547,7 +2550,7 @@
       "This soup smells delicious.",
       "This soup smells really good."
      ],
-     "why": "smell、taste、look 說的是狀態，後面用形容詞 good，不能用 well。",
+     "why": "這裡的 smell 說的是湯的狀態，後面用形容詞 good；這一課的 well 是說「動作做得好」的副詞，不能拿來說氣味。（well 當形容詞是「健康」：You look well.）",
      "newWords": []
     }
    ],
@@ -2731,7 +2734,7 @@
      "It was such a long line!",
      "That was such a long queue."
     ],
-    "why": "有名詞（line）就用 such；單數名詞前面要有 a：such a long line。",
+    "why": "有名詞（line）就用 such；單數可數名詞前面要有 a 或 an，看下一個字開頭的發音選：such a long line（such an old house）。",
     "newWords": []
    }
   ],
@@ -2941,9 +2944,10 @@
       "That movie was so funny.",
       "The movie was so funny.",
       "That movie was so funny!",
-      "That film was so funny."
+      "That film was so funny.",
+      "That movie is so funny."
      ],
-     "why": "後面沒有名詞，用 so + funny；說看過的電影用過去式 was。",
+     "why": "後面沒有名詞，用 so + funny；回想當時看的感覺用過去式 was；說這部電影本身好笑，也可以用現在式 is。",
      "newWords": []
     },
     {

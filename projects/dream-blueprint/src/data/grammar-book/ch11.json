@@ -282,8 +282,8 @@
     ]
    },
    {
-    "t": "動詞跟 B 一致",
-    "p": "Not only the students but also the teacher was late.",
+    "t": "not only A but also B 當主詞：動詞跟 B 一致",
+    "p": "Not only the students but also the teacher was late.（跟比較近的 the teacher 一致）A as well as B 不一樣：as well as B 只是附帶一提，動詞跟前面的 A 一致：The patient as well as his parents was worried.",
     "ex": [
      {
       "en": "Not only the students but also the teacher was late.",
@@ -296,8 +296,8 @@
     ]
    },
    {
-    "t": "Not only 放句首要倒裝",
-    "p": "Not only did she pass, but she also got the highest score.",
+    "t": "Not only 放句首、後面是一整個句子時要倒裝",
+    "p": "Not only did she pass, but she also got the highest score. 上面那種 Not only A but also B 整組當主詞的句子不倒裝，主詞還是在動詞前面。",
     "ex": [
      {
       "en": "Not only did she pass, but she also got the highest score.",
@@ -346,7 +346,7 @@
     "accept": [
      "Not only is she smart, but she is also kind."
     ],
-    "why": "Not only 放句首要倒裝：is she。",
+    "why": "Not only 放句首、後面是一整個句子時要倒裝：is she。",
     "instruction": "保留句首的 Not only，只調整語序。"
    }
   ]
@@ -354,8 +354,8 @@
  "11-5": {
   "points": [
    {
-    "t": "連接詞可以用逗號接兩句",
-    "p": "and、but、so、because 是連接詞：It was late, but we kept working.",
+    "t": "and、but、so：逗號＋連接詞接兩句",
+    "p": "and、but、so 是對等連接詞，前面加逗號就能接兩個完整的句子：It was late, but we kept working. because、although 是從屬連接詞：子句放前面時後面加逗號，放後面通常不加（I stayed home because I was sick.）。",
     "ex": [
      {
       "en": "It was late, but we kept working.",
@@ -368,7 +368,7 @@
     ]
    },
    {
-    "t": "連接副詞不行",
+    "t": "連接副詞不能只用逗號接兩句",
     "p": "however、therefore、moreover 是副詞，兩句之間要用句號或分號：It was late; however, we kept working.",
     "ex": [
      {
@@ -383,7 +383,7 @@
    }
   ],
   "table": {
-   "title": "意思相近，用法不同：連接詞可以用逗號接兩句，連接副詞要用句號或分號",
+   "title": "意思相近，用法不同：連接詞把兩句接成一句，連接副詞要用句號或分號",
    "head": [
     "意思",
     "連接詞",
@@ -429,7 +429,7 @@
      "therefore"
     ],
     "answer": 0,
-    "why": "用逗號接兩句，只能用連接詞 but。"
+    "why": "逗號後面要有對等連接詞 but，才能接第二個句子；however、therefore 是副詞，前面要用句號或分號。"
    },
    {
     "k": "choose",
@@ -445,12 +445,13 @@
    {
     "k": "fix",
     "q": "However it was raining, we went out.",
+    "instruction": "這句想說「雖然下雨，我們還是出門了」，開頭的字用錯了。維持一個句子，把開頭改成能帶出子句的連接詞。",
     "accept": [
      "Although it was raining, we went out.",
      "Though it was raining, we went out.",
      "Even though it was raining, we went out."
     ],
-    "why": "however 不能帶出子句；「雖然」要用 although。"
+    "why": "表示「可是」的 however 是副詞，不能帶出「雖然……」的子句，要用 although。想用 however 就寫成兩句：It was raining. However, we went out.（however 當「不管多麼」時才帶子句：However hard she tried, nothing worked.）"
    }
   ]
  },
@@ -878,7 +879,7 @@
    },
    {
     "t": "since 的兩種意思",
-    "p": "自從（配完成式）：I have lived here since I was ten.；因為：Since you're here, let's start.",
+    "p": "自從（一直到現在，配現在完成式）：I have lived here since I was ten.；因為：Since you're here, let's start.",
     "ex": [
      {
       "en": "I have lived here since I was ten.",
@@ -934,7 +935,7 @@
    {
     "bad": "Since I moved here, I lived alone.",
     "good": "Since I moved here, I have lived alone.",
-    "why": "since 是「自從」時，主要的句子用現在完成式。"
+    "why": "since 是「自從」、事情一直延續到現在時，主要的句子用現在完成式。（說到過去某個時間點為止，就用過去完成式：When we met, I had lived alone since 2010.）"
    }
   ],
   "drills": [
@@ -974,7 +975,7 @@
   "points": [
    {
     "t": "接句子：because、although",
-    "p": "後面要有主詞和動詞：because it rained／although she was tired。",
+    "p": "後面通常是有主詞和動詞的完整句子：because it rained／although she was tired。正式的寫作裡，although 後面的主詞和 be 動詞有時會省略（Although tired, she kept working.），先學會完整的寫法。",
     "ex": [
      {
       "en": "We stayed home because it was raining.",
@@ -1042,14 +1043,14 @@
    },
    {
     "k": "choose",
-    "q": "___ being tired, she finished the report.",
+    "q": "Despite ___ tired, she finished the report.",
     "options": [
-     "Despite",
-     "Although",
-     "Because"
+     "being",
+     "she was",
+     "was"
     ],
     "answer": 0,
-    "why": "後面是 V-ing，用 despite。"
+    "why": "despite 後面接名詞或 V-ing，不接句子，所以用 being。要接句子就用 although：Although she was tired, …"
    },
    {
     "k": "fix",
@@ -1168,7 +1169,7 @@
    },
    {
     "t": "兩個句子不能只用逗號接",
-    "p": "中文常用逗號一路接下去，英文兩個完整句子之間要有連接詞，或用句號分開：I was tired, so I went to bed.／I was tired. I went to bed.",
+    "p": "中文常用逗號一路接下去，英文兩個完整句子之間要用「逗號＋and、but、so 這類連接詞」，或用句號、分號分開：I was tired, so I went to bed.／I was tired. I went to bed.／I was tired; I went to bed.",
     "ex": [
      {
       "en": "I was tired, so I went to bed.",
@@ -1209,7 +1210,7 @@
      "because of"
     ],
     "answer": 0,
-    "why": "兩個句子要有連接詞，表示結果用 so。"
+    "why": "逗號後面要有連接詞才能接第二個句子，表示結果用 so。（不用連接詞的話，就要用句號或分號分開。）"
    },
    {
     "k": "fix",

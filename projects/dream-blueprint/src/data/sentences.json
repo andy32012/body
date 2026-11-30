@@ -145,12 +145,12 @@
     ],
     "hints": [
       "看看主詞和問句開頭的助動詞。",
-      "your back 是單數，問句用 does，後面的動詞留原形。"
+      "your back 是第三人稱單數（可以換成 it），問句用 does，後面的動詞留原形。"
     ],
     "reference": [
       "Does your back hurt?"
     ],
-    "why": "does 已經配合單數主詞變化，hurt 保持原形。",
+    "why": "your back 是第三人稱單數，疑問句用 does，hurt 保持原形。（主詞是 I、you 時用 do：Do you feel dizzy?）",
     "newWords": [
       {
         "en": "hurt",
@@ -167,12 +167,12 @@
     ],
     "hints": [
       "單數可數名詞前面少了一個小字。",
-      "umbrella 是母音開頭，用 an。"
+      "umbrella 是母音發音開頭，緊接在它前面的冠詞用 an。"
     ],
     "reference": [
       "I need an umbrella."
     ],
-    "why": "母音發音開頭的單數名詞用 an。",
+    "why": "第一次提到、不指定是哪一把的單數可數名詞，前面用 a 或 an；選哪一個要看緊接在後面那個字的開頭發音：umbrella 是母音發音開頭，所以用 an（中間有形容詞就看形容詞：a big umbrella）。",
     "newWords": [
       {
         "en": "umbrella",
@@ -195,7 +195,7 @@
       "My brother plays video games every night.",
       "My younger brother plays video games every night."
     ],
-    "why": "第三人稱單數現在式，動詞加 s。",
+    "why": "My brother 是第三人稱單數，現在式的動詞要變化：play 直接加 s（plays）。",
     "newWords": [
       {
         "en": "video game",
@@ -230,7 +230,7 @@
     ],
     "hints": [
       "檢查疼痛前面的形容詞和冠詞。",
-      "這裡在說一陣特定的痛，sharp 前面可以用 a。"
+      "描述一陣刺痛，用 a sharp pain；sharp 的開頭是子音，所以用 a。"
     ],
     "reference": [
       "It is a sharp pain."
@@ -341,7 +341,7 @@
       "比較級"
     ],
     "hints": [
-      "動作當主詞時，動詞要加 ing。",
+      "把「搭火車」這個動作當主詞，可以用動詞加 ing（動名詞）；比較的對象「開車」也用同樣的形式。",
       "Taking the train is faster than driving。"
     ],
     "reference": [
@@ -426,7 +426,7 @@
       "What do you usually do on weekends?",
       "What do you usually do on the weekend?"
     ],
-    "why": "what 問事情；頻率副詞 usually 放在主詞和動詞之間。",
+    "why": "what 問事情；第一個 do 是造問句用的助動詞，頻率副詞 usually 放在主詞 you 和主要動詞 do 中間。（有 be 動詞的問句，usually 也放在主詞後面：Are you usually free on weekends?）",
     "newWords": [
       {
         "en": "usually",
@@ -866,14 +866,14 @@
       "第三人稱單數"
     ],
     "hints": [
-      "library 是單數，動詞要加 s；時刻用 at。",
+      "library 是第三人稱單數，open 要加 s；時刻用 at。",
       "opens at nine every morning。"
     ],
     "reference": [
       "This library opens at nine every morning.",
       "The library opens at nine every morning."
     ],
-    "why": "第三人稱單數現在式動詞加 s；時刻前面用 at。",
+    "why": "library 是第三人稱單數，現在式的動詞要變化：open 直接加 s（opens）；時刻前面用 at。",
     "newWords": [
       {
         "en": "library",
@@ -1051,14 +1051,14 @@
       "名詞複數"
     ],
     "hints": [
-      "問有沒有，用 Do you have any 加複數名詞。",
+      "問有沒有兄弟姊妹，用 Do you have any 加複數名詞。",
       "brothers or sisters。"
     ],
     "reference": [
       "Do you have any brothers or sisters?",
       "Do you have any siblings?"
     ],
-    "why": "問句裡 any 後面的可數名詞用複數。",
+    "why": "問有沒有兄弟姊妹，說 any brothers or sisters 或 any siblings：問的是不知道有幾個的人，any 後面用複數。",
     "newWords": [
       {
         "en": "sibling",
@@ -1257,7 +1257,7 @@
       "She likes listening to music.",
       "She likes to listen to music."
     ],
-    "why": "like 後面可以接 V-ing 或 to V；listen 後面要加 to。",
+    "why": "like 後面可以接 V-ing 或 to V；要說出聽的對象（music）時，用 listen to 加對象。",
     "newWords": [
       {
         "en": "listen to",
@@ -1329,7 +1329,7 @@
       "I want to learn to swim.",
       "I want to learn how to swim."
     ],
-    "why": "want 和 learn 後面都用 to 加原形動詞。",
+    "why": "want 後面用 to 加原形動詞（want to learn）；learn 後面可以直接接 to swim，也可以說 learn how to swim（學怎麼游）。",
     "newWords": []
   },
   {
@@ -1414,7 +1414,7 @@
       "This job requires good English skills.",
       "This job needs good English skills."
     ],
-    "why": "第三人稱單數現在式動詞加 s；skills 用複數表示各種能力。",
+    "why": "job 是第三人稱單數，現在式的動詞要變化：require 直接加 s（requires），need 也是（needs）；skills 用複數表示各種能力。",
     "newWords": [
       {
         "en": "require",

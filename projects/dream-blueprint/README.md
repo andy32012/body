@@ -306,6 +306,14 @@ B2 的抗生素文章另核對 [CDC 抗生素使用說明](https://www.cdc.gov/a
 - **一部一部寫**：還沒寫好的章在目錄上標「還在寫」，點進去會說這一節還在寫，一樣可以按「問 Claude 老師」先學。現在寫好第一部（畫面上的第 1–10 章，161 節），其他部寫好一部就上線一部。新增一章時，把內容放進 `chNN.json`、在目錄把那一章標成 `ready`；`tests/grammarBook.test.ts` 會檢查目錄完整（5 部、41 章、638 節、每個課程單元都對到）、寫好的章每一節都有重點和例句、常見錯誤、剛好三題、每題只有一個標準答案、改錯題的原句不會被判對，沒寫好的章不能有檔案。
 - **網址**：`#library/grammar` 是目錄，`#library/grammar/7-3` 打開目錄檔的 7-3（畫面上是 6-3），`#library/grammar/A-1` 打開附錄。
 
+**逐題審查的「教學建議」・完整文法 72 組**（2026-11-28 的審查報告，`tests/auditTeaching.test.ts` 看著）：
+
+- 講得太死的規則改成「通常」，並補上最常見的例外：單數名詞加 's、複數只加撇號；advice 不可數但 suggestion 可數；ch 唸 /k/ 只加 s（stomachs）；Mount 開頭的山名不加 the；最高級「通常」加 the（my best friend 不加）；a few／a little 夠不夠看情況；副詞的拼字規律有例外（shyly、publicly）；兩個音節的比較級要看字（quieter、narrower）；fewer 是標準的書面寫法。
+- 解析說明「這一題」為什麼：把 arrive at／in、home 不加 to、look 接形容詞、its 不加撇號這些理由寫回題目的情境，並在括號裡放一個對照的說法。
+- 意思寫得不準的譯文和說明改掉：by far the best 是「遠勝其他」、during the night 是「夜裡」、instead 是「改成、取而代之」、besides 在 no one 後面是「除了……以外」。
+- 題目只留一個站得住的答案：考 except 的選擇題不再拿 besides 當錯的選項；Although 後面也可能接 -ing，所以那一題改考 despite 後面接什麼（Despite ___ tired）；改錯題多收介系詞放句尾的寫法（The person I spoke to was very kind.），需要時在題目上寫明要改成哪一種。
+- 第 10 章連接詞：and、but、so 是「逗號＋連接詞」，because、although 的子句放前面才加逗號，連接副詞用句號或分號；Not only 整組當主詞時不倒裝；as well as 的動詞跟前面的主詞；since 配過去完成式的情形補了一句。
+
 ### 主題總複習（一個主題學完，混在一起考）
 
 好幾個單元連著教同一種文法時（例如單元 7–10 都是過去式，連上四週），最後一個單元的小關卡過了以後，接下來的休息日首頁會出現「主題總複習」：把整個主題混在一起考一次，還把以前學過、同一類的文法一起混進來（過去式就混進現在式和現在進行式），練的是分辨「什麼時候用哪一個」。規則在 `src/lib/themes.ts`，畫面在 `src/components/ThemeReview.tsx`。
@@ -545,6 +553,8 @@ B2 的抗生素文章另核對 [CDC 抗生素使用說明](https://www.cdc.gov/a
 判定和其他地方一樣：沒寫是未作答；看過提示或參考是有提示完成；沒人確認的自評是自評完成・待確認；Claude 第一次就說對、或跟參考答案一樣，才是當次獨立完成。句子會進複習卡，字典裡有的新單字會進單字卡。想先上文法課，按「今天先上文法課」就好，生活主題下次接著做。
 
 聽力只算**整段播完**的那次；裝置沒回報播放結束時可以按「播完了，但題目沒有打開？」先作答，但那次不算「只聽就懂」。口說分成「錄了音」「說了但沒錄」「用打的」三種，用打的不算口說。寫作訊息要 3–5 句（兩個字以上才算一句）。計畫日曆用同一套規則排出生活主題的日子。
+
+**逐題審查的「教學建議」・相關句型 18 組**（中翻英的補充句 `sentences.json`、起步句型 `starters.json`、生活主題 `topics.json`；`tests/auditTeaching.test.ts` 看著）：提示和解析改成說「這一句」的理由，不寫成沒有例外的通則（does 是因為 your back 是第三人稱單數；an 看緊接在後面那個字的發音；plays、opens、requires 是「這個動詞直接加 s」；don't 是因為主詞是 I；listen to 是因為後面有聽的對象）。生活主題的講解補上 No bag, please.（只有一個用單數）和 shy → shyly。另外多收三種本來就對的說法：a large cup of milk tea（題目的文法標籤就是 a cup of）、a hot tea（講解教過點飲料可以直接數）、That movie is so funny.（中文沒有限定時間）。
 
 ## GitHub 專案與網站
 

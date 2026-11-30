@@ -344,7 +344,7 @@
     "ex": [
      {
       "en": "The patient woke up during the night.",
-      "zh": "病人半夜醒來。"
+      "zh": "病人夜裡醒了。"
      },
      {
       "en": "Please turn off your phone during the class.",
@@ -729,7 +729,7 @@
    },
    {
     "t": "except 和 besides",
-    "p": "except：除了……以外都（不包括）：Everyone came except Tom.；besides：除了……還有（包括）：Besides Tom, Amy came too.",
+    "p": "except：除了……以外都（不包括）：Everyone came except Tom.；besides 在肯定句裡是「除了……還有」（包括）：Besides Tom, Amy came too. 接在 no one、nothing 這類否定的字後面時，besides 也是「除了……以外」：No one besides Tom knew.（只有湯姆知道）",
     "ex": [
      {
       "en": "Everyone came except Tom.",
@@ -755,11 +755,11 @@
     "q": "Everyone passed ___ Ken. He failed.",
     "options": [
      "except",
-     "besides",
+     "like",
      "with"
     ],
     "answer": 0,
-    "why": "肯恩不包括在內，用 except。"
+    "why": "肯恩沒有通過，不包括在內，用 except。like（像）和 with（和……一起）都變成肯恩也通過了。"
    },
    {
     "k": "choose",
@@ -775,11 +775,12 @@
    {
     "k": "fix",
     "q": "Everyone came besides Lisa. She stayed home because she was sick.",
+    "instruction": "這句想說「除了麗莎，大家都來了」，但 besides 容易被看成「除了麗莎，還有大家」。把它改成意思最清楚的說法。",
     "accept": [
      "Everyone came except Lisa. She stayed home because she was sick.",
      "Everyone came except for Lisa. She stayed home because she was sick."
     ],
-    "why": "麗莎沒來，不包括在內，要用 except。"
+    "why": "麗莎沒來，不包括在內，用 except 最清楚；肯定句裡的 besides 通常是「除了……還有」。"
    }
   ]
  },
@@ -1373,24 +1374,28 @@
      "which"
     ],
     "answer": 0,
-    "why": "about 已經在句尾，前面只要 whom；指人不用 which。"
+    "why": "about 已經在句尾，前面不能再放一次 about；指人不用 which，所以三個選項裡選 whom。（口語更常說 who，或什麼都不放：the patient I told you about。）"
    },
    {
     "k": "fix",
     "q": "The person to who I spoke was very kind.",
     "requireSameCommas": true,
     "accept": [
-     "The person to whom I spoke was very kind."
+     "The person to whom I spoke was very kind.",
+     "The person who I spoke to was very kind.",
+     "The person whom I spoke to was very kind.",
+     "The person that I spoke to was very kind.",
+     "The person I spoke to was very kind."
     ],
-    "why": "介系詞放前面時要用 whom。"
+    "why": "介系詞放前面時要用 whom（to whom）。把 to 留在句尾的話，who、that 或什麼都不放也可以：The person I spoke to was very kind."
    }
   ]
  },
  "10-17": {
   "points": [
    {
-    "t": "介系詞後面一定有受詞",
-    "p": "She ran up the stairs. 的 up 是介系詞，後面有 the stairs。",
+    "t": "介系詞帶著自己的受詞",
+    "p": "She ran up the stairs. 的 up 是介系詞，the stairs 是它的受詞，兩個不能對調（不說 ran the stairs up）。只有在問句或關係子句裡，受詞移到前面，介系詞才會留在句尾（上一節）。",
     "ex": [
      {
       "en": "She ran up the stairs.",
@@ -1404,7 +1409,7 @@
    },
    {
     "t": "片語動詞的小品詞",
-    "p": "sit down、take off、give up、turn off：可以沒有受詞（The plane took off.）；有受詞時可以拆開（turn the light off），代名詞一定放中間：turn it off（不說 turn off it）。",
+    "p": "sit down、take off、give up、turn off：可以沒有受詞（The plane took off.）。turn off、turn down、pick up 這種「動詞＋小品詞」有受詞時可以拆開（turn the light off），代名詞一定放中間：turn it off（不說 turn off it）。look after、wait for 是「動詞＋介系詞」，不能拆開：look after it（不說 look it after）。",
     "ex": [
      {
       "en": "The plane took off on time.",
@@ -1421,7 +1426,7 @@
    {
     "bad": "Please turn off it.",
     "good": "Please turn it off.",
-    "why": "片語動詞的受詞是代名詞時，要放在中間。"
+    "why": "turn off 是可以拆開的片語動詞，受詞是代名詞時要放在中間。"
    }
   ],
   "drills": [
@@ -1434,7 +1439,7 @@
      "it under"
     ],
     "answer": 0,
-    "why": "代名詞 it 放在 turn 和 down 中間。"
+    "why": "turn down 可以拆開，代名詞 it 要放在 turn 和 down 中間。"
    },
    {
     "k": "choose",
@@ -1453,7 +1458,7 @@
     "accept": [
      "I'll pick you up at six."
     ],
-    "why": "代名詞 you 放在 pick 和 up 中間。"
+    "why": "pick up 可以拆開，代名詞 you 要放在 pick 和 up 中間。"
    }
   ]
  },
