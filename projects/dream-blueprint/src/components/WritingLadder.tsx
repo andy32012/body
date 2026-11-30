@@ -6,7 +6,7 @@ import { askTutor, ClaudeIncomplete, tutorKey } from '../lib/tutor'
 import { hasDraft, readDraft, savedDraftTexts, writeDraft } from '../lib/drafts'
 import { legacyRecordId } from '../lib/recordId'
 import { askClaude, useTaskContext } from '../lib/taskContext'
-import { applyIeltsLengthRule, chartKind, chartText, checksFor, bookBlocking, bookChapter, countedBest, essayKind, essays, firstUndone, gradePrompt, mixedIeltsScores, nextWritingTask, parseGrade, patternResult, readWrite, rubricFor, scoredParts, selfChecked, selfChecklist, selfWordsShort, stageChapters, stagesOpen, stageTarget, suggestedStage, taskDone, taskNeighbors, wordCount, writeKey, writeTaskOpen, writingTaskPages, taskOneOutlines, type WriteFeedback, type WriteRecord, type WriteStage } from '../lib/writing'
+import { applyIeltsLengthRule, chartKind, chartText, checksFor, bookBlocking, bookChapter, countedBest, essayKind, essays, firstUndone, gradePrompt, mixedIeltsScores, nextWritingTask, parseGrade, patternResult, readWrite, rubricFor, scoredParts, selfChecked, selfChecklist, selfWordsShort, stageChapters, stagesOpen, stageTarget, suggestedStage, taskDone, taskNeighbors, wordCount, countLabel, lengthLine, wordUnit, writeKey, writeTaskOpen, writingTaskPages, taskOneOutlines, type WriteFeedback, type WriteRecord, type WriteStage } from '../lib/writing'
 import { logSkill, packUnits } from '../lib/bridge'
 import { chapterReady, chapterUnits, type BookIndex } from '../lib/grammarBook'
 import { LockLine } from './Locked'
@@ -44,7 +44,7 @@ function Graded({ fb, short, held }: { fb: WriteFeedback; short?: { words: numbe
   return <>
     <div className="wl-fb-head"><strong>Claude 批改</strong>{total !== null && <span className="wl-band">{total}</span>}</div>
     {total !== null && <p className="wl-pass" data-ok={ok && !short && !held}>照「{r.title}」官方評分表給分{r.pass ? (ok ? (short || held ? '：分數有到練習目標（' + r.pass.note + '）' : '：✓ 達到這裡的練習目標（' + r.pass.note + '）') : '：還沒到這裡的練習目標（' + r.pass.note + '）') : '：四項平均，照雅思的方式進位'}</p>}
-    {short && <p className="wl-pass" data-ok={false}>這一版只有 {short.words} 字，題目要至少 {short.min} 字。{total !== null ? '分數照常給你看，但這次不算過關。' : '可以補足字數再送批。'}</p>}
+    {short && <p className="wl-pass" data-ok={false}>這一版只有 {short.words} {wordUnit}，題目要至少 {short.min} 個。{total !== null ? '分數照常給你看，但這次不算過關。' : '可以補足字數再送批。'}</p>}
     {fb.summary && <p>{fb.summary}</p>}
     <ul className="wl-scores">{scores.map((s, i) => <li key={s.name}>
       <span className="wl-score" data-level={levelOf(s.score, r.max)}>{s.score}{ielts ? '' : ' / ' + r.max}</span>
@@ -421,7 +421,7 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
     </label>
     <DraftVersions id={draftKey} text={text} onChoose={editDraft} disabled={busy} />
     <div className="wl-bar">
-      <span data-ok={words >= task.min}>{words} / {task.min} 字</span>
+      <span data-ok={words >= task.min}>{countLabel(words, task.min)}</span>
       {stage.ielts && (endAt ? <span data-ok={left > 0}>{left > 0 ? '剩 ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0') : '時間到（可以繼續寫完）'}</span>
         : <button type="button" className="pr-link" onClick={() => {
           const start = Date.now()
@@ -447,8 +447,7 @@ function Ladder({ state, onSavedActivity, date, initialTask, stages, index }: La
           <strong>逐項檢查，做到就打勾</strong>
           {selfList.map((c, i) => <label key={c}><input type="checkbox" checked={!!currentSelf.ticks[i]} disabled={currentSelf.pending}
             onChange={e => { const ticks = [...currentSelf.ticks]; ticks[i] = e.target.checked; setSelfForm({ ...currentSelf, ticks }) }} /> {c}</label>)}
-          <p className="ls-help" data-ok={shortBy === 0}>{shortBy === 0 ? '✓ 字數夠了（至少 ' + task.min + ' 字，現在 ' + words + ' 字）'
-            : '還差 ' + shortBy + ' 字：這題至少 ' + task.min + ' 字（現在 ' + words + ' 字）。先補足再記下來，草稿會自動留著。'}</p>
+          <p className="ls-help" data-ok={shortBy === 0}>{lengthLine(words, task.min)}</p>
           {currentSelf.error && <p className="tu-error" role="alert">{currentSelf.error}</p>}
           <button type="button" disabled={!selfReady || currentSelf.pending} onClick={() => void saveSelf()}>{currentSelf.pending ? '正在儲存自評……' : '都做到了，記下來'}</button>
         </>}

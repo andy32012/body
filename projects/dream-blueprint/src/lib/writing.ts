@@ -82,6 +82,15 @@ const latinRun = `(?:${latinLetter})+`
 const writingToken = new RegExp(`${latinRun}(?:['’-]${latinRun})*|\\d+(?:[.,]\\d+)*`, 'gu')
 /** Count Latin words (including accents, hyphens and apostrophes) and numerals, leaving Chinese notes out of the count. */
 export const wordCount = (text: string) => (text.normalize('NFC').match(writingToken) ?? []).length
+/** The unit of every count on the writing page. The tasks say 「至少 20 字」; a beginner can read that as twenty letters,
+ *  so the counter under the box spells the unit out on every stage. */
+export const wordUnit = '個英文單字'
+/** The counter under the answer box: "3 / 20 個英文單字". */
+export const countLabel = (words: number, min: number) => words + ' / ' + min + ' ' + wordUnit
+/** The line of the self-check about length: enough, or how many are still missing. */
+export const lengthLine = (words: number, min: number) => words >= min
+  ? '✓ 字數夠了（至少 ' + min + ' ' + wordUnit + '，現在 ' + words + ' 個）'
+  : '還差 ' + (min - words) + ' ' + wordUnit + '：這題至少 ' + min + ' 個（現在 ' + words + ' 個）。先補足再記下來，草稿會自動留著。'
 
 const str = (v: unknown) => typeof v === 'string' ? v : undefined
 /** Fixes as the page can show them: text only; one without the corrected part says nothing and is left out. */
