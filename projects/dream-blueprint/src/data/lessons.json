@@ -314,7 +314,7 @@
     "answer": 2
    },
    {
-    "q": "Why is the room cold?",
+    "q": "Why is the room cold before the nurse closes the door?",
     "options": [
      "The water is cold.",
      "The door is open.",
@@ -372,7 +372,7 @@
     ]
    }
   ],
-  "cando": "第一次提到用 a／an，再提到或雙方都知道是哪個時用 the",
+  "cando": "帶出沒有特定的一個用 a／an，對方知道是哪個時用 the",
   "scene": "給病人送藥和水",
   "prompts": [
    {
@@ -504,7 +504,7 @@
     ]
    },
    {
-    "zh": "他每天晚上九點去睡覺。",
+    "zh": "他每天晚上九點上床睡覺。",
     "en": "He goes to bed at nine every night.",
     "alt": [
      "He goes to bed at 9 every night.",
@@ -766,10 +766,10 @@
    },
    {
     "zh": "我妹妹正在寫功課。",
-    "en": "My sister is doing her homework.",
+    "en": "My younger sister is doing her homework.",
     "alt": [
      "My sister is doing homework.",
-     "My younger sister is doing her homework."
+     "My sister is doing her homework."
     ]
    },
    {
@@ -1111,7 +1111,7 @@
    },
    {
     "en": "Write about a rainy day. What did you do? Use -ed verbs.",
-    "zh": "寫一個下雨天你做了什麼，用 -ed 動詞（so 這種連接詞在單元 21 才教，現在一句一句寫就好）。",
+    "zh": "寫一個下雨天你做了什麼，用 -ed 動詞。這題可以一句一句寫；so 這類連接詞到單元 21 會再集中練習。",
     "sample": "It rained all day. I stayed home. I cleaned my room. I played games with my brother."
    }
   ]
@@ -1355,7 +1355,7 @@
     ]
    },
    {
-    "zh": "她昨天有量血壓嗎？",
+    "zh": "她昨天有量自己的血壓嗎？",
     "en": "Did she check her blood pressure yesterday?",
     "alt": [
      "Did she take her blood pressure yesterday?"
@@ -1549,7 +1549,7 @@
     "sample": "Will you go home next weekend? Are you going to see a movie? Will you study for the test?"
    },
    {
-    "en": "A patient will have a test tomorrow. Write three sentences to tell him what will happen.",
+    "en": "A patient will have a test tomorrow. Write three sentences to tell him what will happen. Use will.",
     "zh": "病人明天要做檢查，寫三句告訴他明天會發生什麼事（用 will）。",
     "sample": "The nurse will take your blood at seven. You will not eat breakfast before the test. The doctor will tell you the results in the afternoon."
    },
@@ -1849,12 +1849,12 @@
    },
    {
     "en": "A patient calls to ask about an appointment. Write three sentences to tell him the day, the time, and the place.",
-    "zh": "病人打電話問門診，用三句告訴他日期、時間和地點。",
+    "zh": "病人打電話問門診，用三句告訴他星期幾、時間和地點。",
     "sample": "Your appointment is on Thursday. Please come at ten in the morning. The clinic is on the second floor."
    },
    {
-    "en": "Write where you were at different times yesterday. Use at, in, and to.",
-    "zh": "寫昨天不同時間你在哪裡，用 at、in、to。",
+    "en": "Write where you were and where you went at different times yesterday. Use at, in, and to.",
+    "zh": "寫昨天不同時間你在哪裡、去了哪裡，用 at、in、to。",
     "sample": "I was at school in the morning. I went to the library at two. I was in my room at night."
    }
   ]
@@ -2046,7 +2046,7 @@
     "answer": 0
    },
    {
-    "q": "What is the problem with the new room?",
+    "q": "What is the problem with this room?",
     "options": [
      "It is noisier.",
      "It is colder.",
@@ -2862,10 +2862,10 @@
    {
     "en": "Write about your classroom or a ward. Use every or each three times.",
     "zh": "寫你的教室或病房，用 every 或 each 寫三句。",
-    "sample": "Every student has a desk. Each desk has a lamp. Every room has a window."
+    "sample": "Every student has a desk. Each desk has a lamp. Each chair is blue."
    },
    {
-    "en": "Write about your classmates. Use all, most, and none.",
+    "en": "Write about your classmates. Use all, most, and none once each.",
     "zh": "寫你的同學，all、most 和 none 各用一次。",
     "sample": "All of my classmates study nursing. Most of them live in the dorm. None of them smoke."
    },
@@ -3176,7 +3176,7 @@
    {
     "en": "Write what you do when you feel stressed. Use when and give three examples.",
     "zh": "寫你壓力大的時候會做什麼，用 when，舉三個例子。",
-    "sample": "When I feel stressed, I listen to music. When I can't sleep, I read a book. When I am very tired, I call my best friend."
+    "sample": "When I feel stressed, I listen to music. When I feel stressed at night, I read a book. When I feel stressed before a test, I call my best friend."
    }
   ]
  },
@@ -3308,7 +3308,7 @@
    {
     "en": "Write three questions for a classmate with Do you want to…?, Do you plan to…?, and Do you enjoy…?",
     "zh": "用 Do you want to…?、Do you plan to…?、Do you enjoy…? 寫三個問同學的問題。",
-    "sample": "Do you want to work in a big hospital? Do you plan to study abroad? Do you enjoy night shifts?"
+    "sample": "Do you want to work in a big hospital? Do you plan to study abroad? Do you enjoy working night shifts?"
    },
    {
     "en": "A patient wants to go home early. Write three sentences about what he needs to do first. Use need to, try to, or avoid + -ing.",
@@ -3535,7 +3535,8 @@
     "zh": "我學英文學了兩年了。",
     "en": "I have studied English for two years.",
     "alt": [
-     "I have learned English for two years."
+     "I have learned English for two years.",
+     "I have been learning English for two years."
     ]
    },
    {
@@ -3757,7 +3758,7 @@
    },
    {
     "en": "Write three warning signs a patient with a new wound should watch for, and what to do. Use if.",
-    "zh": "寫三個傷口病人要注意的警訊和處理方法，用 if。",
+    "zh": "寫出有新傷口的病人要留意的三個警訊，以及各自的處理方法，用 if。",
     "sample": "If the wound gets hot, call the clinic. If there is a lot of blood, press on it and call 119. If you have a fever, come back to the hospital."
    },
    {
@@ -4064,7 +4065,7 @@
    {
     "en": "Write your schedule for tomorrow. Use from…to, until, and during.",
     "zh": "寫你明天的行程，用 from…to、until 和 during。",
-    "sample": "I have class from 8 to 12. I will study at the library until 5. I never use my phone during class."
+    "sample": "I have class from 8 to 12. I will study at the library until 5. I will give a presentation during class."
    },
    {
     "en": "Write about your feelings and skills. Use afraid of, good at, and worried about.",
@@ -4164,7 +4165,7 @@
     ]
    },
    {
-    "zh": "我今天早上喝了一杯咖啡。我今天已經喝了三杯咖啡了。",
+    "zh": "（現在是下午）我今天早上喝了一杯咖啡。我今天已經喝了三杯咖啡了。",
     "en": "I drank a cup of coffee this morning. I have had three cups of coffee today.",
     "alt": [
      "I drank a cup of coffee this morning. I have drunk three cups of coffee today."
@@ -4363,7 +4364,7 @@
     "sample": "The floor is cleaned every morning. The sheets are changed every day. The trash is taken out twice a day."
    },
    {
-    "en": "Write about a famous place in Taiwan: when it was built and what it is used for.",
+    "en": "Write about a famous place in Taiwan: when it was built and what it is used for. Use the passive voice.",
     "zh": "寫台灣一個有名的地方：什麼時候蓋的、拿來做什麼（用被動）。",
     "sample": "Taipei 101 was finished in 2004. It is used for offices and shops. It is visited by many people every year."
    }
@@ -4507,8 +4508,8 @@
     "sample": "I have a lamp that my sister gave me. The bag which I use every day is black. There is a poster that I bought in Japan."
    },
    {
-    "en": "Write three questions to find the right person, like Is she the nurse who…?",
-    "zh": "寫三個確認「是哪一個人」的問題，像 Is she the nurse who…?。",
+    "en": "Write three questions to find the right person or people, like Is she the nurse who…?",
+    "zh": "寫三個確認「是哪一個人（或哪一群人）」的問題，像 Is she the nurse who…?。",
     "sample": "Is he the doctor who works at night? Is she the student who sits by the window? Are they the visitors who came this morning?"
    },
    {
@@ -4568,7 +4569,7 @@
     "answer": 2
    },
    {
-    "q": "When will the doctor maybe come?",
+    "q": "When might the doctor come?",
     "options": [
      "After lunch",
      "Before lunch",
@@ -4903,9 +4904,9 @@
    },
    {
     "zh": "她跑得跟她哥哥一樣快。",
-    "en": "She runs as fast as her brother.",
+    "en": "She runs as fast as her older brother.",
     "alt": [
-     "She runs as fast as her older brother."
+     "She runs as fast as her brother."
     ]
    },
    {
@@ -5121,7 +5122,7 @@
     ]
    },
    {
-    "zh": "這裡以前是一間學校。",
+    "zh": "這棟建築以前是一間學校。",
     "en": "This used to be a school.",
     "alt": [
      "There used to be a school here."
@@ -5275,8 +5276,8 @@
     "sample": "I have been studying English for two months. I have been going to bed late since my exams started. I have been drinking more water since last week."
    },
    {
-    "en": "Write about something that has been happening around you lately, like the weather, a noise, or a problem. Use since or for.",
-    "zh": "寫你身邊最近一直發生的事（天氣、聲音、問題……），用 since 或 for。",
+    "en": "Write about things that have been happening around you lately, like the weather, a noise, or a problem. You can write about more than one thing. Use since or for.",
+    "zh": "寫你身邊最近一直發生的事（天氣、聲音、問題……，可以寫好幾件），用 since 或 for。",
     "sample": "It has been raining for three days. My neighbor has been playing loud music since Friday. I have been feeling sleepy all week."
    },
    {
@@ -5287,7 +5288,7 @@
    {
     "en": "Write a short handoff note: what a patient has been doing or feeling since your shift started.",
     "zh": "寫一段簡短的交班：從你上班到現在，病人一直怎麼樣。",
-    "sample": "Mrs. Lee has been sleeping since two o'clock. She has been breathing more easily. Her son has been staying with her all afternoon."
+    "sample": "Mrs. Lee has been sleeping since the start of my shift. She has been breathing more easily. Her son has been staying with her all afternoon."
    },
    {
     "en": "Write about your English study: what you have been doing and for how long.",
@@ -5899,8 +5900,8 @@
     "sample": "I started walking to school every day. As a result, I sleep better at night. I also feel less stressed. Therefore, I want to keep doing it."
    },
    {
-    "en": "Write three questions about causes with Was it because of…? or Was … due to…?",
-    "zh": "用 Was it because of…? 或 Was … due to…? 寫三個問原因的問題。",
+    "en": "Write three questions about causes with Was … because of…? or Was … due to…?",
+    "zh": "用 Was … because of…? 或 Was … due to…? 寫三個問原因的問題（… 換成具體的事，例如 the bus、the surgery）。",
     "sample": "Was the bus late because of the rain? Was the surgery delayed due to his fever? Was the store closed because of the holiday?"
    },
    {
@@ -6047,7 +6048,7 @@
    {
     "en": "Write three rules for your classroom or a hospital ward with must be, should be, or can't be.",
     "zh": "用 must be／should be／can't be 寫三條教室或病房的規定。",
-    "sample": "Phones must be turned off in class. The floor should be cleaned every night. Food can't be eaten in the lab."
+    "sample": "Phones must be turned off in this classroom. The floor should be cleaned every night. Food can't be eaten here."
    },
    {
     "en": "Write three sentences about how things should be done at home, like cleaning, cooking, or recycling. Use should be or must be.",
@@ -6284,7 +6285,10 @@
   "variations": [
    {
     "zh": "那個在打籃球的男生是我弟弟。",
-    "en": "The boy playing basketball is my brother."
+    "en": "The boy playing basketball is my brother.",
+    "alt": [
+     "The boy playing basketball is my younger brother."
+    ]
    },
    {
     "zh": "這是一本用簡單英文寫的書。",
@@ -6506,7 +6510,7 @@
     ]
    }
   ],
-  "cando": "用 rise／drop／remain stable ＋ from…to… 描述圖表和數字的變化",
+  "cando": "用 rise／drop from…to…、by 和 remain stable 描述圖表和數字的變化",
   "scene": "看體溫和心跳的紀錄",
   "prompts": [
    {
@@ -6605,8 +6609,8 @@
     }
    },
    {
-    "en": "Write about something in your life that changed over the past year, like your study time, savings, or screen time. Use increased by or decreased by.",
-    "zh": "寫過去一年你生活中變化的東西（讀書時間、存款、看螢幕的時間），用 increased by 或 decreased by。",
+    "en": "Write about something in your life that changed over the past year, like your study time, savings, or screen time. You can write about one of them or several. Use increased by or decreased by.",
+    "zh": "寫過去一年你生活中變化的東西（讀書時間、存款、看螢幕的時間，寫一項或好幾項都可以），用 increased by 或 decreased by。",
     "sample": "My study time increased by thirty minutes a day. My savings increased by 20,000 dollars. My screen time decreased by two hours a day."
    }
   ]
@@ -6708,10 +6712,10 @@
     ]
    },
    {
-    "zh": "我認為病人應該知道自己的檢查結果，因為那是他們的身體。",
-    "en": "I think patients should know their test results because it is their body.",
+    "zh": "我認為病人應該知道自己的檢查結果，因為這些結果關乎他們自己的身體。",
+    "en": "I think patients should know their test results because the results concern their own bodies.",
     "alt": [
-     "In my opinion, patients should know their test results because it is their body."
+     "In my opinion, patients should know their test results because the results concern their own bodies."
     ]
    },
    {
@@ -6735,7 +6739,7 @@
    {
     "en": "Question: Should students have part-time jobs? Answer in four sentences: your opinion, a reason, an example, and a conclusion.",
     "zh": "題目：學生應該打工嗎？用四句回答：意見、理由、例子、結論。",
-    "sample": "I think students can have part-time jobs. The main reason is that they learn to manage money. For example, my friend works at a café and saves money every month. So, a part-time job can be good if it does not hurt your grades.",
+    "sample": "I think students should have a part-time job if it does not hurt their grades. The main reason is that they learn to manage money. For example, my friend works at a café and saves money every month. So, a part-time job can be good if it does not hurt your grades.",
     "scaffold": [
      "I think…",
      "The main reason is that…",
@@ -6970,7 +6974,7 @@
     "answer": 0
    },
    {
-    "q": "What does Amy need to take tomorrow?",
+    "q": "What does Amy need to take?",
     "options": [
      "A test",
      "A bus",
@@ -7497,10 +7501,10 @@
     ]
    },
    {
-    "zh": "那不可能是他的車，他沒有駕照。",
-    "en": "That can't be his car. He doesn't have a driver's license.",
+    "zh": "那不可能是他的車，他的車是白色的。",
+    "en": "That can't be his car. His car is white.",
     "alt": [
-     "That cannot be his car. He does not have a driver's license."
+     "That cannot be his car. His car is white."
     ]
    },
    {
@@ -7561,12 +7565,12 @@
    {
     "en": "A mystery at home: someone ate your cake. Write three sentences with must have, might have, and can't have.",
     "zh": "家裡的謎團：有人吃了你的蛋糕。用 must have、might have、can't have 寫三句。",
-    "sample": "My brother must have eaten it, because there is cream on his shirt. My mom can't have eaten it, because she doesn't like sweets. My dad might have had a small piece too."
+    "sample": "My brother must have eaten it, because there is cream on his shirt. My mom can't have eaten it, because she was at work all day. My dad might have had a small piece too."
    },
    {
     "en": "A patient's IV bag is empty and the pump alarm is ringing. Write three guesses about what happened with must have, might have, or can't have.",
     "zh": "病人的點滴袋空了、幫浦警報在響，用 must have、might have、can't have 寫三句推測發生了什麼。",
-    "sample": "The night nurse must have forgotten to hang a new bag. The patient might have pressed the wrong button. The pump can't have been broken, because it worked this morning."
+    "sample": "The fluid must have run out, because the bag is empty. The alarm might have started a few minutes ago. The pump can't have been switched off, because its alarm is still ringing."
    },
    {
     "en": "Write about a time you guessed wrong about someone. Use I thought he must be… or might be…, but…",
@@ -7712,8 +7716,8 @@
   "scene": "檢討一次差點出錯的事",
   "prompts": [
    {
-    "en": "Think of a time something went wrong. Write four sentences: what happened, and three 'If I had…, I would/wouldn't have…' sentences about what could have been different.",
-    "zh": "想一次出錯的經驗。寫四句：發生了什麼事，再用三句「If I had…, I would／wouldn't have…」說當初如果不一樣，結果會怎樣。",
+    "en": "Think of a time something went wrong. Write four sentences: what happened, and three 'If I had/hadn't…, I would/wouldn't have…' sentences about what could have been different.",
+    "zh": "想一次出錯的經驗。寫四句：發生了什麼事，再用三句「If I had／hadn't…, I would／wouldn't have…」說當初如果不一樣，結果會怎樣。",
     "sample": "Last month I missed my train to Taichung. If I had checked the time, I wouldn't have missed it. If I had left home earlier, I would have caught it easily. If I hadn't missed it, I would have arrived at class on time."
    },
    {
@@ -7783,7 +7787,7 @@
     "answer": 0
    },
    {
-    "q": "What does Mia wish?",
+    "q": "What does Mia wish about the past?",
     "options": [
      "She had started earlier.",
      "She had more money.",

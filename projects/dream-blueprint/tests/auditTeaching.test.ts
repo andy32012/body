@@ -98,3 +98,32 @@ test('審查 W058：寫作頁的字數單位寫明是「個英文單字」，不
   assert.match(lengthLine(22, 20), /^✓ 字數夠了（至少 20 個英文單字，現在 22 個）$/)
   assert.match(lengthLine(12, 20), /^還差 8 個英文單字：這題至少 20 個（現在 12 個）。/)
 })
+
+test('審查的教學建議・每日文法（D006–D237）：課文、解析、提示和參考答案照建議改的地方都還在', () => {
+  const f = fixture.daily as unknown as Record<string, [string, string][]>
+  for (const name of ['grammar', 'lessons', 'curriculum']) {
+    const text = raw(name + '.json')
+    assert.ok(f[name].length >= 40, name)
+    for (const [group, put] of f[name]) assert.ok(text.includes(escaped(put)), group + '（' + name + '）少了：' + put)
+    for (const [group, old] of f[name + ' gone']) assert.ok(!text.includes(escaped(old)), group + '（' + name + '）舊的說法又出現：' + old)
+  }
+  // The answer that names the older or younger sibling (or uses the unit's own pattern) leads its list.
+  const lists: string[][] = []
+  const walk = (node: unknown) => {
+    if (Array.isArray(node)) { if (node.length && node.every(x => typeof x === 'string')) lists.push(node as string[]); else node.forEach(walk) }
+    else if (node && typeof node === 'object') {
+      const o = node as Record<string, unknown>
+      if (typeof o.en === 'string' && Array.isArray(o.alt)) lists.push([o.en, ...(o.alt as string[])])
+      Object.values(o).forEach(walk)
+    }
+  }
+  for (const name of ['lessons', 'curriculum']) {
+    lists.length = 0
+    walk(JSON.parse(raw(name + '.json')))
+    for (const [group, first] of f[name + ' first']) {
+      const holding = lists.filter(l => l.includes(first) && l.length > 1)
+      assert.ok(holding.length > 0, group + ' 找不到：' + first)
+      for (const l of holding) assert.ok(l[0] === first || !l.slice(1).includes(first), group + '：' + first + ' 要排在第一個，現在是 ' + l[0])
+    }
+  }
+})
