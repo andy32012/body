@@ -5,7 +5,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import writing from '../src/data/writing.json' with { type: 'json' }
 import fixture from './fixtures/audit-teaching.json' with { type: 'json' }
-import { countLabel, lengthLine, wordCount, type WriteStage } from '../src/lib/writing.ts'
+import { countLabel, essayKind, lengthLine, taskKind, wordCount, type WriteStage } from '../src/lib/writing.ts'
 import { checkDrill } from '../src/lib/grammar.ts'
 import type { ChapterContent } from '../src/lib/grammarBook.ts'
 import { matchesReference } from '../src/lib/evidence.ts'
@@ -180,4 +180,72 @@ test('審查的教學建議・相關句型（A006–A028）：中翻英、起步
   for (const [id, answer] of [['t4-p1', 'Can I have a large cup of milk tea, please?'], ['t4-r1', "I'd like a bowl of white rice and a hot tea."], ['t7-r1', 'That movie is so funny.']] as const) {
     assert.ok(matchesReference(answer, references.get(id) ?? []), id + '：' + answer)
   }
+})
+
+// The report's 「需釐清」 groups that a second pass with the report in hand found still open: an English prompt that
+// said less (or something else) than its Chinese, a sample that described the figures loosely, a translation that
+// added or dropped meaning.
+test('審查「需釐清」回頭補的 27 組：英文題目和中文要求說同一件事，範文照表上的數字說，譯文不多不少', () => {
+  const f = fixture.clarify as unknown as Record<string, [string, string][]>
+  let put = 0
+  for (const [key, file] of [['writing', 'writing.json'], ['lessons', 'lessons.json'], ['curriculum', 'curriculum.json'], ['ch09', 'grammar-book/ch09.json']]) {
+    const text = raw(file)
+    for (const [group, wording] of f[key]) { assert.ok(text.includes(escaped(wording)), group + '（' + key + '）少了：' + wording); put++ }
+    for (const [group, old] of f[key + ' gone'] ?? []) assert.ok(!text.includes(escaped(old)), group + '（' + key + '）舊的說法又出現：' + old)
+  }
+  assert.ok(put >= 90, '記下的改動有 ' + put + ' 處')
+  // W140: the three warm-up charts each name their own point; none of them may read as a "Use …" word list.
+  const numbers = by('numbers').tasks
+  const kinds = ['nu1', 'nu2', 'nu3'].map(id => taskKind(numbers.find(t => t.id === id)!))
+  assert.equal(new Set(kinds).size, 3, 'nu1–nu3 各練各的重點')
+  assert.ok(kinds.every(k => !k.startsWith('use:')), 'nu1–nu3 的最後一句不是 Use 清單')
+  // W121–W124: one topic keeps one English name in the paragraph, opinion and email stages.
+  const prompts = stages.flatMap(s => s.tasks).map(t => t.prompt).join('\n')
+  for (const [name, count] of [['reading English sentences aloud', 9], ['taking notes during clinical placement orientation', 9], ['preparing a self-introduction for a nursing placement', 9], ['practising English for a future nursing job in the US', 9], ['using fictional patient stories for English practice', 9]] as const) {
+    assert.equal(prompts.split(name).length - 1, count, name)
+  }
+  // W066: the badge worn on the uniform has one English name in every stage.
+  assert.doesNotMatch(raw('writing.json'), /name card/, 'W066：別在衣服上的名牌都叫 name badge')
+  // W155: where the chart counts a facility, the prompt says each centre has its own.
+  const crossCentre = by('task1').tasks.filter(t => / at six fictional centres /.test(t.prompt))
+  assert.ok(crossCentre.length >= 30)
+  for (const t of crossCentre) assert.doesNotMatch(t.prompt, / (?:a|an) [a-z ]*(?:centre|clinic|library|desk|office|room|laboratory) at six fictional centres /, t.id)
+  // D197: 「下班回家」 written out as leaving work counts as right.
+  const references = new Map<string, string[]>()
+  const walk = (node: unknown) => {
+    if (Array.isArray(node)) node.forEach(walk)
+    else if (node && typeof node === 'object') {
+      const o = node as Record<string, unknown>
+      if (typeof o.id === 'string' && Array.isArray(o.reference)) references.set(o.id, o.reference as string[])
+      Object.values(o).forEach(walk)
+    }
+  }
+  walk(JSON.parse(raw('curriculum.json')))
+  assert.ok(matchesReference("By the time he wakes up, I'll have left work and gone home.", references.get('u49-c3') ?? []), 'D197')
+})
+
+// The two earlier passes over 「需修正／需釐清」 did not reach the samples and prompts of ⑦⑧⑫⑬. Comparing the reviewed
+// version with the one right after those passes showed which groups were never touched; these are the ones still open.
+test('審查「需修正／需釐清」前兩次沒碰到的 25 組（寫作 ⑦⑧⑫⑬）：範文照自己那一題的立場和題目寫', () => {
+  const f = fixture.missed as unknown as Record<string, [string, string][]>
+  const text = raw('writing.json')
+  assert.ok(f.writing.length >= 60)
+  for (const [group, wording] of f.writing) assert.ok(text.includes(escaped(wording)), group + ' 少了：' + wording)
+  for (const [group, old] of f['writing gone'] ?? []) assert.ok(!text.includes(escaped(old)), group + ' 舊的說法又出現：' + old)
+  const task = (id: string) => stages.flatMap(s => s.tasks).find(t => t.id === id)!
+  // W088、W107: the position is "after I see the school menu", so the reason and the example both look at the menu.
+  for (const id of ['p45', 'o46']) assert.ok((task(id).sample.match(/\bmenu\b/g) ?? []).length >= 3, id + ' 的理由和例子都要看菜單')
+  // W175: where a school or a unit decides (library hours, shuttle buses…), the prompt says who chooses.
+  for (const id of ['ts11', 'ts39', 'ts41', 'ts67', 'ts69', 'ts71', 'ts89', 'ts99']) {
+    assert.match(task(id).prompt, /Others think each (?:campus|dormitory|department|district) should choose between /, id)
+    assert.ok(!task(id).zh.includes('保留個人選擇') && /應該讓各[^在]{1,3}在「/.test(task(id).zh), id + ' 的中文寫明是各單位決定')
+  }
+  // W187: the question is whether weekend workshops should replace weekday classes; the sample no longer argues about optional extras.
+  assert.doesNotMatch(task('t2-041').sample, /optional/, 'W187')
+  assert.match(task('t2-041').sample.split('\n\n').at(-1)!, /weekday classes should stay/, 'W187 的結論回答要不要取代平日的課')
+  // W204: still a problem-and-solution task, now about fairness.
+  assert.equal(essayKind(task('t2-079').prompt), 'problem')
+  assert.match(task('t2-079').prompt, /contribution fairly/)
+  // W184: the daily reflection in these tasks is a short one.
+  for (const id of ['ts14', 'ts15', 't2-014', 't2-015']) assert.doesNotMatch(task(id).sample, /long daily writing|long reflection after every placement day/, id)
 })

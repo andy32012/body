@@ -851,7 +851,7 @@
    {
     "who": "Nurse B",
     "en": "He was in pain at midnight.",
-    "zh": "他半夜很痛。"
+    "zh": "他午夜十二點的時候在痛。"
    },
    {
     "who": "Nurse A",
@@ -7221,8 +7221,8 @@
   "scene": "交班時說昨晚發生的事",
   "prompts": [
    {
-    "en": "Write four sentences about something that happened to you or a friend. Use the past simple, the past continuous (was/were + -ing), the past perfect (had + past participle) and used to — one in each sentence.",
-    "zh": "寫四句，說一件你或朋友身上發生過的事：過去式、過去進行式、過去完成式和 used to 各用一次。",
+    "en": "Write four sentences about something that happened to you or a friend. The main verb of each sentence should show one of these: the past simple, the past continuous (was/were + -ing), the past perfect (had + past participle) and used to. Verbs in when-clauses can be in any past tense.",
+    "zh": "寫四句，說一件你或朋友身上發生過的事：四句的主要動詞分別用過去式、過去進行式、過去完成式和 used to（when 子句裡的動詞照意思用就好）。",
     "sample": "I used to ride my scooter to school. Last winter, I was riding home in the rain when I slipped. When my friend arrived, I had already called my mom. Luckily, I only hurt my knee."
    },
    {
@@ -7398,11 +7398,11 @@
    {
     "en": "Write three goals with By the end of this year, I'll have… or By the time I graduate, I'll have…",
     "zh": "用 By the end of this year, I'll have… 或 By the time I graduate, I'll have… 寫三個目標。",
-    "sample": "By the end of this year, I'll have passed the GEPT elementary test. By the time I graduate, I'll have finished my clinical practice. I'll also have saved enough money for the IELTS."
+    "sample": "By the end of this year, I'll have passed the GEPT elementary test. By the time I graduate, I'll have finished my clinical practice. By the end of this year, I'll also have saved enough money for the IELTS."
    },
    {
-    "en": "Plan a patient's day before surgery. Write three sentences with arrangements (present continuous), will be + -ing, and will have + past participle.",
-    "zh": "安排病人手術前一天的行程，用現在進行式的安排、will be + -ing 和 will have + 過去分詞寫三句。",
+    "en": "Plan a patient's time from the afternoon before surgery to the morning of the surgery. Write three sentences with arrangements (present continuous), will be + -ing, and will have + past participle.",
+    "zh": "安排病人從手術前一天下午到手術當天早上的行程，用現在進行式的安排、will be + -ing 和 will have + 過去分詞寫三句。",
     "sample": "The anesthesiologist is seeing you at four this afternoon. At midnight, you'll be starting your fast. By seven tomorrow, the nurse will have started your IV."
    },
    {
